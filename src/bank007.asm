@@ -9844,59 +9844,196 @@ L87D837:
 .db $01 $02 $04 $08 $10 $20 $40 $80
 
 L87D83F:
-.db $9F $D9 $9F $D9 $C0 $D9 $C0 $D9
-.db $C0 $D9 $C0 $D9 $C0 $D9 $C0 $D9
-.db $C0 $D9 $C0 $D9 $C0 $D9 $C0 $D9
-.db $C0 $D9 $C0 $D9 $C0 $D9 $C0 $D9
-.db $C0 $D9 $C0 $D9 $C0 $D9 $C0 $D9
-.db $C0 $D9 $C0 $D9 $C0 $D9 $C0 $D9
-.db $C0 $D9 $C0 $D9 $C0 $D9 $C0 $D9
-.db $C0 $D9 $C0 $D9 $C0 $D9 $C0 $D9
-.db $C0 $D9 $C0 $D9 $C0 $D9 $C0 $D9
-.db $C0 $D9 $C0 $D9 $C0 $D9 $C0 $D9
-.db $C0 $D9 $C0 $D9 $C0 $D9 $C0 $D9
-.db $C0 $D9 $C0 $D9 $C0 $D9 $C0 $D9
-.db $C0 $D9 $C0 $D9 $C0 $D9 $C0 $D9
-.db $C0 $D9 $C0 $D9 $C0 $D9 $C0 $D9
-.db $C0 $D9 $C0 $D9 $C0 $D9 $C0 $D9
-.db $C0 $D9 $C0 $D9 $C0 $D9 $C0 $D9
-.db $C0 $D9 $C0 $D9 $C0 $D9 $C0 $D9
-.db $C0 $D9 $C0 $D9 $C0 $D9 $C0 $D9
-.db $C0 $D9 $C0 $D9 $C0 $D9 $C0 $D9
-.db $C0 $D9 $C0 $D9 $C0 $D9 $C0 $D9
-.db $C0 $D9 $C0 $D9 $C0 $D9 $C0 $D9
-.db $C0 $D9 $C0 $D9 $C0 $D9 $C0 $D9
-.db $C0 $D9 $C0 $D9 $C0 $D9 $C0 $D9
-.db $C0 $D9 $C0 $D9 $C0 $D9 $C0 $D9
-.db $C0 $D9 $C0 $D9 $C0 $D9 $C0 $D9
-.db $C0 $D9 $C0 $D9 $C0 $D9 $C0 $D9
-.db $C0 $D9 $C0 $D9 $C0 $D9 $C0 $D9
-.db $C0 $D9 $C0 $D9 $C0 $D9 $C0 $D9
-.db $C0 $D9 $C0 $D9 $C0 $D9 $C0 $D9
-.db $C0 $D9 $C0 $D9 $C0 $D9 $C0 $D9
-.db $C0 $D9 $C0 $D9 $C0 $D9 $C0 $D9
-.db $C0 $D9 $C0 $D9 $C0 $D9 $C0 $D9
-.db $C0 $D9 $C0 $D9 $C0 $D9 $C0 $D9
-.db $C0 $D9 $C0 $D9 $C0 $D9 $C0 $D9
-.db $C0 $D9 $C0 $D9 $C0 $D9 $C0 $D9
-.db $C0 $D9 $C0 $D9 $C0 $D9 $C0 $D9
-.db $C0 $D9 $C0 $D9 $C0 $D9 $C0 $D9
-.db $C0 $D9 $C0 $D9 $C0 $D9 $C0 $D9
-.db $C0 $D9 $C0 $D9 $C0 $D9 $C0 $D9
-.db $C0 $D9 $C0 $D9 $C0 $D9 $C0 $D9
-.db $C0 $D9 $C0 $D9 $C0 $D9 $C0 $D9
-.db $C0 $D9 $C0 $D9 $C0 $D9 $C0 $D9
-.db $C0 $D9 $C0 $D9 $C0 $D9 $C0 $D9
-.db $C0 $D9 $C0 $D9 $C0 $D9 $C0 $D9
+.dw L87D99F
+.dw L87D99F
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+.dw L87D9C0
+
+L87D99F:
 .db $03 $0D $17 $02 $C0 $20 $10 $08
 .db $32 $20 $00 $06 $32 $02 $C0 $20
 .db $10 $0E $32 $20 $00 $0C $32 $02
 .db $C0 $20 $10 $2E $32 $20 $00 $2C
-.db $32 $03 $0D $17 $02 $C0 $20 $10
-.db $08 $32 $20 $00 $06 $32 $02 $C0
-.db $20 $10 $0E $32 $20 $00 $0C $32
-.db $02 $C0 $20 $10 $2E $32 $20 $00
-.db $2C $32
+.db $32
+
+L87D9C0:
+.db $03 $0D $17 $02 $C0 $20 $10 $08
+.db $32 $20 $00 $06 $32 $02 $C0 $20
+.db $10 $0E $32 $20 $00 $0C $32 $02
+.db $C0 $20 $10 $2E $32 $20 $00 $2C
+.db $32
 
 L87D9E1:
 	php

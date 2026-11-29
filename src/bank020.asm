@@ -518,7 +518,7 @@ L948000:
 .db $00 $00 $00 $00 $00 $00 $00 $00
 .db $00 $00 $00 $00 $00 $00 $00 $00
 
-L949000:
+L949000: ; numbers and some symbols (like EX)
 .db $FF $FF $FF $FF $FF $FF $FF $FF
 .db $C3 $BD $99 $FF $99 $FF $99 $FF
 .db $FF $FF $FF $FF $FF $FF $FF $FF
@@ -648,7 +648,7 @@ L949000:
 .db $AF $FF $81 $FF $6F $FF $83 $FF
 .db $EF $FF $01 $FF $FF $FF $FF $FF
 
-L949400:
+L949400: ; complicated kanjis
 .db $FF $FF $FF $FF $FF $FF $F1 $FF
 .db $F7 $FF $F7 $FF $F7 $FF $F7 $FF
 .db $FF $FF $FF $FF $FF $FF $FF $FF

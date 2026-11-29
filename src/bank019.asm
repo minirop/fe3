@@ -3,7 +3,7 @@
 
 .SECTION "Bank19" FORCE
 
-; TODO
+L938000: ; some weapons at 4BPP
 .db $FF $FF $FF $FF $FE $FF $FE $FF
 .db $FF $FF $FF $FF $FF $FF $FF $FF
 .db $FF $FF $FF $FF $FF $FE $FF $FE

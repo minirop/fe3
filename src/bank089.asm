@@ -3,7 +3,7 @@
 
 .SECTION "Bank89" FORCE
 
-; TODO
+; dialogue font part two
 .db $FF $FF $FF $FF $FF $FF $80 $FF
 .db $BE $FF $80 $FF $BE $FF $80 $FF
 .db $FF $FF $FF $FF $FF $FF $FF $FF
