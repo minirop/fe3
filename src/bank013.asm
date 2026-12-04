@@ -2061,7 +2061,7 @@ L8DC96D:
 	plp
 	rts
 
-L8DC9D7:
+L8DC9D7: ; endings_Book2History
 .db $00
 .db $01 $00 $0A $00 $01 $00 $0A $00
 .db $0F $04 $00 $13 $63 $00 $12 $98
