@@ -41,12 +41,12 @@ LB08000:
 LB0C600:
 .INCBIN "184600.bin" ; is it really a file?
 
-LB0FF00:
-.db $B8 $01 $60 $35 $FF $E0 $B8 $04
-.db $90 $36 $FF $E0 $B8 $04 $60 $37
-.db $FF $E0 $B8 $06 $50 $38 $FF $E0
-.db $B8 $02 $40 $39 $FF $E0 $B8 $01
-.db $80
+LB0FEFD:
+.db $34 $FF $E0 $B8 $01 $60 $35 $FF
+.db $E0 $B8 $04 $90 $36 $FF $E0 $B8
+.db $04 $60 $37 $FF $E0 $B8 $06 $50
+.db $38 $FF $E0 $B8 $02 $40 $39 $FF
+.db $E0 $B8 $01 $80
 
 LB0FF21:
 .db $36 $F9 $E0 $B8 $03 $30 $37 $FF
