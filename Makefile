@@ -6,10 +6,57 @@ COBJ=game.obj
 
 all: $(ROM).sfc
 
-$(COBJ): src/main.s lists descriptions arena shop dialogues
-	$(AS) -I src -I bin -I text/dialogues -I text/lists -I text/arena -I text/shop -x -v -o $@ $<
+.PHONY: $(COBJ)
+
+$(COBJ): src/main.s worldmap lists descriptions arena shop dialogues
+	$(AS) -I src -I bin -I text/worldmap -I text/dialogues -I text/lists -I text/arena -I text/shop -x -v2 -o $@ $<
 
 # need makefile magic to avoid having to list all files manually
+worldmap:
+	fe3-text text/worldmap/book1/introduction.txt compile dialogue text/worldmap/book1/introduction.bin
+	fe3-text text/worldmap/book1/chapter01.txt compile dialogue text/worldmap/book1/chapter01.bin
+	fe3-text text/worldmap/book1/chapter02.txt compile dialogue text/worldmap/book1/chapter02.bin
+	fe3-text text/worldmap/book1/chapter03.txt compile dialogue text/worldmap/book1/chapter03.bin
+	fe3-text text/worldmap/book1/chapter04.txt compile dialogue text/worldmap/book1/chapter04.bin
+	fe3-text text/worldmap/book1/chapter05.txt compile dialogue text/worldmap/book1/chapter05.bin
+	fe3-text text/worldmap/book1/chapter06.txt compile dialogue text/worldmap/book1/chapter06.bin
+	fe3-text text/worldmap/book1/chapter07.txt compile dialogue text/worldmap/book1/chapter07.bin
+	fe3-text text/worldmap/book1/chapter08.txt compile dialogue text/worldmap/book1/chapter08.bin
+	fe3-text text/worldmap/book1/chapter09.txt compile dialogue text/worldmap/book1/chapter09.bin
+	fe3-text text/worldmap/book1/chapter10.txt compile dialogue text/worldmap/book1/chapter10.bin
+	fe3-text text/worldmap/book1/chapter11.txt compile dialogue text/worldmap/book1/chapter11.bin
+	fe3-text text/worldmap/book1/chapter12.txt compile dialogue text/worldmap/book1/chapter12.bin
+	fe3-text text/worldmap/book1/chapter13.txt compile dialogue text/worldmap/book1/chapter13.bin
+	fe3-text text/worldmap/book1/chapter14.txt compile dialogue text/worldmap/book1/chapter14.bin
+	fe3-text text/worldmap/book1/chapter15.txt compile dialogue text/worldmap/book1/chapter15.bin
+	fe3-text text/worldmap/book1/chapter16.txt compile dialogue text/worldmap/book1/chapter16.bin
+	fe3-text text/worldmap/book1/chapter17.txt compile dialogue text/worldmap/book1/chapter17.bin
+	fe3-text text/worldmap/book1/chapter18.txt compile dialogue text/worldmap/book1/chapter18.bin
+	fe3-text text/worldmap/book1/chapter19.txt compile dialogue text/worldmap/book1/chapter19.bin
+	fe3-text text/worldmap/book1/chapter20.txt compile dialogue text/worldmap/book1/chapter20.bin
+	fe3-text text/worldmap/book2/chapter01.txt compile dialogue text/worldmap/book2/chapter01.bin
+	fe3-text text/worldmap/book2/chapter02.txt compile dialogue text/worldmap/book2/chapter02.bin
+	fe3-text text/worldmap/book2/chapter03.txt compile dialogue text/worldmap/book2/chapter03.bin
+	fe3-text text/worldmap/book2/chapter04.txt compile dialogue text/worldmap/book2/chapter04.bin
+	fe3-text text/worldmap/book2/chapter05.txt compile dialogue text/worldmap/book2/chapter05.bin
+	fe3-text text/worldmap/book2/chapter06.txt compile dialogue text/worldmap/book2/chapter06.bin
+	fe3-text text/worldmap/book2/chapter07.txt compile dialogue text/worldmap/book2/chapter07.bin
+	fe3-text text/worldmap/book2/chapter08.txt compile dialogue text/worldmap/book2/chapter08.bin
+	fe3-text text/worldmap/book2/chapter09.txt compile dialogue text/worldmap/book2/chapter09.bin
+	fe3-text text/worldmap/book2/chapter10.txt compile dialogue text/worldmap/book2/chapter10.bin
+	fe3-text text/worldmap/book2/chapter11.txt compile dialogue text/worldmap/book2/chapter11.bin
+	fe3-text text/worldmap/book2/chapter12.txt compile dialogue text/worldmap/book2/chapter12.bin
+	fe3-text text/worldmap/book2/chapter13.txt compile dialogue text/worldmap/book2/chapter13.bin
+	fe3-text text/worldmap/book2/chapter14.txt compile dialogue text/worldmap/book2/chapter14.bin
+	fe3-text text/worldmap/book2/chapter15.txt compile dialogue text/worldmap/book2/chapter15.bin
+	fe3-text text/worldmap/book2/chapter16.txt compile dialogue text/worldmap/book2/chapter16.bin
+	fe3-text text/worldmap/book2/chapter17.txt compile dialogue text/worldmap/book2/chapter17.bin
+	fe3-text text/worldmap/book2/chapter18.txt compile dialogue text/worldmap/book2/chapter18.bin
+	fe3-text text/worldmap/book2/chapter19.txt compile dialogue text/worldmap/book2/chapter19.bin
+	fe3-text text/worldmap/book2/chapter20.txt compile dialogue text/worldmap/book2/chapter20.bin
+	fe3-text text/worldmap/book2/chapter-e01.txt compile dialogue text/worldmap/book2/chapter-e01.bin
+	fe3-text text/worldmap/book2/chapter-e02-1.txt compile dialogue text/worldmap/book2/chapter-e02-1.bin
+
 lists:
 	fe3-text text/lists/chapters.json compile list text/lists/chapters.gen.asm
 	fe3-text text/lists/characters.json compile list text/lists/characters.gen.asm

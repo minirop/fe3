@@ -5969,7 +5969,8 @@ L8DF8F2:
 	sta $7F10F6
 	rts
 
-; TODO
+; TODO/unknown
+L8DF90F:
 .db $00 $00 $21 $04 $42 $08 $63 $0C
 .db $84 $10 $A5 $14 $C6 $18 $E7 $1C
 .db $08 $21 $29 $25 $4A $29 $6B $2D
@@ -6039,7 +6040,7 @@ L8DF99E:
 L8DF9C3:
 	rts
 
-L8DF9C4:
+L8DF9C4: ; prologue text it seems
 .db $30 $6D $0A $00
 .db $30 $80 $09 $24
 .db $40 $93 $07 $48

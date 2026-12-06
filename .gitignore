@@ -9,3 +9,5 @@ text/dialogues/*.bin
 text/descriptions/*.bin
 text/shop/*.bin
 text/arena/*.bin
+text/worldmap/book1/*.bin
+text/worldmap/book2/*.bin
