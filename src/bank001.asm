@@ -2777,7 +2777,7 @@ L819770:
 	phy
 	sep #$20
 	xba
-	lda #$0E
+	lda #$0E ; size of "item"
 	rep #$20
 	sta.l $004202
 	nop

@@ -3,2055 +3,8 @@
 
 .SECTION "Bank19" FORCE
 
-L938000: ; some weapons at 4BPP
-.db $FF $FF $FF $FF $FE $FF $FE $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FE $FF $FE
-.db $FF $FF $FF $FF $FF $FF $FE $FF
-.db $FF $FF $FF $FF $39 $FD $93 $DB
-.db $D7 $F7 $C7 $D7 $B3 $9F $7B $3F
-.db $FF $FF $F9 $FB $77 $71 $CF $E3
-.db $EF $E7 $97 $FF $3F $DF $7F $BB
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FE $FF
-.db $FE $FF $5D $FD $7D $FD $1B $FB
-.db $C7 $E7 $C5 $DF $97 $BF $31 $7F
-.db $FE $FE $9B $59 $F3 $75 $E7 $EB
-.db $FF $E7 $9D $FD $3D $DF $7F $B9
-.db $FF $FF $FF $FF $FF $FF $FE $FF
-.db $FF $FF $FF $FF $FE $FF $FD $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FE
-.db $FF $FF $FF $FF $FE $FE $FC $FD
-.db $FC $FF $1A $FF $75 $FF $2B $FF
-.db $E7 $8F $5D $CF $95 $AF $11 $7F
-.db $FE $FC $DD $1A $FB $F5 $F7 $EB
-.db $EF $F7 $3D $5D $7F $BD $FF $5D
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FE $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FE $FD $FD $FA $5B $B5 $FF $83
-.db $CF $B7 $CB $B7 $3F $C3 $BB $FF
-.db $FE $FE $FD $FF $5B $FF $FF $FF
-.db $CF $DF $CB $FF $FF $FF $7B $FF
-.db $FF $FF $FF $FF $FE $FE $FF $FF
-.db $FE $FE $FF $FF $FC $FF $FE $FE
-.db $FF $FF $FE $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FC $FC $FD $FC
-.db $FF $FF $FF $FF $F9 $7D $73 $7B
-.db $27 $77 $0F $9F $4F $9F $87 $63
-.db $FF $FF $F9 $FB $F7 $71 $EF $E3
-.db $DF $C7 $9F $FF $1F $3F $7F $7B
-.db $FF $FF $FF $FF $FE $FC $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FD $FF
-.db $FF $FF $FF $FF $FF $FD $FF $FF
-.db $FF $FF $FF $FF $FE $FF $FC $FD
-.db $FE $FF $F9 $DF $F5 $5F $6B $1F
-.db $F7 $AF $FF $81 $BF $87 $37 $13
-.db $FE $FE $FF $DB $5B $F7 $97 $EF
-.db $9F $EF $33 $CD $07 $FF $7B $DF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $3F $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $3F $3F
-.db $FF $FF $FF $FF $FE $FF $7D $FD
-.db $7D $FD $1B $FB $C7 $E7 $C7 $DF
-.db $FF $FF $FF $FF $FE $FE $BB $79
-.db $F3 $75 $E7 $EB $FF $E7 $9F $FF
-.db $FF $FF $FF $FF $FE $FF $FE $FF
-.db $FE $FF $FE $FF $FD $FF $FD $FF
-.db $FF $FF $FF $FF $FE $FE $FE $FE
-.db $FE $FE $FE $FE $FC $FD $FC $FD
-.db $BE $BF $AF $AF $99 $9D $F3 $DB
-.db $C7 $B7 $CB $B3 $B8 $88 $1F $7F
-.db $FE $FE $E9 $F9 $F7 $F1 $EF $E3
-.db $CF $E7 $4F $FF $3F $FF $7F $DF
-.db $FE $FE $FD $FC $FB $F9 $F7 $F3
-.db $EF $E7 $9F $CF $BF $DF $FF $FF
-.db $FC $FF $F9 $FE $F3 $FD $E7 $FB
-.db $CF $F7 $9F $AF $BF $9F $FF $FF
-.db $F3 $7F $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $73 $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FC $FE $F8 $FD $F1 $FB $E3 $F7
-.db $C7 $EF $8F $DF $9F $FF $FF $FF
-.db $FC $FD $F9 $FA $F3 $F5 $E7 $EB
-.db $CF $D7 $9F $AF $BF $9F $FF $FF
-.db $7F $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $7F $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FA $FE $F4 $FD $E8 $FB $D1 $F7
-.db $A3 $EF $C7 $DF $8F $FF $FF $FF
-.db $F9 $FA $F3 $F5 $E7 $EA $CF $D5
-.db $9F $AB $BF $D7 $BF $AF $FF $FF
-.db $37 $FF $7F $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $B7 $FF $7F $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FE $FF $FD $FF $FB
-.db $FF $F7 $FF $EF $BF $DF $FF $FF
-.db $FE $FF $FC $FE $F9 $FD $F3 $FB
-.db $E7 $F7 $CF $EF $9F $9F $FF $FF
-.db $FF $7F $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $7B $7F $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FB $FE $FA $F9 $FE $F9 $F9 $F5
-.db $D7 $E7 $CF $DF $BF $FF $7F $FF
-.db $F8 $FA $F5 $F1 $F1 $F8 $E7 $E1
-.db $CF $C7 $BF $8F $9F $9F $7F $7F
-.db $AB $6B $3F $7F $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $7D $3F $FF $3F $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FE $FE $FD $FC $FB $F9 $F7 $F3
-.db $EF $E7 $FF $EF $FF $FF $FF $FF
-.db $FC $FF $FB $FC $F7 $F9 $EF $F3
-.db $DF $F7 $DF $EF $BF $FF $7F $FF
-.db $7B $3B $FF $FB $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $BF $7F $FB $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $1F $BF $8F $DF $C4 $EE $E4 $FF
-.db $FD $FF $FF $FF $FF $FF $FF $FF
-.db $1F $5F $CE $AF $E4 $D5 $FF $F5
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $97 $BF $31 $7F $7F $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $3D $DF $7F $B9 $FF $7F $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FC $FE $F8 $FD $F1 $FB $E3 $F7
-.db $C7 $EF $CF $FF $BF $FF $FF $FF
-.db $FC $FD $F9 $FA $F3 $F5 $E7 $EB
-.db $CF $D7 $DF $CF $BF $BF $FF $FF
-.db $0B $FF $3F $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $F3 $8B $FF $3F $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FE $FE $FE $FF $FF
-.db $FF $FF $FF $FF $FE $FF $FE $FF
-.db $FF $FF $FD $FE $FB $FF $FF $FF
-.db $FF $FF $FF $FF $FE $FE $FE $FE
-.db $FC $FF $F9 $7F $73 $7F $67 $7F
-.db $7F $8F $9F $6F $9F $6F $63 $11
-.db $FF $FF $BC $7C $F9 $F9 $F3 $B3
-.db $77 $77 $9F $DF $9D $F7 $7F $ED
-.db $FF $FF $FF $FF $FF $FE $FD $FD
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FD $FF $FD $FE $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FC $FF $BA $FF $15 $3F $BB $8F
-.db $DF $A7 $7B $87 $71 $83 $FB $3B
-.db $BF $FD $BD $FB $FB $D7 $F7 $FF
-.db $DF $CF $7F $4B $7C $3F $FF $7F
-.db $FF $FF $FF $FF $FE $FF $FD $FF
-.db $FF $FF $FE $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FC $FF $FD $FF
-.db $FF $FF $FE $FE $FE $FF $FE $FF
-.db $7E $FE $7C $FE $F9 $1D $F3 $CB
-.db $DF $A7 $FF $83 $FF $8B $9C $FB
-.db $3D $7C $79 $F8 $F3 $F5 $F7 $FB
-.db $DF $CF $7F $CF $7E $FF $7C $DE
-.db $FF $FF $FF $FF $FE $FC $FF $FF
-.db $FF $FF $FF $FF $FE $FE $FD $FC
-.db $FF $FF $FF $FF $FF $FD $FD $FF
-.db $FF $FF $FF $FF $FF $FE $FF $FC
-.db $FE $FD $FB $F8 $75 $75 $BB $83
-.db $CF $B7 $4F $37 $F7 $07 $5B $9B
-.db $FE $FC $FF $F8 $BB $FD $FF $F7
-.db $CF $DF $CF $7F $FB $7F $7F $1F
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FE $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FE $FE $FF $FF $FF $FF $FF
-.db $FF $FF $FE $FE $DC $FE $39 $FD
-.db $33 $FB $87 $F7 $8D $FF $83 $FF
-.db $FF $FF $FD $FC $DB $D8 $F7 $71
-.db $EF $E3 $FF $F7 $DD $DD $FF $FF
-.db $FF $FF $FE $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FE
-.db $FF $FF $FE $FE $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FE $FF $FD $FE
-.db $FC $FF $FA $3F $B5 $BF $CB $DF
-.db $D7 $DF $E7 $A7 $DB $49 $BF $9D
-.db $FE $FC $DD $3B $FB $F7 $F7 $EF
-.db $3F $EF $7D $9F $FF $2D $EF $5D
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FE $FF $FE $FF $FF $FF $F7 $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FE $FE $FE $FE $FE $FF $F4 $F7
-.db $7E $FF $FF $7F $FD $19 $EB $D3
-.db $F7 $8F $FF $C3 $DF $8B $3F $19
-.db $7E $7E $79 $F9 $17 $F1 $DF $F3
-.db $9F $EF $03 $FF $2B $FF $78 $DF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FE $FD $FF $FC $FB $FB $F7 $F7
-.db $EF $EF $DF $DF $BF $BF $7F $7F
-.db $FE $FC $FF $FC $FF $FD $FF $FB
-.db $FF $F7 $FF $EF $FF $DF $FF $BF
-.db $FC $FE $F8 $FD $F1 $FB $E3 $F7
-.db $C7 $EF $8F $DF $1F $BF $3F $FF
-.db $FC $FD $F9 $FA $F3 $F5 $E7 $EB
-.db $CF $D7 $9F $AF $3F $5F $7F $3F
-.db $3B $F9 $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $3D $FD $FF $FB $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FA $FF $FB $FC $FD $FB $D7 $FB
-.db $FD $E3 $CF $FF $BF $FF $FF $FF
-.db $FB $FB $FB $F8 $FF $FB $DF $DB
-.db $DD $E1 $DF $DF $BF $BF $FF $FF
-.db $FF $7B $B7 $77 $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $7B $B9 $3F $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FD $FF $FE $FF $FD $FD $FB $FB
-.db $F7 $F7 $EF $EF $DF $DF $3F $BF
-.db $FC $FD $FD $FE $F9 $FF $F3 $FF
-.db $E7 $FF $CF $FF $9F $FF $3F $7F
-.db $1B $FF $F3 $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $DB $9F $F3 $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FA $F9 $F5 $F2 $EA $E4 $D5 $C9
-.db $AB $93 $57 $27 $2F $4F $1F $9F
-.db $FE $F8 $FD $F0 $FB $E0 $F7 $C1
-.db $EF $83 $DF $07 $BF $8F $7F $5F
-.db $BB $3B $7F $7B $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $3F $F7 $7B $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FE $FF $FC $FF $F8 $FF
-.db $F0 $FF $C1 $FF $03 $FF $CF $FF
-.db $FF $FF $FF $FF $FF $FE $FE $FE
-.db $FE $FC $FD $F9 $33 $03 $CF $CF
-.db $33 $FF $77 $FF $7F $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $BF $BB $6F $77 $7F $7F $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FE $FE $FD $F9 $FB $F3
-.db $F7 $E7 $FF $DF $FF $FF $FF $FF
-.db $F9 $FE $FB $FD $F6 $FB $EF $F7
-.db $DF $EF $EF $DF $BF $FF $7F $FF
-.db $7D $3F $FF $7F $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FD $BD $FF $7F $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $F6 $FE $F4 $FC $D9 $F9 $D7 $F1
-.db $EF $E7 $9F $C7 $FF $DF $FF $FF
-.db $F4 $F7 $F1 $F7 $D3 $DF $C6 $D9
-.db $CF $F7 $9B $A7 $BF $DF $FF $FF
-.db $6F $1F $FF $7F $FF $FF $7F $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $EF $8F $FF $7F $FF $FF $7F $7F
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FE $FE $FD $FD $EB $FB $FF $F7
-.db $FB $FF $AF $EF $DF $FF $7F $FF
-.db $FF $FF $FF $FE $EF $ED $FF $F3
-.db $CB $FB $DF $FF $BF $FF $7F $7F
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $7F $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FC $FF $FC $FF $F9 $FF $F3 $FF
-.db $E7 $FF $CF $FF $9F $FF $3F $FF
-.db $FC $FE $FC $FF $FF $FB $FF $F7
-.db $FF $EF $FF $DF $FF $BF $FF $7F
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FD $F7 $FC $FB $FD $F5 $FB
-.db $EF $F7 $DF $EF $BF $DF $7F $BF
-.db $FE $FD $F7 $F4 $FB $FF $F5 $FD
-.db $EF $FF $DF $FF $BF $FF $7F $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FC $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FE $FF $FF $FE
-.db $FD $FF $FC $FF $F9 $FF $F3 $FF
-.db $E7 $FF $8F $FF $1F $7F $BF $3F
-.db $FC $FF $FC $FF $FF $FB $FF $F7
-.db $FF $EF $FF $DF $FF $BF $FF $7F
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FE $FF $FD $FF $FD $FF $FD
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FE $FF $FD $FF $FD $FF $FD $FF
-.db $FE $ED $FF $DC $F9 $BF $F3 $BF
-.db $E7 $7F $CF $FF $9F $FF $3F $FF
-.db $EE $FC $DF $FC $BF $FB $BF $F7
-.db $7F $EF $FF $DF $FF $BF $FF $7F
-.db $FF $FF $FF $FF $FF $FF $BF $FF
-.db $BF $FF $FF $FF $FF $FF $EF $FF
-.db $FF $FF $FF $FF $FF $FF $BF $BF
-.db $9F $BF $DF $FF $CF $DF $C7 $CF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FE $FE $FD $FD
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FE
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FD $FF $F9 $FE $F6 $FD
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FD $FD $F9 $F9 $F6 $F7
-.db $FF $FD $FF $FC $FB $FD $F7 $FB
-.db $EF $F7 $5F $AF $3F $5F $BF $3F
-.db $FE $FD $FF $FC $FB $FF $F7 $FF
-.db $EF $FF $5F $7F $BF $FF $DF $7F
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FE $FF $FD $FF $FB $FF $F7 $FF
-.db $EF $FF $DF $FF $BF $FF $7F $FF
-.db $FE $FE $FF $FD $FF $FB $FF $F7
-.db $FF $EF $FF $DF $FF $BF $FF $7F
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FC $FF $F9 $FE $F4
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FC $FF $F9 $FF $F5
-.db $F7 $FD $CF $FC $BB $F9 $B7 $F3
-.db $AF $E7 $DF $EF $BF $5F $7F $3F
-.db $FE $F5 $FF $CC $FD $BF $FB $BF
-.db $F7 $BF $EF $DF $5F $BF $BF $FF
-.db $FE $FF $EC $FF $E9 $FF $EB $F7
-.db $D1 $EF $AF $DF $DF $FF $7F $FF
-.db $FF $FE $FF $ED $FF $EB $FF $E7
-.db $FF $C9 $FF $9F $BF $FF $7F $7F
-.db $7F $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $EE $FF $FD $FE $FF $F5 $FB $EB
-.db $F6 $D7 $EF $EF $BF $FF $7F $FF
-.db $E6 $EF $F5 $FF $FB $F7 $F4 $EF
-.db $EE $DE $DF $FF $BF $BF $7F $7F
-.db $FF $7F $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FD $FE $FA $FF $F5 $FF $EB $FF
-.db $D7 $FF $AF $FF $9F $FF $7F $FF
-.db $FF $FC $FD $FA $FB $F5 $F7 $EB
-.db $EF $DF $DF $BF $BF $BF $7F $7F
-.db $7F $FF $7F $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $BF $7F $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FE $FE $FD $FD $FB $F3 $EB
-.db $E7 $D7 $CF $AF $9F $DF $7F $FF
-.db $FE $FF $DD $FF $E7 $FB $F7 $E7
-.db $EB $CF $DD $9F $BF $BF $7F $7F
-.db $7F $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $CF $CF $F7 $F7 $F7 $F7 $FB $FB
-.db $FB $FB $FD $FD $FD $FD $FF $FF
-.db $F7 $C7 $DF $FB $FF $FB $FF $FD
-.db $FF $FD $FF $FE $FF $FE $FF $FF
-.db $FB $FB $F7 $F7 $EF $EF $DF $DF
-.db $BF $BF $FF $FF $FF $FF $FF $FF
-.db $FF $FD $FF $FB $FF $F7 $FF $EF
-.db $FF $DF $FF $BF $FF $FF $FF $FF
-.db $FD $FE $FA $FF $F5 $FF $EB $FF
-.db $D7 $FF $AF $FF $9F $FF $7F $FF
-.db $FD $FE $F8 $FF $F1 $FF $E3 $FF
-.db $C7 $FF $8F $FF $9F $BF $7F $FF
-.db $7F $BF $9F $7F $BF $FF $7F $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $7F $FF $9F $9F $BF $BF $7F $7F
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FE $FF $FD $FF $FB $FF $F7 $FF
-.db $DF $EF $FF $EF $BF $FF $7F $FF
-.db $FF $FE $FF $FD $FF $FB $FF $F7
-.db $DF $CF $DF $EF $BF $BF $7F $7F
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FD $EC $FE $F8 $FD $F0 $F3 $E3
-.db $E7 $C6 $DF $9F $FF $BF $FF $7F
-.db $FA $EF $FD $FB $FB $F6 $FF $EF
-.db $FF $DE $EF $BF $DF $BF $FF $7F
-.db $7F $5F $FF $1F $FF $BF $FF $7F
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $DF $FF $1F $FF $BF $FF $7F
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $DF $DF $EF $EF $EF $EF $EF $EF
-.db $EF $EF $EF $EF $EF $EF $FF $FF
-.db $FF $FF $BF $FF $FF $FF $F7 $FF
-.db $FB $FF $FD $F7 $FE $F7 $EF $F3
-.db $FF $FF $FD $FF $E3 $FF $E1 $FF
-.db $C3 $FF $CF $FF $BF $FF $FF $FF
-.db $FF $FF $F5 $FD $FB $F3 $F7 $E3
-.db $EF $E7 $DF $DF $BF $BF $7F $FF
-.db $DF $DF $EF $EF $EF $EF $EF $EF
-.db $EF $EF $EF $EF $EF $EF $FF $FF
-.db $FF $FF $BF $FF $FE $FF $F7 $FF
-.db $FB $FF $FC $F7 $FF $F7 $EF $F3
-.db $FF $FF $FF $FF $FF $FF $FD $FF
-.db $E7 $FF $E9 $FF $D3 $FF $EF $FF
-.db $FF $FF $FF $FF $FF $FF $75 $FD
-.db $7B $F7 $F7 $EB $EF $F7 $DF $FF
-.db $DF $FF $8F $FF $AF $FF $AF $FF
-.db $EF $FF $E7 $FF $E7 $FF $F3 $FF
-.db $FF $DF $FF $8F $FF $AF $B7 $AF
-.db $FB $EF $FD $EF $FE $EF $EF $FF
-.db $FF $FF $FD $FF $EB $EF $F5 $FD
-.db $CB $DB $CF $EF $BF $FF $7F $FF
-.db $FF $FF $F5 $FD $F3 $E3 $E3 $E1
-.db $E7 $C3 $DF $CF $BF $BF $7F $7F
-.db $EF $FF $D7 $FF $F7 $FF $F7 $FB
-.db $F7 $FF $CF $F7 $EF $F7 $EF $F7
-.db $EF $FF $D7 $FF $D7 $FF $F7 $FF
-.db $F3 $FF $CD $DF $EE $FF $EF $FF
-.db $FF $FF $FD $FF $E3 $FF $E1 $FF
-.db $C3 $FF $CF $FF $BF $FF $7F $FF
-.db $FF $FF $F5 $FD $FB $F3 $F7 $E3
-.db $EF $E7 $DF $DF $FF $BF $FF $7F
-.db $FF $E7 $FF $F3 $FF $F3 $FF $EF
-.db $FF $E7 $FF $E7 $FF $E7 $EF $F7
-.db $F7 $EF $DB $F7 $BB $F7 $F7 $EF
-.db $F3 $EF $F5 $EF $F6 $EF $E7 $EF
-.db $FF $FF $FF $FD $EB $EB $F5 $F5
-.db $CB $CB $CF $CF $BF $BF $7F $7F
-.db $FF $FF $F7 $FD $F7 $E7 $EB $E9
-.db $F7 $D3 $FF $EF $FF $FF $FF $FF
-.db $FF $9F $FF $DF $FF $DF $FF $DF
-.db $EF $CF $EF $CF $EF $C7 $FF $CF
-.db $FF $9F $7F $DF $EF $DF $F7 $DF
-.db $EB $DF $ED $DF $FE $D7 $FF $CF
-.db $FF $FF $FF $FD $F7 $F3 $EB $E3
-.db $F7 $E7 $FF $DF $FF $BF $7F $FF
-.db $FF $FF $F7 $FD $FF $EB $FF $F5
-.db $FF $CB $FF $CF $FF $BF $7F $7F
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FC $FF $F3 $FF $EF $FF $DF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FC $FC $F0 $F0 $E0 $E0 $C0 $C0
-.db $FF $FF $FF $FF $FF $FF $FE $FF
-.db $7D $FD $FB $FB $F7 $F7 $EF $EF
-.db $FF $FF $FF $FF $FF $FF $FE $FE
-.db $7F $7E $FF $FD $FF $FB $FF $F7
-.db $FF $FF $FF $FF $FF $FF $FC $FB
-.db $F7 $EF $F1 $DF $EF $BF $DF $FF
-.db $FF $FF $FF $FF $FF $FF $FC $F8
-.db $F1 $E7 $EF $D1 $D3 $A3 $A3 $C3
-.db $FF $FF $FF $FF $FC $FF $F9 $FF
-.db $F2 $FF $E6 $FF $CE $FF $9D $FF
-.db $FF $FF $FF $FF $FD $FD $FF $FB
-.db $FF $F6 $FF $EE $FF $DE $FF $BD
-.db $F2 $F3 $FD $FD $FA $FE $FE $F6
-.db $FF $FF $DF $FF $FF $FF $FF $FF
-.db $FE $FC $FF $FE $FB $FB $FF $F7
-.db $EF $FF $DF $DF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $81 $81 $FE $FE $FF $FF $FF $FF
-.db $BF $FF $DF $FF $EF $7F $F7 $1F
-.db $7F $FF $FF $FF $FD $FF $FF $FF
-.db $F3 $F3 $7D $FD $BE $FE $FE $DE
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FD $7F $7E $8F $BF $BD $DF
-.db $AB $FF $F7 $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $81 $81 $FE $FE $FF $FF $FF $FF
-.db $BF $FF $73 $FF $EF $7F $F7 $1F
-.db $7F $FF $FF $FF $FD $FF $FF $FF
-.db $F0 $FF $FC $FF $FA $FF $EE $FF
-.db $E7 $FF $DF $FF $FF $FF $FF $FF
-.db $FE $F2 $FF $FD $FB $FA $E7 $EE
-.db $E7 $E7 $DF $DF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $7F $FF $1F $FF
-.db $81 $FF $FC $FF $F1 $FF $FF $FF
-.db $BF $FF $DF $FF $EF $FF $F7 $FF
-.db $7F $81 $FF $FC $F7 $F1 $FF $FF
-.db $F6 $FB $F5 $FB $F7 $F8 $D0 $FF
-.db $CF $FF $DF $FF $FF $FF $FF $FF
-.db $F7 $FE $F7 $FD $F7 $FF $D8 $D7
-.db $DF $CF $C7 $DF $BF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $F7 $E1 $1F
-.db $1E $FF $DD $FF $FF $FF $FF $FF
-.db $BF $FF $DF $FF $EF $FF $E1 $FF
-.db $1E $FF $D9 $DF $FF $FF $FF $FF
-.db $FE $F2 $FD $F1 $FF $F8 $F7 $F4
-.db $EF $EF $DF $FF $FF $FF $FF $FF
-.db $FB $F7 $FB $F7 $FC $FB $DF $FC
-.db $DF $FF $C7 $DF $BF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $F9 $FF $08
-.db $7F $86 $FF $FF $FF $FF $FF $FF
-.db $BF $FF $DF $FF $E9 $FF $06 $F9
-.db $7F $06 $FD $FF $FB $FF $FF $FF
-.db $EB $C2 $FB $F1 $FC $E8 $FF $F4
-.db $BE $EA $BF $DE $FF $FF $7F $FF
-.db $EB $D6 $BF $F5 $FE $EB $FF $F4
-.db $BE $AB $BF $9E $8D $FF $7F $7F
-.db $FF $FF $FF $FF $FF $FF $FF $BF
-.db $9F $1F $FF $00 $FF $FE $FF $FF
-.db $BF $FF $DF $FF $EF $FF $F7 $BF
-.db $DB $7F $FF $00 $FF $FE $FD $FF
-.db $DC $FC $B8 $F8 $B0 $F0 $B1 $F1
-.db $B3 $F2 $FE $FC $F7 $F7 $EF $FF
-.db $C3 $C0 $87 $80 $8F $80 $8E $80
-.db $BC $B0 $F9 $F8 $FF $FF $EF $EF
-.db $5F $5F $3F $3F $FF $BF $BF $3F
-.db $3F $3F $5F $7F $BF $FF $FF $FF
-.db $FF $6F $FF $5F $3F $3F $7F $3F
-.db $DF $1F $BF $1F $5F $3F $FF $FF
-.db $53 $F3 $B1 $F1 $A3 $62 $E7 $65
-.db $FD $FB $F5 $FF $FF $FF $EF $FF
-.db $2F $43 $4E $80 $DC $00 $F9 $61
-.db $F2 $F1 $F9 $F5 $F7 $FF $EF $EF
-.db $3B $FF $F7 $7F $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $7B $7F $77 $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $F8 $F7
-.db $EF $DF $F1 $BF $AF $FF $D9 $79
-.db $FF $FF $FF $FF $FF $FF $F8 $F0
-.db $E3 $CF $CD $B1 $93 $A3 $A7 $41
-.db $FD $FE $FF $FC $F9 $FF $73 $FF
-.db $E7 $FF $CF $FF $9F $FF $3F $FF
-.db $FD $FC $FF $FC $FF $FB $7F $77
-.db $FF $EF $FF $DF $FF $BF $FF $7F
-.db $FF $FF $FF $FF $FE $FD $F9 $F7
-.db $EF $FF $FF $DF $F3 $FF $A7 $FF
-.db $FF $FF $FF $FF $FE $FC $F9 $F1
-.db $E1 $EF $E3 $DF $8F $F3 $9B $A3
-.db $FF $FF $FF $FC $7F $FC $FB $FD
-.db $F7 $FB $EF $F7 $DF $EF $BF $DF
-.db $FF $FF $FF $FC $7F $7C $FB $FF
-.db $F7 $FF $EF $FF $DF $FF $BF $FF
-.db $FF $FF $FF $FF $FF $FF $FE $FB
-.db $EF $FF $FC $DD $F1 $B1 $A1 $E1
-.db $FF $FF $FF $FF $FF $FF $FC $FA
-.db $E1 $EF $E2 $DE $CF $BF $9F $BF
-.db $FF $FF $FD $FE $FF $F4 $FB $F9
-.db $F7 $F2 $EF $E7 $DF $CF $BF $9F
-.db $FF $FF $FD $FC $FF $F4 $3D $FF
-.db $FB $FE $F7 $FF $EF $FF $DF $FF
-.db $FF $FF $FF $FF $FF $FF $F3 $FF
-.db $FC $FF $FE $FF $45 $47 $C3 $C3
-.db $FF $FF $FF $FF $FF $FF $F3 $F3
-.db $F0 $F0 $E0 $E0 $F9 $C1 $BC $80
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $BF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $3F $3F
-.db $FF $FF $FF $FF $DF $FF $AD $FF
-.db $13 $FF $C3 $FC $E5 $FF $F2 $FF
-.db $FF $FF $FF $FF $DF $DF $9D $BD
-.db $6B $5B $F7 $E4 $EB $E7 $FD $FB
-.db $FF $FF $FF $FF $FF $FF $FF $9F
-.db $FF $FF $FF $8F $FF $DF $FF $BF
-.db $F7 $FF $EF $FF $DF $FF $FF $9F
-.db $3F $FF $77 $8F $EF $DF $DF $BF
-.db $DF $DF $E7 $EF $F6 $F7 $F8 $FB
-.db $99 $DF $62 $EE $E7 $FF $CB $FB
-.db $FF $FF $F7 $F7 $FF $FE $DF $FD
-.db $FF $AB $FF $17 $FF $CB $FF $D5
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $7F $7F $BF $9F
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $EF $DF
-.db $FF $FF $FF $FF $FF $FF $BF $BF
-.db $DF $DF $E8 $E8 $F7 $F7 $FB $FB
-.db $FF $FF $FF $FF $FF $BF $FF $5F
-.db $3F $EF $3F $D7 $FF $CB $FF $E5
-.db $FF $FF $FF $FF $DB $FB $F3 $F3
-.db $E8 $E8 $1D $1D $E3 $E3 $FF $FF
-.db $FF $FF $E3 $EB $C5 $C1 $CD $C1
-.db $D7 $E1 $FF $E3 $FF $FF $FF $FF
-.db $FF $FF $FF $F8 $FF $FA $FE $D8
-.db $DF $8C $AF $8F $F7 $F7 $FB $FB
-.db $FF $FF $F8 $FF $F9 $FE $FB $DD
-.db $EC $BF $DF $F7 $FF $CB $FF $E5
-.db $FF $FF $FF $FF $FF $7F $FF $7F
-.db $7F $3F $FF $3F $FF $DF $FF $EF
-.db $FF $FF $FF $FF $7F $FF $7F $FF
-.db $BF $FF $3F $FF $DF $FF $EF $FF
-.db $D1 $71 $53 $F2 $76 $F4 $FD $F9
-.db $EF $FF $FE $DF $FF $FF $FD $FF
-.db $AE $40 $2C $40 $79 $70 $F2 $F0
-.db $FC $EC $FF $DE $BE $FF $FC $FD
-.db $7F $FF $7F $7F $EF $FF $BF $EF
-.db $5F $FF $FF $DF $7F $BF $FF $FF
-.db $FF $FF $EF $7F $0F $2F $5F $2F
-.db $9F $5F $3F $DF $7F $3F $FF $FF
-.db $ED $7D $E9 $79 $73 $B2 $FE $FC
-.db $EF $F7 $EF $F7 $DF $FF $BF $FF
-.db $93 $61 $96 $60 $7C $30 $79 $F8
-.db $6F $E7 $EF $F7 $DF $FF $BF $BF
-.db $7F $BF $FF $7F $7F $7F $FF $3F
-.db $8F $7F $DF $FF $FF $FF $7F $FF
-.db $7F $FF $7F $7F $FF $7F $F7 $FF
-.db $8F $FF $DF $FF $BF $FF $7F $7F
-.db $E3 $60 $E7 $61 $7F $F2 $DF $CC
-.db $DB $CB $FF $F3 $7B $FB $FF $FF
-.db $9C $7F $98 $7E $70 $7C $E8 $F9
-.db $E7 $F3 $B3 $FF $7F $7F $F7 $FF
-.db $7F $3F $FB $7F $D7 $1F $9F $1F
-.db $37 $3F $FF $FF $C7 $FF $FF $FF
-.db $BF $FF $7B $7B $27 $F7 $6F $FF
-.db $C7 $F7 $9F $FF $C7 $C7 $FF $FF
-.db $E1 $A1 $B1 $91 $99 $89 $CB $C3
-.db $FD $FD $FF $FF $FF $FF $FF $FF
-.db $9E $80 $CE $80 $E7 $81 $B7 $87
-.db $FF $FB $FF $FD $FF $FF $FF $FF
-.db $DD $FF $FB $FB $F7 $F7 $EF $EF
-.db $DF $DF $BF $BF $7F $7F $FF $FF
-.db $1D $1D $7F $7D $FF $FB $FF $F7
-.db $FF $EF $FF $DF $FF $BF $FF $7F
-.db $A1 $FF $F0 $FF $F2 $FF $F1 $FF
-.db $F3 $FF $C0 $FF $88 $FF $F7 $F7
-.db $9E $A5 $FF $F6 $FE $F6 $FD $F5
-.db $FB $F3 $DF $C0 $E7 $AF $EF $F7
-.db $BF $7F $1F $DF $5F $FF $2F $FF
-.db $8F $FF $01 $FF $18 $FF $F7 $F7
-.db $9F $1F $7F $5F $BF $7F $D7 $A7
-.db $FF $9F $FD $01 $E7 $FF $EF $F7
-.db $9D $FD $F6 $F6 $FB $FB $FB $FB
-.db $FB $FB $EF $EF $BF $BF $F7 $F7
-.db $FF $B2 $EF $F9 $FF $FC $FF $FE
-.db $FF $FF $FF $F0 $E7 $D8 $EF $FF
-.db $DF $CF $EF $EF $7F $7F $BF $BF
-.db $DF $DF $FF $FF $FF $FF $F7 $F7
-.db $F7 $EF $FF $7F $FF $BF $FF $5F
-.db $FF $2F $FF $01 $E7 $18 $EF $FF
-.db $FD $FD $E6 $F6 $FB $FB $FB $FB
-.db $FB $FB $EF $EF $BF $BF $F7 $F7
-.db $FF $F2 $EF $E9 $FF $FC $FF $FE
-.db $FF $FF $FF $F0 $E7 $D8 $EF $FF
-.db $7F $7F $BF $BF $7F $7F $BF $BF
-.db $DF $DF $FF $FF $FF $FF $F7 $F7
-.db $BF $FF $FF $7F $FF $BF $FF $5F
-.db $FF $2F $FF $01 $E7 $18 $EF $FF
-.db $FD $FD $F6 $F6 $FB $FB $FB $FB
-.db $FB $FB $EF $EF $BF $BF $F7 $F7
-.db $FF $F2 $EF $F9 $FF $FC $FF $FE
-.db $FF $FF $FF $F0 $E7 $D8 $EF $FF
-.db $FF $FF $BF $BF $5F $5F $BF $BF
-.db $DF $DF $FF $FF $FF $FF $F7 $F7
-.db $FF $FF $DF $7F $FF $BF $FF $5F
-.db $FF $2F $FF $01 $E7 $18 $EF $FF
-.db $FF $FC $FF $FD $FF $FC $EF $CE
-.db $D7 $86 $E3 $CB $E5 $F1 $FA $F0
-.db $FC $FF $FC $FF $DD $FE $BE $DF
-.db $3E $EF $D7 $F7 $EF $EB $F7 $FD
-.db $FF $7F $FF $1F $BF $9F $1F $0F
-.db $9F $0F $FF $87 $FF $E7 $DF $7B
-.db $7F $FF $9F $7F $5F $FF $EF $FF
-.db $6F $FF $87 $FF $E7 $FF $1B $DF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FE $FF $FD $FF $EB
-.db $FB $F1 $FF $E7 $EF $A7 $FF $8F
-.db $FF $FF $FE $FF $FD $FF $EB $FF
-.db $F5 $FF $EF $F7 $B7 $FF $AF $DF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FE $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FD $FF $F9 $FF $F7 $FF $F3 $FF
-.db $FF $FF $EF $FF $D7 $FF $AF $FF
-.db $FF $FD $FF $FF $FF $F7 $FF $FB
-.db $EF $EF $BF $BF $DF $DF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FD $FD
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FD
-.db $FF $FF $FE $FE $FF $FF $EF $EF
-.db $F1 $F5 $FF $FF $A7 $B7 $2F $2F
-.db $FF $FF $FF $FE $FD $FD $FB $EB
-.db $FF $F5 $E7 $E7 $FF $B7 $DF $0F
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FB $FB
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FE $FA
-.db $FF $FF $FF $FF $FF $FF $F7 $F7
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FD $FD $FF $FF $EB $EB $FF $F7
-.db $D7 $D7 $7F $7F $DF $DF $BF $BF
-.db $FF $FF $FF $FE $FE $F8 $FD $F0
-.db $FB $F0 $FB $F0 $FA $F0 $FD $F8
-.db $FF $FF $FE $FF $F9 $FF $F2 $FF
-.db $F6 $FD $F5 $FE $F5 $FF $FA $FF
-.db $FF $FF $FF $1F $3F $03 $FF $17
-.db $DF $0B $FF $1F $BF $05 $EF $0F
-.db $FF $FF $1F $FF $C3 $FF $97 $7F
-.db $6B $BF $1F $FF $C5 $7F $1F $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $F9 $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FE $FF $FE $F9 $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $3F $FF $FF $FF $1F $FF $BF
-.db $F7 $FF $EE $FF $DD $FF $BB $FF
-.db $F0 $3F $7D $FF $EB $1F $DF $BF
-.db $FF $FF $FF $FF $DE $FF $8C $FF
-.db $D8 $FF $F0 $FF $F8 $FF $FC $FF
-.db $FF $FF $FF $FF $FF $DF $FF $BE
-.db $FF $FE $FE $F8 $FF $FE $FF $FF
-.db $F7 $FF $63 $FF $37 $FF $1F $FF
-.db $0F $FF $07 $FF $0F $FF $1B $FF
-.db $FF $F7 $FF $EF $FF $7F $7F $3F
-.db $7F $3F $3F $0F $7F $3F $FF $7B
-.db $9D $E0 $FE $F0 $FF $F2 $FF $F3
-.db $FF $F3 $C0 $E0 $AF $98 $F7 $F7
-.db $9B $86 $F9 $F7 $FA $F7 $FB $F7
-.db $FB $F7 $DF $DF $C0 $EF $EF $FF
-.db $7F $1D $BF $1F $5B $1F $AF $07
-.db $DF $8F $01 $03 $FF $18 $F7 $F7
-.db $BD $DF $DF $7F $FB $BB $7F $D7
-.db $AF $FF $FD $FD $00 $FF $EF $FF
-.db $FF $FE $FF $FA $FF $B8 $FA $90
-.db $B7 $00 $AE $00 $D8 $80 $F7 $C0
-.db $FE $FF $FA $FF $B9 $FE $95 $FF
-.db $4B $FC $7B $D5 $B7 $EF $C8 $FF
-.db $BF $97 $FF $1F $FF $3F $FF $2F
-.db $EF $0B $FF $03 $AB $00 $FF $C7
-.db $D7 $FF $5F $BF $3F $FF $2F $FF
-.db $1B $FF $B3 $4F $5C $F7 $C7 $FF
-.db $FB $FF $BA $FF $B0 $FF $94 $FF
-.db $00 $FF $10 $FF $B4 $FF $FC $FF
-.db $FB $FB $BA $BA $B5 $B1 $92 $92
-.db $6F $04 $6E $24 $CB $CA $FC $FC
-.db $5F $FF $5F $FF $1B $FF $4B $FF
-.db $01 $FF $24 $FF $65 $FF $1F $FF
-.db $7F $7F $4F $4F $13 $13 $2B $0B
-.db $75 $21 $D8 $50 $81 $81 $BF $1F
-.db $FC $FC $F9 $F9 $EB $EB $E0 $E6
-.db $D7 $DF $CA $DB $CD $CD $E4 $E4
-.db $FF $FC $FE $F8 $FC $E8 $FF $E6
-.db $E8 $C8 $F5 $D1 $F2 $C0 $FB $E0
-.db $97 $D7 $4F $4F $3F $3F $BF $BF
-.db $1F $1F $BF $BF $7F $7F $FF $FF
-.db $7F $57 $BF $0F $DF $1F $7F $3F
-.db $FF $1F $FF $BF $FF $7F $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FB $FB $FF $FF $FB $FB $ED $ED
-.db $EF $EF $F5 $F5 $AA $AA $F7 $F7
-.db $5D $59 $F5 $F5 $DF $DB $FF $ED
-.db $FF $FF $FF $FF $FF $FF $7F $7F
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $5F $5F $BF $BF $FF $FF $FF $7F
-.db $DF $DF $7F $7F $FF $FF $FF $FF
-.db $FF $FC $FF $FF $F0 $FF $E0 $FF
-.db $C0 $C1 $FE $80 $FF $FE $FF $FF
-.db $FC $FF $FF $FF $E0 $E0 $C0 $C0
-.db $FE $FE $FF $FF $FF $FF $FF $FF
-.db $FF $3F $FF $FF $87 $FF $83 $FF
-.db $81 $C1 $3F $00 $FF $3F $FF $FF
-.db $3F $FF $FF $FF $83 $83 $01 $01
-.db $3F $3F $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FE $F2 $FD $E4 $FB
-.db $C0 $C1 $FE $80 $FF $FE $FF $FF
-.db $FF $FF $FF $FE $E2 $E0 $C4 $C0
-.db $FE $FE $FF $FF $FF $FF $FF $FF
-.db $FF $7F $FF $FF $87 $FF $83 $FF
-.db $81 $C1 $3F $00 $FF $3F $FF $FF
-.db $BF $7F $7F $FF $83 $83 $01 $01
-.db $3F $3F $FF $FF $FF $FF $FF $FF
-.db $F6 $FF $E3 $FF $F0 $FF $E0 $FF
-.db $C0 $C1 $FE $80 $FF $FE $FF $FF
-.db $FF $F7 $FF $EF $E0 $E0 $C0 $C0
-.db $FE $FE $FF $FF $FF $FF $FF $FF
-.db $31 $FF $7B $FF $87 $FF $83 $FF
-.db $81 $C1 $3F $00 $FF $3F $FF $FF
-.db $FF $F7 $FF $FF $83 $83 $01 $01
-.db $3F $3F $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FE $FF $F8 $FE
-.db $F8 $FF $F8 $FF $F8 $FF $F8 $FE
-.db $FF $FF $FF $FF $FF $FE $FB $F8
-.db $F7 $FB $E7 $F8 $F7 $FB $FB $F8
-.db $FF $FF $F1 $F9 $1F $9F $C3 $E3
-.db $FF $FF $00 $E0 $FF $FF $3F $3F
-.db $FF $FF $FF $F9 $FF $9F $FF $E3
-.db $FF $FF $FF $60 $FF $FF $FF $3F
-.db $FF $FF $FF $F0 $FE $D8 $EF $E0
-.db $FB $F0 $FD $F8 $FF $F8 $FF $EC
-.db $FF $FF $F0 $FF $DB $FD $F1 $FE
-.db $F6 $FD $FB $FE $F8 $FF $ED $FE
-.db $FF $FF $FF $1F $7F $3F $FF $7F
-.db $BF $1F $FF $7F $FF $3F $FF $4F
-.db $FF $FF $1F $FF $BF $FF $FF $7F
-.db $7F $DF $FF $7F $3F $FF $5F $EF
-.db $F7 $FF $F7 $FF $DD $FF $E3 $FF
-.db $23 $FC $E2 $FF $DD $FF $F7 $FF
-.db $FF $FF $FF $F7 $F7 $DD $F7 $F3
-.db $C3 $E0 $F7 $F2 $F7 $DD $FF $F7
-.db $FF $FF $FF $FF $FF $FF $5D $FF
-.db $40 $A0 $EB $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $BF $FF $FF $DD
-.db $FF $BC $FF $EF $F7 $FF $FF $FF
-.db $FF $FF $FF $FB $FF $BB $FF $B1
-.db $FB $91 $F9 $00 $9D $00 $AB $00
-.db $FF $FF $FB $FF $BB $FF $B1 $FF
-.db $95 $FF $06 $FF $6A $F7 $7C $D7
-.db $FF $FF $FF $FF $FF $F7 $FF $D7
-.db $FF $C3 $E7 $83 $9F $01 $57 $03
-.db $FF $FF $FF $FF $F7 $FF $D7 $FF
-.db $C3 $FF $9B $FF $71 $EF $BB $EF
-.db $FF $FF $FF $FF $FC $FF $F8 $FF
-.db $E8 $FF $D0 $FF $E8 $FF $F8 $FF
-.db $FF $FF $FC $FF $FB $FD $F7 $FB
-.db $E7 $E9 $CF $D0 $E7 $E9 $F7 $FB
-.db $9F $FF $78 $FC $0F $CF $21 $B1
-.db $FF $FF $00 $FC $FF $FF $0F $8F
-.db $7F $9F $FF $78 $FF $CF $FF $A1
-.db $FF $FF $FF $04 $FF $FF $FF $8F
-.db $FA $FF $F9 $FE $FA $FF $F9 $FE
-.db $FA $FF $F9 $FE $FA $FF $F9 $FE
-.db $FF $FE $FF $FC $FF $FE $FF $FC
-.db $FF $FE $FF $FC $FF $FE $FF $FC
-.db $6F $BF $8F $FF $6F $BF $8F $FF
-.db $6F $BF $8F $FF $6F $BF $8F $FF
-.db $FF $BF $7F $DF $FF $BF $7F $DF
-.db $FF $BF $7F $DF $FF $BF $7F $DF
-.db $BB $FF $B1 $FF $1B $FF $BE $FF
-.db $BC $FF $C0 $FF $FC $FF $EE $FF
-.db $FF $FF $FF $FB $FF $BF $FF $FF
-.db $FF $FE $DE $CC $FF $FE $FF $FF
-.db $7F $FF $6F $FF $47 $FF $2F $FF
-.db $1F $FF $01 $FF $1F $FF $3B $FF
-.db $7F $7F $FF $7F $FF $EF $FF $7F
-.db $7F $3F $3D $19 $7F $3F $FF $7F
-.db $FF $FF $FF $FF $FE $FE $F5 $F4
-.db $FB $F8 $F7 $F7 $FF $FC $FF $F8
-.db $FF $FF $FE $FE $F5 $F4 $FA $F0
-.db $E4 $E0 $D8 $D0 $F0 $F0 $E0 $E0
-.db $FF $FF $B7 $B7 $9F $BF $87 $67
-.db $83 $7B $E7 $97 $F7 $97 $E7 $C7
-.db $AF $AF $4E $06 $6D $2D $7B $63
-.db $7D $79 $1B $13 $0E $06 $19 $01
-.db $FE $FF $FF $FF $F0 $FF $E0 $FF
-.db $C0 $C1 $FE $80 $FF $FE $FF $FF
-.db $FF $FE $FF $FF $E0 $E0 $C0 $C0
-.db $FE $FE $FF $FF $FF $FF $FF $FF
-.db $03 $83 $FF $FF $87 $FF $83 $FF
-.db $81 $C1 $3F $00 $FF $3F $FF $FF
-.db $FF $83 $FF $FF $83 $83 $01 $01
-.db $3F $3F $FF $FF $FF $FF $FF $FF
-.db $FF $F0 $FF $FE $F0 $FF $E0 $FF
-.db $C0 $C1 $FE $80 $FF $FE $FF $FF
-.db $F0 $FF $FE $FF $E0 $E0 $C0 $C0
-.db $FE $FE $FF $FF $FF $FF $FF $FF
-.db $FF $3F $7F $1F $E7 $9F $83 $FF
-.db $81 $C1 $3F $00 $FF $3F $FF $FF
-.db $FF $3F $9F $FF $83 $E3 $01 $01
-.db $3F $3F $FF $FF $FF $FF $FF $FF
-.db $F7 $FF $FF $FF $F0 $FF $E0 $FF
-.db $C0 $C1 $FE $80 $FF $FE $FF $FF
-.db $FF $FF $FF $FF $E0 $E0 $C0 $C0
-.db $FE $FE $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $87 $FF $83 $FF
-.db $81 $C1 $3F $00 $FF $3F $FF $FF
-.db $FF $FF $FF $FF $83 $83 $01 $01
-.db $3F $3F $FF $FF $FF $FF $FF $FF
-.db $EC $80 $BE $00 $FC $B3 $E0 $FF
-.db $C0 $C1 $FE $80 $FF $FE $FF $FF
-.db $BB $D7 $4F $F1 $A0 $EC $C0 $C0
-.db $FE $FE $FF $FF $FF $FF $FF $FF
-.db $A7 $01 $EF $07 $B7 $47 $83 $FF
-.db $81 $C1 $3F $00 $FF $3F $FF $FF
-.db $D9 $7F $77 $9F $8B $3B $01 $01
-.db $3F $3F $FF $FF $FF $FF $FF $FF
-.db $FC $FF $FF $FF $F0 $FF $E0 $FF
-.db $C0 $C1 $FE $80 $FF $FE $FF $FF
-.db $FB $FD $FC $FF $E0 $E0 $C0 $C0
-.db $FE $FE $81 $FF $FE $FF $FF $FF
-.db $F0 $F8 $7F $FF $87 $FF $83 $FF
-.db $81 $C1 $3F $00 $FF $3F $FF $FF
-.db $FF $F0 $FF $7F $63 $83 $01 $01
-.db $3F $3F $C0 $FF $3F $FF $FF $FF
-.db $FA $FF $FF $FF $F0 $FF $E0 $FF
-.db $C0 $C1 $FE $80 $FF $FE $FF $FF
-.db $FF $FE $FF $FF $E0 $E0 $C0 $C0
-.db $FE $FE $81 $FF $FE $FF $FF $FF
-.db $6F $BF $FF $FF $87 $FF $83 $FF
-.db $81 $C1 $3F $00 $FF $3F $FF $FF
-.db $FF $BF $FF $FF $83 $83 $01 $01
-.db $3F $3F $C0 $FF $3F $FF $FF $FF
-.db $C5 $FF $EF $FF $F0 $FF $E0 $FF
-.db $C0 $FF $FE $81 $FF $FE $FF $FF
-.db $FF $EF $FF $FF $E0 $E0 $C0 $C0
-.db $C0 $FE $FE $FF $FF $FF $FF $FF
-.db $51 $FF $7B $FF $07 $FF $83 $FF
-.db $81 $FF $3F $C0 $FF $3F $FF $FF
-.db $FF $FB $FF $7F $83 $03 $01 $01
-.db $01 $3F $3F $FF $FF $FF $FF $FF
-.db $EF $E9 $DE $DE $F0 $F9 $E0 $FF
-.db $FE $FF $81 $81 $FE $FE $FF $FF
-.db $D0 $C0 $F1 $D0 $A6 $A0 $C0 $C0
-.db $C0 $C0 $FE $80 $FF $FE $FF $FF
-.db $AB $AB $37 $37 $87 $FF $83 $FF
-.db $BF $FF $C0 $C0 $3F $3F $FF $FF
-.db $5F $0B $FF $37 $83 $83 $01 $01
-.db $01 $01 $3F $00 $FF $3F $FF $FF
-.db $F6 $F6 $F9 $F8 $F7 $F0 $B4 $B0
-.db $C9 $C1 $ED $E6 $E8 $E7 $D7 $D3
-.db $FF $F6 $FE $F8 $F8 $F0 $FB $B0
-.db $F6 $C0 $F0 $E0 $F4 $E4 $F8 $D0
-.db $1B $1B $E7 $07 $3A $02 $0B $03
-.db $E5 $E1 $2D $D9 $C5 $39 $3A $F2
-.db $FF $1B $1F $07 $C7 $02 $F7 $03
-.db $1B $01 $43 $41 $0B $09 $07 $02
-.db $FE $FF $F9 $FF $FB $FF $F3 $FF
-.db $F2 $F7 $F8 $FE $EE $EF $F7 $FF
-.db $FF $FF $FF $FB $F7 $F3 $FE $F2
-.db $FC $F2 $FD $FC $FC $EC $EE $EF
-.db $9F $9F $FF $FF $0F $FF $83 $EF
-.db $3F $7F $9F $BF $05 $5D $17 $FF
-.db $7F $1F $FF $FF $FF $DF $7F $8B
-.db $9B $1B $CD $9D $BF $1D $7F $5F
-.db $FF $FF $F1 $F2 $FE $FE $E2 $FA
-.db $B9 $BB $E3 $E7 $DF $FF $CC $FE
-.db $FF $FF $FF $FD $DF $E1 $FD $DF
-.db $EF $D6 $BF $DC $FF $C0 $FF $F3
-.db $FF $FF $3F $3F $A3 $C3 $7F $FF
-.db $07 $47 $30 $40 $9F $1F $61 $81
-.db $FF $FF $FF $3F $FF $A3 $FF $7F
-.db $FF $87 $FF $B0 $FF $9F $FF $61
-.db $F7 $FF $EF $FF $FF $FF $FB $FB
-.db $FF $FF $F6 $F7 $EF $FF $FF $FF
-.db $FF $F7 $BF $AF $DF $D9 $DF $D4
-.db $F7 $F8 $FF $FE $BD $AF $DE $DF
-.db $BF $FF $B7 $FF $AF $FF $FF $FF
-.db $FF $FF $7D $7F $3F $BF $DF $DF
-.db $F7 $FF $EF $F7 $DF $EF $BF $FF
-.db $FF $7F $F7 $B5 $FB $5B $FB $BB
-.db $FF $FF $FC $FC $F3 $F3 $EF $E8
-.db $D9 $D6 $D6 $CF $F6 $8F $BB $84
-.db $FF $FF $FF $FC $FC $F0 $F7 $E7
-.db $E9 $CF $F0 $DF $B0 $BF $CB $8F
-.db $FF $FF $3F $3F $8F $8F $87 $07
-.db $C3 $03 $E7 $03 $FB $01 $F7 $05
-.db $FF $FF $FF $3F $7F $0F $7F $07
-.db $7F $43 $BB $A3 $65 $61 $19 $11
-.db $FF $FF $FE $F8 $EF $F7 $DF $FE
-.db $FF $DF $F7 $DF $C3 $DF $D6 $DC
-.db $FF $FF $FF $F9 $EF $E0 $DF $C0
-.db $FF $C0 $FE $C9 $F5 $F6 $FF $E9
-.db $FF $FF $0F $0F $F7 $73 $7F $BD
-.db $FF $7D $B5 $3D $41 $5D $95 $9D
-.db $FF $FF $FF $FF $FF $0B $7F $01
-.db $FF $01 $FF $43 $F7 $A3 $7F $E3
-.db $FF $FF $FC $FC $F0 $F0 $E6 $E6
-.db $C9 $CF $D0 $DF $90 $9F $89 $8F
-.db $FF $FF $FF $FC $FF $F0 $F9 $E0
-.db $F6 $C0 $E9 $C0 $E9 $80 $F6 $80
-.db $FF $FF $3F $3F $0F $0F $07 $07
-.db $03 $03 $83 $83 $81 $81 $01 $01
-.db $FF $FF $FF $3F $FF $0F $FF $07
-.db $FF $03 $7F $03 $7F $01 $FF $01
-.db $FF $FF $F8 $F8 $E7 $E7 $DE $DE
-.db $DF $DF $D7 $D7 $CB $C3 $D6 $D4
-.db $FF $FF $FF $FF $FF $F8 $FF $E1
-.db $FF $E0 $FE $E9 $FD $F6 $FF $E9
-.db $FF $FF $0F $0F $73 $73 $BD $3D
-.db $7D $7D $B5 $35 $49 $41 $95 $95
-.db $FF $FF $FF $FF $FF $8F $FF $43
-.db $FF $83 $FF $4B $FF $B7 $7F $EB
-.db $B7 $B0 $F9 $F8 $F3 $FF $E0 $FF
-.db $FE $FF $81 $81 $FE $FE $FF $FF
-.db $F8 $B0 $FE $F8 $E0 $E0 $C0 $C0
-.db $C0 $C0 $FE $80 $FF $FE $FF $FF
-.db $FB $C3 $E7 $07 $F7 $FF $83 $FF
-.db $BF $FF $C0 $C0 $3F $3F $FF $FF
-.db $07 $03 $1F $07 $03 $03 $01 $01
-.db $01 $01 $3F $00 $FF $3F $FF $FF
-.db $F0 $FF $FD $FF $F0 $FF $E0 $FF
-.db $C0 $C1 $FE $80 $FF $FE $FF $FF
-.db $FF $F4 $FF $FD $E1 $E0 $C0 $C0
-.db $FE $FE $81 $FF $FE $FF $FF $FF
-.db $DF $FF $B7 $B7 $07 $BF $83 $FF
-.db $81 $C1 $3F $00 $FF $3F $FF $FF
-.db $77 $57 $DF $97 $C3 $03 $01 $01
-.db $3F $3F $C0 $FF $3F $FF $FF $FF
-.db $F3 $FF $FF $FF $F0 $FF $E0 $FF
-.db $C0 $C1 $FE $80 $FF $FE $FF $FF
-.db $FF $FF $FF $FF $E0 $E0 $C0 $C0
-.db $FE $FE $81 $FF $FE $FF $FF $FF
-.db $FF $FF $FF $FF $87 $FF $83 $FF
-.db $81 $C1 $3F $00 $FF $3F $FF $FF
-.db $FF $FF $FF $FF $83 $83 $01 $01
-.db $3F $3F $C0 $FF $3F $FF $FF $FF
-.db $FF $FF $FF $FF $F0 $FF $E0 $FF
-.db $C0 $C1 $FE $80 $FF $FE $FF $FF
-.db $DB $DB $FD $FD $E0 $E0 $C0 $C0
-.db $FE $FE $81 $FF $FE $FF $FF $FF
-.db $FF $FF $FF $FF $87 $FF $83 $FF
-.db $81 $C1 $3F $00 $FF $3F $FF $FF
-.db $DF $FF $FF $FF $83 $83 $01 $01
-.db $3F $3F $C0 $FF $3F $FF $FF $FF
-.db $BF $A0 $BF $A0 $C7 $C0 $F6 $C0
-.db $F7 $E0 $FF $F0 $F0 $F0 $EF $EF
-.db $D2 $92 $DD $9D $FD $C5 $DB $D2
-.db $E8 $E0 $F3 $F3 $FF $FC $FF $F0
-.db $E7 $05 $EF $09 $AF $0B $3F $13
-.db $FF $C7 $FF $0F $0F $0F $F7 $F7
-.db $F9 $E1 $35 $25 $D3 $83 $CB $0B
-.db $27 $27 $CF $CF $FF $3F $FF $0F
-.db $DD $DD $DE $DA $DA $D4 $FF $DB
-.db $F7 $E7 $F9 $F9 $FE $FE $FF $FF
-.db $FF $E2 $FB $E5 $F1 $EB $FB $C4
-.db $FF $E8 $FF $FE $FF $FF $FF $FF
-.db $5D $5D $AD $BD $85 $BD $EF $FD
-.db $F7 $73 $4F $4F $3F $3F $FF $FF
-.db $FF $A3 $EF $53 $C7 $6B $6F $91
-.db $FF $0B $FF $BF $FF $FF $FF $FF
-.db $86 $86 $80 $80 $C0 $C0 $D0 $D0
-.db $EC $EC $F3 $F3 $F8 $FC $F0 $FF
-.db $F9 $80 $FF $80 $FF $C0 $EF $C0
-.db $F3 $E0 $FC $F0 $F7 $F8 $EF $FF
-.db $05 $05 $05 $05 $03 $03 $0B $0B
-.db $37 $37 $CF $CF $0F $3F $07 $FF
-.db $FB $01 $FB $01 $FF $03 $F7 $03
-.db $CF $07 $3F $0F $FF $0F $FF $F7
-.db $DD $DD $DA $DA $D4 $D0 $DB $DB
-.db $E7 $E7 $F9 $F9 $FE $FE $FF $FF
-.db $FF $E2 $FF $E5 $FF $EB $FF $E4
-.db $FF $F8 $FF $FE $FF $FF $FF $FF
-.db $5D $5D $AD $AD $95 $85 $6D $6D
-.db $73 $73 $4F $4F $3F $3F $FF $FF
-.db $FF $A3 $FF $53 $FF $6B $FF $93
-.db $FF $8F $FF $BF $FF $FF $FF $FF
-.db $FF $FF $F1 $FF $C0 $FF $8E $FF
-.db $9F $FF $3F $FF $3F $FF $3F $FF
-.db $FF $FF $FF $FF $FF $F1 $FF $CE
-.db $FF $DF $FF $BF $FF $BF $FF $BF
-.db $FF $FF $FD $FD $78 $F8 $36 $F6
-.db $3E $FE $9D $FD $93 $F3 $97 $F7
-.db $FF $FF $FB $FF $F7 $FF $FF $7F
-.db $FF $7F $FF $BE $FF $BD $FF $BB
-.db $FF $FF $F1 $FF $C0 $FF $8E $FF
-.db $9F $FF $3F $FF $3F $FF $3F $FF
-.db $FF $FF $FF $FF $FF $F1 $F1 $CE
-.db $EE $DF $DF $BF $DF $BF $DF $BF
-.db $FF $FF $FD $FD $78 $F8 $36 $F6
-.db $3E $FE $9D $FD $93 $F3 $97 $F7
-.db $FF $FF $FB $FF $F7 $FF $FF $7F
-.db $FF $7F $7F $BE $7F $BD $7F $BB
-.db $FF $FF $F1 $FF $C0 $FF $80 $FF
-.db $8E $FF $1B $FF $11 $FF $1B $FF
-.db $FF $FF $FF $FF $FF $FF $FF $E0
-.db $F1 $CE $E0 $DB $E0 $D1 $E0 $DB
-.db $FF $FF $FD $FD $78 $F8 $36 $F6
-.db $3E $FE $1D $FD $13 $F3 $17 $F7
-.db $FF $FF $FB $FF $F7 $FF $FF $FF
-.db $FF $7F $FF $7E $FF $7D $FF $7B
-.db $FF $FF $F1 $FF $C0 $FF $8A $FF
-.db $9F $FF $3F $F5 $1B $FF $3F $F5
-.db $FF $FF $FF $FF $FB $F1 $FB $CA
-.db $FB $DF $FB $B5 $C0 $9B $FB $B5
-.db $FF $FF $FD $FD $78 $F8 $36 $F6
-.db $3E $FE $9D $FD $13 $F3 $97 $F7
-.db $FF $FF $FB $FF $F7 $FF $FF $7F
-.db $FF $7F $FF $BE $7F $3D $FF $BB
-.db $FF $FF $F1 $FF $CA $FF $B5 $FF
-.db $80 $FF $4E $FF $6E $FF $4E $FF
-.db $FF $FF $FF $F1 $FF $DB $FF $B5
-.db $FF $B1 $FF $5F $FF $6E $FF $5F
-.db $FF $FF $FD $FD $78 $F8 $B6 $F6
-.db $3E $FE $5D $FD $D3 $F3 $57 $F7
-.db $FF $FF $FB $FF $F7 $7F $FF $BF
-.db $FF $BF $FF $5E $FF $DD $FF $5B
-.db $FF $FF $FB $FF $FB $FF $F1 $FF
-.db $F1 $FF $E4 $FF $8A $FF $E4 $FF
-.db $FF $FF $FF $FB $FF $FF $FF $FB
-.db $FF $FB $FB $F5 $F1 $AA $FB $F5
-.db $FF $FF $FD $FD $F8 $F8 $F6 $F6
-.db $FE $FE $FD $FD $33 $F3 $F7 $F7
-.db $FF $FF $FB $FF $F7 $FF $FF $FF
-.db $FF $FF $FF $FE $FF $BD $FF $FB
-.db $FF $FF $FF $F1 $F1 $CE $CE $BF
-.db $DF $BF $BF $7F $BF $7F $BF $7F
-.db $FF $FF $FF $FF $F1 $FF $CE $FF
-.db $DF $FF $BF $FF $BF $FF $BF $FF
-.db $FF $FF $FD $FD $F8 $78 $76 $B6
-.db $7E $BE $BD $DD $B3 $D3 $B7 $D7
-.db $FF $FF $FB $FF $F7 $FF $7F $FF
-.db $7F $FF $BF $FE $BF $FD $BF $FB
-.db $FF $FF $F1 $FF $CE $FF $DF $FF
-.db $BF $FF $BF $FF $B1 $FF $DF $FF
-.db $FF $FF $FF $FF $F1 $FF $EE $FF
-.db $DF $FF $DF $FF $D1 $F1 $EE $FF
-.db $FF $FF $FD $FF $78 $FF $76 $FF
-.db $BE $FF $BD $FE $B3 $FD $77 $FB
-.db $FF $FF $F9 $FF $F0 $FF $F6 $FF
-.db $7E $FF $7D $FF $73 $FF $F7 $FF
-.db $9F $FF $8E $FF $C0 $FF $F1 $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $DF $FF $CE $FF $F1 $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $3F $FF $2F $EF $7F $FF $DF $DF
-.db $FF $FF $BF $BF $BF $BF $FF $FF
-.db $FF $77 $FF $77 $FF $EF $FF $EF
-.db $FF $DF $FF $DF $FF $FF $FF $FF
-.db $9F $FF $8E $FF $C0 $FF $F1 $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $EE $DF $F1 $CE $FF $F1 $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $3F $FF $2F $EF $7F $FF $DF $DF
-.db $FF $FF $BF $BF $BF $BF $FF $FF
-.db $FF $77 $FF $77 $FF $EF $FF $EF
-.db $FF $DF $FF $DF $FF $FF $FF $FF
-.db $8E $FF $80 $FF $C0 $FF $F1 $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $F1 $CE $FF $E0 $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $3F $FF $2F $EF $7F $FF $DF $DF
-.db $FF $FF $BF $BF $BF $BF $FF $FF
-.db $FF $77 $FF $F7 $FF $EF $FF $EF
-.db $FF $DF $FF $DF $FF $FF $FF $FF
-.db $9F $FF $8E $FF $C0 $FF $F1 $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FB $DF $FB $CE $FB $F1 $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $3F $FF $2F $EF $7F $FF $DF $DF
-.db $FF $FF $BF $BF $BF $BF $FF $FF
-.db $FF $77 $FF $77 $FF $EF $FF $EF
-.db $FF $DF $FF $DF $FF $FF $FF $FF
-.db $80 $FF $B5 $FF $CA $FF $F1 $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $B1 $FF $B5 $FF $DB $FF $F1
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $3F $FF $AF $EF $7F $FF $DF $DF
-.db $FF $FF $BF $BF $BF $BF $FF $FF
-.db $FF $B7 $FF $B7 $FF $6F $FF $EF
-.db $FF $DF $FF $DF $FF $FF $FF $FF
-.db $F1 $FF $F1 $FF $FB $FF $FB $FF
-.db $FB $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FB $FF $FB $FF $FF $FF $FF
-.db $FF $FB $FF $FF $FF $FF $FF $FF
-.db $FF $FF $EF $EF $FF $FF $DF $DF
-.db $FF $FF $BF $BF $BF $BF $FF $FF
-.db $FF $F7 $FF $F7 $FF $EF $FF $EF
-.db $FF $DF $FF $DF $FF $FF $FF $FF
-.db $DF $BF $CE $BF $F1 $CE $FF $F1
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $DF $FF $CE $FF $F1 $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $7F $BF $6F $AF $FF $7F $DF $DF
-.db $FF $FF $BF $BF $BF $BF $FF $FF
-.db $7F $F7 $7F $F7 $FF $EF $FF $EF
-.db $FF $DF $FF $DF $FF $FF $FF $FF
-.db $CE $FF $B1 $FF $6D $FF $74 $FF
-.db $7D $FF $BB $FF $C7 $FF $FF $FF
-.db $F1 $FF $CF $BF $AB $6D $B2 $74
-.db $BB $7D $C7 $BB $FF $C7 $FF $FF
-.db $7F $F7 $6F $F7 $7F $EF $DF $EF
-.db $FF $DF $BF $DF $FF $BF $FF $FF
-.db $FF $FF $6F $7F $7F $7F $DF $FF
-.db $FF $FF $BF $FF $FF $FF $FF $FF
-.db $FF $FF $7F $FF $BB $FF $FF $DB
-.db $FB $F5 $F5 $EE $AE $DF $F5 $EE
-.db $FF $FF $FF $7F $FF $FF $DB $FF
-.db $F5 $FF $EA $FF $D1 $FF $EA $FF
-.db $FF $FF $DD $FF $B8 $FF $F6 $7F
-.db $FE $FF $FD $FE $B3 $7D $F7 $FB
-.db $FF $FF $F9 $DF $F0 $FF $76 $FF
-.db $FE $FF $FD $FF $73 $FF $F7 $FF
-.db $FF $FF $F1 $FF $CA $FF $B5 $FF
-.db $B1 $CE $5F $EE $6E $FF $5F $EE
-.db $FF $FF $F1 $FF $CA $FF $B5 $FF
-.db $B1 $FF $5F $FF $6E $FF $5F $FF
-.db $FF $FF $FD $FF $78 $FF $B6 $FF
-.db $BE $7F $5D $FE $D3 $FD $57 $FB
-.db $FF $FF $F9 $FF $70 $FF $B6 $FF
-.db $BE $FF $5D $FF $D3 $FF $57 $FF
-.db $FB $FF $FF $FF $FF $F1 $FF $CE
-.db $FF $DF $FF $BF $FF $BF $FF $BF
-.db $FB $FB $FB $FF $FF $F1 $F1 $CE
-.db $EE $DF $DF $BF $5F $BF $DF $BF
-.db $FF $FF $FD $FF $F8 $FF $F6 $7F
-.db $FE $7F $FD $BE $F3 $BD $F7 $BB
-.db $FF $FF $F9 $FF $F0 $FF $F6 $7F
-.db $FE $7F $7D $BF $53 $BF $77 $BF
-.db $FF $FF $F1 $FF $C0 $FF $8E $FF
-.db $97 $F9 $3F $EE $3E $E4 $3D $F1
-.db $FF $FF $FF $FF $FF $F1 $FF $CE
-.db $F7 $D1 $FF $AE $FF $A5 $FF $B3
-.db $FF $FF $FD $FF $78 $FF $36 $FF
-.db $3E $FF $9D $FE $93 $FD $97 $FB
-.db $FF $FF $F9 $FF $F0 $FF $F6 $7F
-.db $FE $7F $FD $BF $F3 $BF $F7 $BF
-.db $FF $FF $FF $F8 $F8 $E7 $F7 $EF
-.db $EF $DF $6B $FF $6B $FF $6B $FF
-.db $FF $FF $FF $FF $F8 $FF $F7 $FF
-.db $EF $FF $6B $00 $FF $00 $FF $00
-.db $FF $FF $FD $7D $78 $98 $B6 $D6
-.db $DE $EE $5D $ED $53 $E3 $57 $E7
-.db $FF $FF $FB $FF $77 $FF $BF $FF
-.db $DF $FF $5F $7E $DF $7D $DF $7B
-.db $FB $FF $FB $FF $F1 $FF $DD $F7
-.db $FF $FF $F5 $FB $CC $F3 $F1 $FF
-.db $FB $FB $FF $FB $FF $F3 $DB $D5
-.db $EE $FF $FF $FB $BF $D1 $FF $FB
-.db $FF $FF $FD $FF $F8 $FF $76 $FF
-.db $FE $FF $FD $FE $73 $FD $F7 $FB
-.db $FF $FF $F9 $FF $F0 $FF $76 $7F
-.db $FE $FF $FD $FF $B3 $7F $F7 $FF
-.db $FF $FF $FB $FF $F1 $F5 $EE $E4
-.db $D1 $CE $91 $FF $D1 $CE $D1 $CE
-.db $FF $FF $FB $FF $FB $F5 $FB $EE
-.db $F1 $DB $80 $F1 $F1 $DB $F1 $DB
-.db $FF $FF $FD $FF $F8 $FF $F6 $FF
-.db $7E $7F $3D $FE $73 $7D $77 $7B
-.db $FF $FF $F9 $FF $F0 $FF $F6 $FF
-.db $FE $7F $3D $FF $F3 $7F $F7 $7F
-.db $FF $FF $FF $FF $FF $FF $FE $FE
-.db $F9 $F8 $F4 $F0 $F3 $F0 $EB $E0
-.db $FF $FF $FF $FF $FF $FF $FF $FE
-.db $FE $F9 $FB $F7 $FF $F4 $F7 $EC
-.db $FF $FF $FF $FF $FF $FF $7F $7F
-.db $9F $1F $EF $0F $6F $0F $67 $07
-.db $FF $FF $FF $FF $FF $FF $FF $7F
-.db $7F $9F $1F $EF $9F $EF $9F $F7
-.db $FB $F5 $FF $DB $BB $FF $7F $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $F5 $FF $DB $FF $FF $FF $FF $7F
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $F7 $EF $77 $BF $EF $DF $EF
-.db $FF $DF $BF $DF $BF $FF $FF $FF
-.db $FF $FF $6F $FF $FF $FF $DF $FF
-.db $FF $FF $BF $FF $BF $FF $FF $FF
-.db $B1 $CE $B5 $FF $CA $FF $F1 $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $B1 $FF $B5 $FF $CA $FF $F1 $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $BF $77 $AF $F7 $7F $EF $DF $EF
-.db $FF $DF $BF $DF $BF $FF $FF $FF
-.db $BF $FF $AF $FF $7F $FF $DF $FF
-.db $FF $FF $BF $FF $BF $FF $FF $FF
-.db $FF $DF $FF $CE $FF $F1 $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $EE $DF $F1 $CE $FF $F1 $FB $FF
-.db $FB $FF $FF $FF $FF $FF $FF $FF
-.db $FF $77 $EF $77 $FF $EF $DF $EF
-.db $FF $DF $BF $DF $BF $FF $FF $FF
-.db $FF $7F $EF $7F $FF $FF $DF $FF
-.db $FF $FF $BF $FF $BF $FF $FF $FF
-.db $9F $FB $8E $FB $C4 $FB $F5 $FB
-.db $FF $FB $FF $F9 $FF $F9 $FF $FB
-.db $FF $DB $FF $CA $FF $F1 $FF $FB
-.db $FF $FB $FF $F9 $FF $F9 $FF $FB
-.db $3F $F7 $2F $F7 $7F $EF $DF $EF
-.db $FF $DF $BF $DF $BF $FF $FF $FF
-.db $FF $7F $EF $7F $FF $FF $DF $FF
-.db $FF $FF $BF $FF $BF $FF $FF $FF
-.db $80 $FF $7F $FF $3D $FF $80 $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $7F $80 $FF $80 $FF $C2 $7F $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $BF $DF $6F $8F $7F $FF $DF $DF
-.db $FF $FF $BF $BF $BF $BF $FF $FF
-.db $3F $F7 $FF $F7 $FF $EF $7F $EF
-.db $FF $DF $FF $DF $FF $FF $FF $FF
-.db $EE $FF $D7 $FD $F1 $FF $FB $FF
-.db $FB $FF $FF $FF $FF $FF $FF $FF
-.db $FF $EE $DB $D5 $FF $FB $FF $FF
-.db $FB $FB $FF $FF $FF $FF $FF $FF
-.db $FF $F7 $6F $F7 $FF $EF $DF $EF
-.db $FF $DF $BF $DF $BF $FF $FF $FF
-.db $FF $FF $6F $7F $FF $FF $DF $FF
-.db $FF $FF $BF $FF $BF $FF $FF $FF
-.db $EE $E4 $EE $E4 $F1 $F5 $F1 $F5
-.db $FB $FF $FB $FF $FF $FF $FF $FF
-.db $FB $EE $FB $EE $FB $F5 $FB $F5
-.db $FB $FF $FB $FF $FF $FF $FF $FF
-.db $FF $F7 $EF $F7 $FF $EF $DF $EF
-.db $FF $DF $BF $DF $BF $FF $FF $FF
-.db $FF $FF $EF $FF $FF $FF $DF $FF
-.db $FF $FF $BF $FF $BF $FF $FF $FF
-.db $EC $E0 $F7 $F0 $F3 $F0 $F9 $F8
-.db $FE $FE $FF $FF $FF $FF $FF $FF
-.db $F3 $EF $F8 $F7 $FC $F7 $FF $F8
-.db $FF $FE $FF $FF $FF $FF $FF $FF
-.db $E7 $07 $CF $0F $AF $0F $9F $1F
-.db $7F $7F $FF $FF $FF $FF $FF $FF
-.db $1F $F7 $3F $EF $7F $CF $FF $1F
-.db $FF $7F $FF $FF $FF $FF $FF $FF
-.db $FB $FF $FF $FF $FF $F1 $FF $CE
-.db $FF $DF $FF $BF $FF $BF $FF $BF
-.db $FB $FB $FB $FF $FF $F1 $F1 $CE
-.db $EE $DF $DF $BF $5F $BF $DF $BF
-.db $FF $FF $FD $FF $F8 $FF $F6 $7F
-.db $FE $7F $FD $BE $F3 $BD $F7 $BB
-.db $FF $FF $F9 $FF $F0 $FF $F6 $7F
-.db $FE $7F $7D $BF $53 $BF $77 $BF
-.db $FF $FF $FF $FF $FF $FF $FE $FE
-.db $F8 $F9 $F0 $F7 $F0 $F7 $E0 $EF
-.db $FF $FF $FF $FF $FF $FF $FF $FE
-.db $FF $F9 $FF $F4 $FC $F0 $FC $E8
-.db $FF $FF $FF $FF $FF $FF $7F $7F
-.db $1F $9F $0F $EF $0F $EF $07 $F7
-.db $FF $FF $FF $FF $FF $FF $FF $7F
-.db $FF $9F $FF $EF $FF $6F $FF $67
-.db $FF $FF $FF $FF $FF $FF $FE $FE
-.db $F9 $F8 $F4 $F3 $F3 $F7 $EB $E7
-.db $FF $FF $FF $FF $FF $FF $FF $FE
-.db $FF $F9 $FC $F7 $F8 $F7 $F8 $EF
-.db $FF $FF $FF $FF $FF $FF $7F $7F
-.db $9F $1F $EF $0F $6F $8F $67 $97
-.db $FF $FF $FF $FF $FF $FF $FF $7F
-.db $FF $9F $FF $EF $7F $EF $6F $F7
-.db $FF $FF $FF $FF $FF $FF $FE $FE
-.db $F9 $F9 $F4 $F4 $F3 $F3 $EB $EB
-.db $FF $FF $FF $FF $FF $FF $FF $FE
-.db $FF $F8 $FF $F3 $FC $F7 $FC $E7
-.db $FF $FF $FF $FF $FF $FF $7F $7F
-.db $9F $9F $EF $EF $6F $6F $67 $67
-.db $FF $FF $FF $FF $FF $FF $FF $7F
-.db $FF $1F $FF $0F $FF $8F $FF $97
-.db $FF $FF $FF $FF $FF $FF $FE $FE
-.db $F9 $F8 $F4 $F0 $F3 $F3 $EB $E3
-.db $FF $FF $FF $FF $FF $FF $FF $FE
-.db $FE $F8 $FB $F0 $FC $F0 $F4 $E0
-.db $FF $FF $FF $FF $FF $FF $7F $7F
-.db $9F $1F $EF $0F $6F $0F $77 $17
-.db $FF $FF $FF $FF $FF $FF $FF $7F
-.db $7F $1F $1F $0F $9F $0F $8F $07
-.db $FF $FF $FF $FF $FF $FF $C6 $FE
-.db $BD $FF $F6 $F7 $F5 $F7 $EA $EF
-.db $FF $FF $FF $FF $FF $FF $FF $E6
-.db $F8 $FC $B8 $B0 $DA $D0 $F4 $E2
-.db $FF $FF $FF $FF $FF $FF $4F $7F
-.db $97 $9F $E7 $EF $6F $FF $A7 $F7
-.db $FF $FF $FF $FF $FF $FF $FF $4F
-.db $77 $17 $17 $07 $0F $0F $0F $07
-.db $FF $FF $FF $FF $FF $FF $CE $CE
-.db $BD $BD $B4 $B7 $D4 $D4 $EB $EB
-.db $FF $FF $FF $FF $FF $FF $F7 $FE
-.db $FB $FC $FC $F0 $FF $F3 $FC $E7
-.db $FF $FF $FF $FF $FF $FF $4F $5F
-.db $97 $9F $E7 $EF $6F $FF $07 $57
-.db $FF $FF $FF $FF $FF $FF $EF $6F
-.db $F7 $17 $F7 $07 $6F $0F $AF $87
-.db $FF $FF $FE $FF $FE $FE $FF $FF
-.db $FE $FE $FD $FD $FC $FC $FA $FA
-.db $FF $FF $FE $FE $FF $FF $FF $FE
-.db $FF $FE $FF $FC $FF $FD $FF $F9
-.db $FF $FF $FF $BF $3F $3F $7F $7F
-.db $BF $BF $5F $5F $9F $9F $AF $AF
-.db $FF $FF $7F $BF $FF $FF $FF $BF
-.db $FF $3F $FF $9F $7F $DF $7F $CF
-.db $FF $DF $FF $CE $FF $F1 $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $EE $DF $F1 $CE $FF $F1 $FB $FF
-.db $FB $FF $FF $FF $FF $FF $FF $FF
-.db $FF $77 $EF $77 $FF $EF $DF $EF
-.db $FF $DF $BF $DF $BF $FF $FF $FF
-.db $FF $7F $EF $7F $FF $FF $DF $FF
-.db $FF $FF $BF $FF $BF $FF $FF $FF
-.db $E0 $EF $F0 $F7 $F0 $F7 $F9 $F9
-.db $FE $FE $FF $FF $FF $FF $FF $FF
-.db $FF $EC $FF $F7 $FF $F3 $FE $F9
-.db $FF $FE $FF $FF $FF $FF $FF $FF
-.db $17 $F7 $0F $EF $2F $EF $9F $9F
-.db $7F $7F $FF $FF $FF $FF $FF $FF
-.db $EF $F7 $FF $CF $DF $AF $7F $9F
-.db $FF $7F $FF $FF $FF $FF $FF $FF
-.db $EC $E3 $F7 $F0 $F3 $F4 $F9 $F9
-.db $FE $FE $FF $FF $FF $FF $FF $FF
-.db $FC $EF $FF $F7 $FB $F7 $FE $F9
-.db $FF $FE $FF $FF $FF $FF $FF $FF
-.db $E7 $17 $CF $2F $AF $6F $9F $9F
-.db $7F $7F $FF $FF $FF $FF $FF $FF
-.db $EF $F7 $DF $EF $9F $EF $7F $9F
-.db $FF $7F $FF $FF $FF $FF $FF $FF
-.db $EC $EC $F7 $F7 $F3 $F3 $F9 $F9
-.db $FE $FE $FF $FF $FF $FF $FF $FF
-.db $FF $E3 $FF $F0 $FF $F4 $FE $F9
-.db $FF $FE $FF $FF $FF $FF $FF $FF
-.db $E7 $E7 $CF $CF $AF $AF $9F $9F
-.db $7F $7F $FF $FF $FF $FF $FF $FF
-.db $FF $17 $FF $2F $DF $6F $7F $9F
-.db $FF $7F $FF $FF $FF $FF $FF $FF
-.db $EC $E0 $F7 $F0 $F7 $F4 $F9 $F9
-.db $FE $FE $FF $FF $FF $FF $FF $FF
-.db $F3 $E0 $F8 $F0 $F8 $F0 $FE $F8
-.db $FF $FE $FF $FF $FF $FF $FF $FF
-.db $F7 $17 $CF $0F $AF $2F $9F $9F
-.db $7F $7F $FF $FF $FF $FF $FF $FF
-.db $0F $07 $3F $0F $5F $0F $7F $1F
-.db $FF $7F $FF $FF $FF $FF $FF $FF
-.db $EA $EF $F5 $F7 $F7 $F7 $FA $FB
-.db $DA $FE $E7 $FF $FF $FF $FF $FF
-.db $F4 $E2 $FA $F1 $E8 $E0 $DE $D8
-.db $F9 $FA $FF $E7 $FF $FF $FF $FF
-.db $57 $F7 $AF $FF $4F $DF $97 $9F
-.db $77 $7F $CF $FF $FF $FF $FF $FF
-.db $0F $07 $0F $0F $3F $0F $7F $17
-.db $BF $37 $FF $EF $FF $FF $FF $FF
-.db $EB $EB $F4 $F4 $E7 $E7 $DA $DB
-.db $DE $DE $FF $FF $FF $FF $FF $FF
-.db $FC $E7 $FF $F3 $FF $F0 $FE $F8
-.db $F9 $FE $E7 $FF $FF $FF $FF $FF
-.db $57 $77 $AF $FF $6F $FF $97 $9F
-.db $3F $3F $DF $DF $FF $FF $FF $FF
-.db $DF $87 $AF $0F $6F $0F $F7 $17
-.db $F7 $7F $EF $FF $FF $FF $FF $FF
-.db $FD $FD $FA $F9 $F7 $F3 $FD $FC
-.db $F7 $F7 $FC $FC $FF $FF $FF $FF
-.db $FE $FB $FE $F4 $FC $EB $FF $F2
-.db $FF $F0 $FF $FB $FF $FC $FF $FF
-.db $5F $DF $2F $CF $77 $E7 $DF $9F
-.db $F7 $F7 $3F $1F $FF $FF $FF $FF
-.db $3F $6F $3F $17 $1F $6B $7F $A7
-.db $FF $07 $FF $CF $FF $1F $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FE $FF $FD $FE $FD $FE $FE $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $CF $FF $A3 $DF $5B $BF
-.db $B9 $7F $B5 $7B $CB $37 $F7 $0F
-.db $FF $FF $FF $FF $FF $FF $FE $FF
-.db $FE $FF $FE $FF $FE $FF $FE $FF
-.db $FF $FF $FF $FF $FF $FF $FE $FE
-.db $FE $FE $FE $FE $FE $FE $FE $FE
-.db $FF $FF $6F $FF $4F $FF $AF $FF
-.db $A1 $FF $BB $FF $07 $FF $39 $FF
-.db $FF $FF $6F $6F $5F $4F $BF $AF
-.db $FD $A1 $FB $BB $C7 $C7 $F9 $F9
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FD $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FE $FF $FE $FF
-.db $FE $FF $FD $FC $FD $FE $FD $FE
-.db $FF $FF $FF $FF $FF $FF $F7 $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $3F $FF $C7 $37
-.db $B7 $7F $77 $FF $6B $F7 $1B $E7
-.db $FF $FF $FF $FF $FF $FF $FE $FF
-.db $FF $FE $FF $FE $FF $FE $FF $F8
-.db $FF $FF $FF $FF $FF $FF $FE $FE
-.db $FF $FE $FF $FE $FB $FE $FF $F8
-.db $FF $FF $7F $FF $43 $FF $FF $AB
-.db $FF $A3 $FB $BB $F7 $07 $F9 $3B
-.db $FF $FF $7F $7F $43 $43 $FF $AB
-.db $FF $A3 $FF $BF $3F $CF $3D $FD
-.db $FF $FF $DD $C1 $BF $9D $BF $81
-.db $FF $E1 $DC $82 $BF $BE $FF $7F
-.db $FF $FF $E3 $FF $C0 $FF $C0 $FF
-.db $C3 $FD $FF $A3 $FF $FE $FF $7F
-.db $FF $FF $FE $FF $F8 $FF $E4 $FF
-.db $FA $FF $F7 $FF $60 $7F $F1 $7F
-.db $FF $FF $FE $FE $F8 $F8 $E4 $E4
-.db $FA $FA $F7 $F7 $EF $E0 $FF $7D
-.db $FF $FF $80 $FF $40 $BF $00 $FF
-.db $02 $FF $01 $FE $26 $D9 $00 $FF
-.db $FF $FF $87 $80 $7F $7F $6F $7F
-.db $CC $5F $8D $3F $E7 $77 $C7 $57
-.db $FF $FF $7E $FF $B8 $7F $24 $FF
-.db $3A $FF $37 $FF $20 $FF $B1 $FF
-.db $FF $FF $FE $7E $F8 $B8 $E4 $A4
-.db $7A $BA $F7 $B7 $EF $A0 $7F $BD
-.db $FF $FF $BF $40 $7F $C0 $7F $DF
-.db $7F $C0 $7F $C0 $7F $C0 $7F $C0
-.db $FF $FF $BF $FF $3F $FF $20 $FF
-.db $3F $FF $2A $EA $3F $FF $3F $FF
-.db $FF $FF $FE $7F $F8 $7F $E4 $7F
-.db $FA $7F $F7 $7F $E0 $7F $F1 $7F
-.db $FF $FF $FE $FE $F8 $F8 $E4 $E4
-.db $FA $FA $F7 $F7 $EF $E0 $FF $FD
-.db $FF $FF $DD $DD $A3 $BD $FD $C1
-.db $E3 $E3 $9C $FF $BC $FF $7E $FF
-.db $FF $FF $E3 $FF $C2 $E1 $FF $82
-.db $FF $DD $FF $A3 $FF $FC $FF $7E
-.db $FF $FF $FE $FF $F8 $FF $E4 $FF
-.db $FA $FF $F7 $FF $60 $FF $71 $FF
-.db $FF $FF $FE $FE $F8 $F8 $E4 $E4
-.db $FA $FA $F7 $F7 $EF $E0 $FF $7D
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FD $FE $FB $FC $F7 $F9 $EF $F3
-.db $C3 $FF $A9 $DF $67 $9F $77 $BF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $6F $9F $9F $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FC $FF $F8 $FF $F1 $FF $E3 $FF
-.db $C3 $FF $89 $FF $07 $FF $37 $FF
-.db $FD $FD $FB $FB $F7 $F7 $EF $EF
-.db $D3 $D3 $AD $A9 $6F $67 $77 $77
-.db $07 $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $07 $07 $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $7F $FF $FF $FF
-.db $FD $FE $FB $FC $F7 $F9 $EF $F3
-.db $C3 $FF $A9 $DF $67 $1F $77 $BF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $E3 $1F $1F $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FD $FE $FA $FC $F5 $F9 $EB $F3
-.db $D3 $EF $A9 $DF $47 $9F $37 $BF
-.db $FD $FC $FB $F9 $F7 $F3 $EF $E7
-.db $D3 $C3 $A9 $89 $67 $27 $77 $77
-.db $07 $07 $7F $7F $7F $7F $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $BF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $7F $FF $7F $FF $FF $BE $9E
-.db $ED $E1 $FF $FF $FE $FE $FD $FD
-.db $FF $7F $FF $7F $BE $FF $FD $DF
-.db $FF $F3 $FF $FF $FF $FE $FF $FD
-.db $B3 $3F $A7 $BF $CF $7F $5F $7F
-.db $BF $FF $7F $FF $FF $FF $FF $FF
-.db $FF $7B $7F $F7 $FF $6F $FF $DF
-.db $FF $BF $FF $7F $FF $FF $FF $FF
-.db $20 $DF $13 $6C $8C $F3 $C0 $FF
-.db $E1 $ED $FF $FF $FE $FE $FD $FD
-.db $E4 $7F $F3 $3F $FF $BF $FF $CC
-.db $FF $E1 $FF $FF $FF $FE $FF $FD
-.db $B3 $7F $27 $BF $4F $FF $DF $FF
-.db $BF $FF $7F $FF $FF $FF $FF $FF
-.db $FF $BB $FF $37 $FF $6F $FF $DF
-.db $FF $BF $FF $7F $FF $FF $FF $FF
-.db $7F $C0 $7F $C0 $7F $80 $FF $7F
-.db $FF $80 $FF $FF $FE $FE $FD $FD
-.db $3F $FF $3F $FF $00 $80 $00 $7F
-.db $80 $80 $FF $FF $FF $FE $FF $FD
-.db $F3 $7F $E7 $7F $CF $7F $DF $7F
-.db $BF $7F $7F $FF $FF $FF $FF $FF
-.db $FF $FB $FF $F7 $7F $6F $7F $5F
-.db $7F $3F $FF $7F $FF $FF $FF $FF
-.db $7E $FF $7E $FF $FF $FF $9A $FF
-.db $E1 $FF $FF $FF $FE $FE $FD $FD
-.db $FF $7F $FF $7F $BE $FF $FD $DF
-.db $FF $F3 $FF $FF $FF $FE $FF $FD
-.db $33 $FF $A7 $FF $4F $FF $5F $FF
-.db $BF $FF $7F $FF $FF $FF $FF $FF
-.db $FF $7B $7F $F7 $FF $6F $FF $DF
-.db $FF $BF $FF $7F $FF $FF $FF $FF
-.db $FF $FF $FF $FB $FF $F1 $F5 $80
-.db $EA $80 $DB $8A $A0 $00 $DB $8A
-.db $FF $FF $FB $FF $F5 $FB $CE $BB
-.db $9B $F5 $B1 $EE $60 $DF $B1 $EE
-.db $FF $FF $FE $FF $F8 $FF $E4 $3F
-.db $FA $3F $77 $3F $A0 $1F $71 $3F
-.db $FF $FF $FE $FE $F8 $F8 $64 $A4
-.db $3A $FA $B7 $F7 $CF $60 $BF $FD
-.db $FF $FF $E0 $FF $8E $FF $11 $FF
-.db $31 $FF $91 $FF $EA $FF $C0 $F5
-.db $FF $FF $FF $EC $FF $9F $7F $3B
-.db $7F $71 $FF $BB $FF $EE $DF $D1
-.db $FF $FF $FE $FF $78 $FF $24 $FF
-.db $BA $FF $77 $FF $E0 $FF $71 $FF
-.db $FF $FF $FE $FE $F8 $78 $E4 $E4
-.db $FA $FA $F7 $F7 $EF $E0 $7F $7D
-.db $F5 $F5 $B5 $B1 $D1 $CE $E0 $DF
-.db $24 $1F $CE $DF $BF $BF $E5 $EF
-.db $FF $F5 $FF $BB $FF $EE $FF $C0
-.db $FB $5F $F1 $FF $F1 $BF $FA $EF
-.db $FF $FF $BE $BF $78 $7F $E4 $7F
-.db $9A $1F $77 $7F $A0 $BF $71 $FF
-.db $FF $FF $FE $BE $F8 $F8 $E4 $64
-.db $FA $5A $F7 $F7 $EF $A0 $FF $7D
-.db $FF $FF $CF $FF $4F $FF $4A $FF
-.db $4A $FF $4A $FF $4A $FF $4A $FF
-.db $FF $FF $BF $DF $B7 $57 $B5 $51
-.db $B5 $51 $B5 $51 $B5 $51 $B5 $51
-.db $FF $FF $FE $FF $F8 $FF $E4 $FF
-.db $FA $FF $F7 $FF $E0 $FF $F1 $FF
-.db $FF $FF $FE $FE $78 $F8 $64 $E4
-.db $7A $FA $77 $F7 $6F $E0 $7F $FD
-.db $FF $FF $FF $FF $ED $F9 $AF $EB
-.db $F9 $C1 $EA $E4 $F9 $E1 $F5 $F2
-.db $FF $FF $FD $FF $E7 $EB $9F $B5
-.db $FF $F7 $FB $F6 $FF $FE $FD $FB
-.db $FF $FF $FE $FF $F8 $FF $E4 $FF
-.db $FA $FF $F7 $FF $E0 $FF $F1 $FF
-.db $FF $FF $FE $FE $F8 $F8 $E4 $E4
-.db $FA $FA $F7 $F7 $EF $E0 $FF $FD
-.db $FF $FF $FF $FF $FC $FF $FC $FF
-.db $FE $FE $FE $FF $FC $FF $F9 $FF
-.db $FF $FF $FE $FF $FE $FC $FF $FF
-.db $FF $FE $FF $FF $FF $FE $FE $FD
-.db $FF $FF $FF $FF $1F $FF $1F $FF
-.db $3F $BF $3F $FF $9F $FF $4F $FF
-.db $FF $FF $3F $FF $7F $1F $FF $7F
-.db $FF $BF $FF $7F $7F $BF $3F $5F
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $F0 $FF $F0 $FF $F0 $FF $F0
-.db $FF $FF $FF $FF $FF $FF $F0 $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FE $FD $FF $FC $FB $FD $F7 $FB
-.db $0F $F7 $1F $EF $2F $DF $4F $BF
-.db $FE $FC $FF $FC $FB $FF $07 $FF
-.db $EF $1F $DF $3F $BF $6F $7F $CF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $F0 $FF $F0 $FF $F1 $FE $F2
-.db $FF $FF $FF $FF $FF $FF $F0 $FF
-.db $F0 $FF $F0 $FF $F0 $FF $F0 $FF
-.db $BD $FD $BD $FD $9B $FB $C7 $E7
-.db $C7 $5F $91 $AF $3F $4F $7F $8F
-.db $FB $B9 $F3 $F5 $E7 $EB $3F $E7
-.db $9F $7F $3F $CD $7F $8F $FF $0F
-.db $EA $80 $EA $80 $7B $60 $FF $F1
-.db $FF $F1 $FF $FB $FE $FE $FD $FD
-.db $9B $F5 $DB $B5 $6A $F5 $F5 $FB
-.db $F5 $FB $FB $FF $FF $FE $FF $FD
-.db $F3 $3F $E7 $3F $CF $FF $DF $FF
-.db $BF $FF $7F $FF $FF $FF $FF $FF
-.db $3F $FB $7F $B7 $FF $EF $FF $DF
-.db $FF $BF $FF $7F $FF $FF $FF $FF
-.db $11 $F5 $70 $F5 $90 $FE $F0 $FF
-.db $E1 $FF $C1 $FF $E6 $FE $FD $FD
-.db $FF $31 $FF $F5 $FF $96 $FF $FA
-.db $FF $EB $FF $D7 $FF $EE $FF $FD
-.db $33 $FF $67 $FF $CF $FF $DF $FF
-.db $BF $FF $7F $FF $FF $FF $FF $FF
-.db $FF $BB $FF $77 $FF $EF $FF $DF
-.db $FF $BF $FF $7F $FF $FF $FF $FF
-.db $E5 $F7 $85 $B7 $D8 $FE $C8 $DC
-.db $E0 $E3 $EA $FF $D1 $DF $FF $FF
-.db $FA $E1 $E8 $8D $C1 $D8 $F7 $D8
-.db $FF $E2 $F1 $EA $E0 $D1 $FF $FF
-.db $33 $FF $A7 $BF $4F $7F $DF $FF
-.db $BF $FF $7F $7F $7F $7F $FF $FF
-.db $7F $3B $7F $B7 $FF $6F $FF $DF
-.db $FF $BF $FF $7F $FF $7F $FF $FF
-.db $4A $FF $4A $FF $4A $FF $7A $FF
-.db $FA $FF $FF $FF $FE $FE $FD $FD
-.db $B5 $51 $B5 $51 $B5 $51 $F5 $71
-.db $FD $F9 $FF $FF $FF $FE $FF $FD
-.db $F3 $FF $E7 $FF $CF $FF $DF $FF
-.db $BF $FF $7F $FF $FF $FF $FF $FF
-.db $7F $FB $7F $F7 $7F $EF $7F $DF
-.db $FF $BF $FF $7F $FF $FF $FF $FF
-.db $FC $F0 $FB $F8 $FB $F8 $F4 $F8
-.db $82 $C4 $7F $7F $FF $FF $FF $FF
-.db $FF $FF $FF $FC $FF $FE $F7 $E7
-.db $BB $BB $FF $82 $FF $FF $FF $FF
-.db $F3 $FF $67 $7F $EF $FF $5F $7F
-.db $BF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FB $FF $77 $FF $6F $FF $DF
-.db $FF $3F $FF $7F $FF $FF $FF $FF
-.db $F2 $FF $F1 $FF $F0 $FF $F2 $F7
-.db $F8 $FF $FA $FB $FD $FF $FF $FF
-.db $FC $FA $FE $F9 $FF $FC $FD $F7
-.db $FF $FD $FD $F8 $FE $FE $FF $FF
-.db $27 $FF $C7 $FF $07 $FF $07 $F7
-.db $0F $FF $2F $EF $DF $FF $FF $FF
-.db $1F $2F $3F $CF $FF $1F $FF $F7
-.db $FF $DF $DF $0F $3F $3F $FF $FF
-.db $F0 $FF $F1 $FE $F2 $FD $F4 $FB
-.db $C8 $FF $EE $EF $BF $FF $7F $FF
-.db $FE $F1 $FD $F3 $FB $F6 $F7 $FC
-.db $CF $C0 $9F $BE $9F $9F $7F $7F
-.db $FF $0F $FF $0F $FF $0F $FF $0F
-.db $FF $1F $FF $7F $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FC $F5 $F9 $FA $F3 $F4 $E7 $E8
-.db $8F $D8 $9F $FE $FF $FF $FF $FF
-.db $F9 $F6 $F3 $FC $E7 $F8 $CF $F0
-.db $9F $A8 $BF $9E $FF $FF $FF $FF
-.db $FF $0F $FF $0F $FF $0F $FF $0F
-.db $FF $1F $FF $7F $FF $FF $FF $FF
-.db $0F $FF $0F $FF $0F $FF $0F $FF
-.db $1F $FF $7F $FF $FF $FF $FF $FF
-.db $FF $FF $FF $F6 $F9 $E6 $F6 $E0
-.db $E9 $E0 $E6 $F0 $DE $FF $DE $FF
-.db $FF $FF $F0 $FF $E9 $F0 $EF $F9
-.db $F6 $FF $E9 $EF $DF $DF $DF $DF
-.db $FF $FF $FF $FF $FF $7F $FF $7F
-.db $1F $7F $01 $E1 $01 $E1 $01 $E1
-.db $FF $FF $FF $FF $7F $FF $7F $FF
-.db $E1 $E1 $7F $61 $BF $A1 $BF $A1
-.db $FF $FF $FF $FF $FF $FF $F0 $FF
-.db $F0 $FF $F0 $FF $F7 $F8 $E8 $F7
-.db $FF $FF $FF $FF $FF $FF $F0 $F0
-.db $FF $F0 $FF $F0 $F8 $F0 $E7 $F0
-.db $FF $FF $FF $FF $FF $FF $FE $FE
-.db $F1 $F1 $FF $EF $FF $DF $FF $5F
-.db $FF $FF $FD $FD $FE $FE $0F $0E
-.db $0F $01 $0F $0F $0F $0F $0F $0F
-.db $FF $FF $FF $FF $FF $FF $F0 $FF
-.db $F0 $FF $F0 $FF $F0 $FF $F0 $FF
-.db $FF $FF $FF $FF $FF $FF $F0 $F0
-.db $FF $F0 $FF $F0 $FF $F0 $FE $F0
-.db $FD $FF $F3 $F7 $E3 $EB $A7 $B7
-.db $1F $3F $0F $4F $0F $8F $0F $0F
-.db $F5 $FD $EB $FB $D5 $F7 $4B $2F
-.db $C7 $1F $BF $0F $7F $0F $FF $0F
-.db $FF $FF $FF $FC $FF $F0 $FF $E6
-.db $F9 $CF $F0 $DF $F0 $9F $F9 $8F
-.db $FF $FF $FF $FF $FF $FF $F9 $F9
-.db $F0 $F6 $E0 $E9 $E0 $E9 $F0 $F6
-.db $FF $FF $FF $3F $FF $0F $FF $07
-.db $FF $03 $FF $83 $FF $81 $FF $01
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $7F $7F $7F $7F $FF $FF
-.db $FF $FF $FF $FC $FF $F0 $F9 $E0
-.db $F6 $C0 $EF $C6 $ED $86 $F6 $80
-.db $FF $FF $FC $FF $F0 $FF $E6 $FF
-.db $CF $F9 $D9 $F6 $99 $F4 $8F $F9
-.db $FF $FF $FF $3F $FF $0F $FF $07
-.db $FF $03 $7F $03 $7F $01 $FF $01
-.db $FF $FF $3F $FF $0F $FF $07 $FF
-.db $03 $FF $83 $FF $81 $FF $01 $FF
-.db $FF $FF $FE $FF $F5 $FE $EF $F0
-.db $EF $F0 $FE $F1 $ED $F2 $E5 $FE
-.db $FF $FF $FE $FF $F1 $F7 $EF $EF
-.db $EF $EF $EE $FE $ED $FD $E1 $FF
-.db $FF $FF $3F $FF $C7 $BF $7B $87
-.db $7B $87 $3B $C7 $DB $27 $D3 $3F
-.db $FF $FF $3F $FF $47 $F7 $7B $FB
-.db $7B $FF $3B $FF $DB $FF $C3 $FF
-.db $FC $FC $F0 $F3 $E0 $EF $C0 $DF
-.db $88 $B7 $92 $AD $12 $6D $02 $7D
-.db $FF $FC $FF $F3 $F3 $E0 $F3 $D0
-.db $FE $B0 $FE $A0 $FF $68 $CF $4C
-.db $7F $7F $1F $9F $0F $EF $07 $F7
-.db $03 $FB $63 $9B $41 $BD $49 $B5
-.db $FF $7F $FF $9F $FF $EF $FF $77
-.db $7F $3B $67 $03 $E7 $25 $FF $B5
-.db $FC $FC $F0 $F3 $E0 $EF $C0 $DF
-.db $81 $BE $80 $BF $00 $7F $04 $7B
-.db $FF $FC $FF $F3 $FE $EC $FE $D8
-.db $FF $B0 $FC $B0 $FC $78 $FF $78
-.db $7F $7F $1F $9F $0F $EF $07 $F7
-.db $03 $FB $03 $FB $01 $FD $01 $FD
-.db $FF $7F $FF $9F $7F $6F $7F $77
-.db $FF $3B $FF $3B $FF $7D $FF $FD
-.db $BE $FF $BE $FE $DE $FE $FE $FE
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $BF $BF $BF $BE $DF $DE $DF $FE
-.db $E6 $FF $F9 $FF $FF $FF $FF $FF
-.db $01 $E1 $01 $3F $01 $5F $41 $5F
-.db $81 $9F $03 $1F $CF $DF $FF $FF
-.db $DF $C1 $DF $1F $BF $1F $BF $5F
-.db $7F $9F $FF $1F $FF $DF $FF $FF
-.db $DF $E6 $BF $CD $7F $9D $FF $3E
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $D8 $F8 $B0 $F0 $70 $F0 $F0 $F0
-.db $F8 $F8 $FE $FE $FF $FF $FF $FF
-.db $2F $DF $4F $BF $4F $BF $8F $7F
-.db $1F $FF $7F $FF $FF $FF $FF $FF
-.db $DF $0F $BF $0F $BF $0F $7F $0F
-.db $FF $1F $FF $7F $FF $FF $FF $FF
-.db $F0 $F2 $F0 $F4 $F0 $F8 $E0 $F0
-.db $D8 $F8 $BE $FE $7F $FF $FF $FF
-.db $FD $F0 $FB $F0 $F7 $F0 $EF $E0
-.db $5F $D8 $3F $BE $1F $7F $FF $FF
-.db $0F $FF $0F $FF $0F $FF $0F $FF
-.db $1F $FF $7F $FF $FF $FF $FF $FF
-.db $FF $0F $FF $0F $FF $0F $FF $0F
-.db $FF $1F $FF $7F $FF $FF $FF $FF
-.db $FF $86 $FF $80 $FF $C0 $FF $D0
-.db $FF $EC $FF $F3 $F3 $FC $E0 $FF
-.db $F9 $F9 $FF $FF $FF $FF $EF $EF
-.db $F3 $F3 $FC $FC $FF $F3 $FF $EF
-.db $FF $05 $FF $05 $FF $03 $FF $0B
-.db $FF $37 $FF $CF $CF $3F $07 $FF
-.db $FB $FB $FB $FB $FF $FF $F7 $F7
-.db $CF $CF $3F $3F $FF $CF $FF $F7
-.db $F9 $80 $FF $80 $FF $C0 $EF $C0
-.db $F3 $E0 $FC $F0 $FB $F8 $FF $FF
-.db $86 $FF $80 $FF $C0 $FF $D0 $FF
-.db $EC $FF $F3 $FF $F4 $FF $EF $F0
-.db $FB $01 $FB $01 $FF $03 $F7 $03
-.db $CF $07 $3F $0F $CF $0F $F7 $F7
-.db $05 $FF $05 $FF $03 $FF $0B $FF
-.db $37 $FF $CF $FF $3F $FF $FF $0F
-.db $ED $F2 $EE $F1 $F7 $F8 $FF $F8
-.db $FF $FC $FD $FF $FF $FF $FF $FF
-.db $ED $FF $EE $FF $F7 $FF $F7 $FF
-.db $FB $FF $FC $FD $FF $FF $FF $FF
-.db $DB $27 $3B $C7 $77 $8F $77 $8F
-.db $EF $9F $9F $7F $FF $FF $FF $FF
-.db $DB $FF $3B $FF $77 $FF $77 $FF
-.db $6F $FF $9F $FF $7F $FF $FF $FF
-.db $02 $7D $88 $B7 $80 $BF $C0 $DF
-.db $E0 $EF $F0 $F3 $FC $FC $FF $FF
-.db $CF $4D $F9 $B1 $F9 $B9 $FF $DF
-.db $FF $EF $FF $F3 $FF $FC $FF $FF
-.db $09 $F5 $03 $FB $03 $FB $27 $D7
-.db $0F $EF $1F $9F $7F $7F $FF $FF
-.db $3F $35 $27 $23 $E7 $E3 $3F $17
-.db $3F $2F $FF $9F $FF $7F $FF $FF
-.db $09 $76 $86 $B9 $80 $BF $C0 $DF
-.db $E0 $EF $F0 $F3 $FC $FC $FF $FF
-.db $FF $76 $E7 $A1 $E7 $A7 $FF $DF
-.db $FF $EF $FF $F3 $FF $FC $FF $FF
-.db $01 $FD $23 $DB $03 $FB $07 $F7
-.db $0F $EF $1F $9F $7F $7F $FF $FF
-.db $3F $3D $27 $03 $E7 $E3 $FF $F7
-.db $FF $EF $FF $9F $FF $7F $FF $FF
-.db $FC $FC $F0 $F3 $E0 $EF $C1 $DE
-.db $81 $BE $82 $BD $10 $6F $08 $77
-.db $FF $FC $FE $F2 $FE $EC $FF $D8
-.db $FF $B0 $F2 $B0 $93 $00 $9F $14
-.db $7F $7F $1F $9F $4F $AF $07 $F7
-.db $03 $FB $D3 $2B $11 $ED $11 $ED
-.db $FF $7F $7F $1F $7F $2F $CF $47
-.db $CF $0B $FF $2B $FF $6D $FF $ED
-.db $FC $FC $F0 $F3 $E0 $EF $C0 $DF
-.db $80 $BF $84 $BB $04 $7B $02 $7D
-.db $FF $FC $FE $F2 $FE $EC $E7 $C0
-.db $E7 $A0 $FF $B0 $FF $78 $FF $7D
-.db $7F $7F $1F $9F $0F $EF $87 $77
-.db $83 $7B $83 $7B $81 $7D $81 $7D
-.db $FF $7F $7F $1F $7F $6F $FF $77
-.db $FF $3B $FF $3B $FF $7D $FF $7D
-.db $FC $FC $F0 $F3 $E2 $ED $C0 $DF
-.db $84 $BB $A0 $9F $00 $7F $00 $7F
-.db $FF $FC $FD $F1 $FF $EC $FC $D8
-.db $FC $B0 $E7 $80 $E7 $60 $FF $7C
-.db $7F $7F $1F $9F $0F $EF $87 $77
-.db $43 $BB $03 $FB $11 $ED $11 $ED
-.db $FF $7F $FF $9F $FF $EF $FF $77
-.db $CF $0B $CF $0B $FF $6D $FF $ED
-.db $FC $FC $F0 $F3 $E0 $EF $C0 $DF
-.db $84 $BB $80 $BF $01 $7E $02 $7D
-.db $FF $FC $FF $F3 $F3 $E0 $F3 $D0
-.db $FF $B0 $F9 $B0 $F9 $78 $FF $7C
-.db $7F $7F $1F $9F $0F $EF $07 $F7
-.db $03 $FB $23 $DB $01 $FD $41 $BD
-.db $FF $7F $FF $9F $FF $EF $FF $77
-.db $E7 $23 $27 $03 $3F $3D $FF $BD
-.db $FC $FC $F0 $F3 $E0 $EF $C0 $DF
-.db $80 $BF $89 $B6 $10 $6F $00 $7F
-.db $FF $FC $FF $F3 $FF $EC $FF $D8
-.db $F9 $B0 $F9 $B0 $9F $08 $9F $1C
-.db $7F $7F $1F $9F $0F $EF $07 $F7
-.db $03 $FB $23 $DB $09 $F5 $01 $FD
-.db $FF $7F $FF $9F $FF $EF $FF $77
-.db $E7 $23 $E7 $03 $3F $35 $3B $39
-.db $FC $FC $F0 $F3 $E0 $EF $C0 $DF
-.db $80 $BF $88 $B7 $03 $7C $00 $7F
-.db $FF $FC $FF $F3 $FF $EC $E7 $C0
-.db $E7 $A0 $FF $B0 $F3 $70 $F3 $70
-.db $7F $7F $1F $9F $0F $EF $07 $F7
-.db $03 $FB $4B $B3 $09 $F5 $01 $FD
-.db $FF $7F $FF $9F $FF $EF $CF $47
-.db $CF $0B $FF $33 $3F $35 $3B $39
-.db $FC $FC $F0 $F3 $E0 $EF $C0 $DF
-.db $80 $BF $81 $BE $02 $7D $11 $6E
-.db $FF $FC $FE $F2 $FE $EC $FF $D8
-.db $FF $B0 $F3 $B0 $F3 $70 $FF $6C
-.db $7F $7F $1F $9F $0F $EF $87 $77
-.db $03 $FB $03 $FB $01 $FD $01 $FD
-.db $FF $7F $7F $1F $7F $6F $FF $77
-.db $7F $3B $FF $3B $FF $7D $FF $FD
-.db $FC $FC $F0 $F3 $E0 $EF $C6 $D9
-.db $80 $BF $A0 $9F $20 $5F $00 $7F
-.db $FF $FC $FF $F3 $FF $EC $E7 $C0
-.db $E6 $A0 $FE $90 $FF $58 $CF $4C
-.db $7F $7F $1F $9F $0F $EF $07 $F7
-.db $03 $FB $03 $FB $01 $FD $01 $FD
-.db $FF $7F $FF $9F $FF $EF $FF $77
-.db $7F $3B $7F $3B $E7 $65 $E7 $E5
-.db $04 $7B $80 $BF $80 $BF $C1 $DE
-.db $E0 $EF $F0 $F3 $FC $FC $FF $FF
-.db $FF $7B $F9 $B9 $F9 $B9 $FF $DE
-.db $FF $EF $FF $F3 $FF $FC $FF $FF
-.db $11 $ED $03 $FB $03 $FB $07 $F7
-.db $0F $EF $1F $9F $7F $7F $FF $FF
-.db $FF $ED $E7 $E3 $E7 $E3 $3F $37
-.db $3F $2F $FF $9F $FF $7F $FF $FF
-.db $00 $7F $80 $BF $80 $BF $C2 $DD
-.db $E1 $EE $F0 $F3 $FC $FC $FF $FF
-.db $FE $7E $FE $BE $F3 $B3 $F3 $D1
-.db $FF $EE $FF $F3 $FF $FC $FF $FF
-.db $01 $FD $03 $FB $43 $BB $07 $F7
-.db $8F $6F $1F $9F $7F $7F $FF $FF
-.db $7F $7D $7F $7B $FF $BB $9F $97
-.db $9F $0F $FF $9F $FF $7F $FF $FF
-.db $00 $7F $92 $AD $80 $BF $C1 $DE
-.db $E0 $EF $F0 $F3 $FC $FC $FF $FF
-.db $F3 $73 $F2 $A0 $DE $9E $FF $DE
-.db $FF $EF $FF $F3 $FF $FC $FF $FF
-.db $01 $FD $23 $DB $43 $BB $07 $F7
-.db $8F $6F $1F $9F $7F $7F $FF $FF
-.db $E7 $E5 $67 $43 $7F $3B $FF $F7
-.db $FF $6F $7F $1F $FF $7F $FF $FF
-.db $01 $7E $88 $B7 $80 $BF $C0 $DF
-.db $E0 $EF $F0 $F3 $FC $FC $FF $FF
-.db $F9 $78 $C9 $81 $CF $8F $FF $DF
-.db $FF $EF $FF $F3 $FF $FC $FF $FF
-.db $01 $FD $23 $DB $03 $FB $07 $F7
-.db $0F $EF $1F $9F $7F $7F $FF $FF
-.db $3F $3D $27 $03 $E7 $E3 $FF $F7
-.db $FF $EF $FF $9F $FF $7F $FF $FF
-.db $10 $6F $80 $BF $80 $BF $C0 $DF
-.db $E0 $EF $F0 $F3 $FC $FC $FF $FF
-.db $F3 $63 $F3 $B3 $FF $BF $FF $DF
-.db $FF $EF $FF $F3 $FF $FC $FF $FF
-.db $41 $BD $23 $DB $03 $FB $07 $F7
-.db $0F $EF $1F $9F $7F $7F $FF $FF
-.db $FF $BD $FF $DB $CF $CB $CF $C7
-.db $FF $EF $FF $9F $FF $7F $FF $FF
-.db $00 $7F $80 $BF $93 $AC $C0 $DF
-.db $E1 $EE $F0 $F3 $FC $FC $FF $FF
-.db $FF $7F $F3 $B3 $D3 $80 $FF $DF
-.db $FF $EE $FD $F1 $FF $FC $FF $FF
-.db $41 $BD $03 $FB $23 $DB $87 $77
-.db $0F $EF $1F $9F $7F $7F $FF $FF
-.db $FF $BD $3F $3B $3F $1B $EF $67
-.db $FF $EF $FF $9F $FF $7F $FF $FF
-.db $00 $7F $80 $BF $80 $BF $C0 $DF
-.db $E0 $EF $F0 $F3 $FC $FC $FF $FF
-.db $CF $4F $CF $8F $FF $BF $FF $DF
-.db $FF $EF $FF $F3 $FF $FC $FF $FF
-.db $01 $FD $03 $FB $43 $BB $07 $F7
-.db $0F $EF $1F $9F $7F $7F $FF $FF
-.db $3F $3D $3F $3B $FF $BB $9F $97
-.db $9F $8F $FF $9F $FF $7F $FF $FF
-.db $00 $7F $8C $B3 $80 $BF $C0 $DF
-.db $E0 $EF $F0 $F3 $FC $FC $FF $FF
-.db $CC $4C $FC $B0 $FF $9F $FE $CE
-.db $FE $E2 $FF $F0 $FF $FC $FF $FF
-.db $11 $ED $C3 $3B $03 $FB $47 $B7
-.db $0F $EF $1F $9F $7F $7F $FF $FF
-.db $FF $ED $CF $0B $CF $C3 $7F $27
-.db $7F $4F $FF $1F $FF $7F $FF $FF
-.db $FC $FC $F0 $F3 $E0 $EF $C0 $DF
-.db $80 $BF $84 $BB $01 $7E $00 $7F
-.db $FF $FC $FF $F3 $FF $EC $E7 $C0
-.db $E7 $A0 $FF $B8 $F9 $78 $F9 $78
-.db $7F $7F $1F $9F $0F $EF $07 $F7
-.db $03 $FB $83 $7B $11 $ED $01 $FD
-.db $FF $7F $FF $9F $FF $EF $FF $77
-.db $9F $1B $9F $1B $FF $6D $E7 $E5
-.db $FC $FC $F0 $F3 $E0 $EF $C0 $DF
-.db $80 $BF $81 $BE $02 $7D $04 $7B
-.db $FF $FC $FC $F0 $FC $EC $FF $D8
-.db $FF $B0 $FF $B0 $FF $78 $FF $78
-.db $7F $7F $1F $9F $8F $6F $07 $F7
-.db $83 $7B $23 $DB $21 $DD $11 $ED
-.db $FF $7F $FF $9F $FF $6F $9F $17
-.db $9F $1B $FF $1B $FF $5D $FF $ED
-.db $FF $FF $FF $FF $FF $FF $FF $FB
-.db $FF $F5 $FF $EE $FF $DF $FF $EE
-.db $FF $FF $FF $FF $FB $FB $FF $FB
-.db $EA $E4 $FF $EE $AE $9F $FF $EE
-.db $FF $FF $FF $F7 $FF $EB $FF $DD
-.db $FF $EB $FF $F7 $FF $7F $FF $FF
-.db $F7 $F7 $FF $F7 $F7 $EB $AA $9C
-.db $F7 $EB $FF $F7 $B7 $37 $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $00 $7F $00 $FF $40 $C0 $00 $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $7F $FF $80 $BF $C0 $FF $80
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $03 $FB $03 $FF $0B $0F $03 $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FB $FF $07 $F7 $0F $FF $07
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $80 $80 $7F $00 $7F $40 $7F $00
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $7F $FF $80 $80 $C0 $FF $80
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $07 $07 $FB $03 $FB $0B $FB $03
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FB $FF $07 $07 $0F $FF $07
-.db $FF $FF $FC $FC $F0 $F0 $E6 $E0
-.db $CF $C6 $D9 $CF $99 $8F $8F $86
-.db $FF $FF $FF $FF $FF $FF $FF $F9
-.db $F9 $F6 $F0 $E9 $F0 $E9 $F9 $F6
-.db $FF $FF $3F $3F $0F $0F $07 $07
-.db $03 $03 $83 $03 $81 $01 $01 $01
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $7F $FF $7F $FF $FF
-.db $FF $FF $FC $FF $F0 $FF $E0 $FF
-.db $C6 $FF $C9 $FF $89 $FF $86 $FF
-.db $FF $FF $FF $FF $FF $FF $FF $F9
-.db $F9 $F6 $F0 $E9 $F0 $E9 $F9 $F6
-.db $FF $FF $3F $FF $0F $FF $07 $FF
-.db $03 $FF $03 $FF $01 $FF $01 $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $7F $FF $7F $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $08 $77 $80 $BF $80 $BF $C0 $DF
-.db $E0 $EF $F0 $F3 $FC $FC $FF $FF
-.db $CF $47 $CF $8F $FF $BF $FF $DF
-.db $FF $EF $FF $F3 $FF $FC $FF $FF
-.db $01 $FD $23 $DB $03 $FB $47 $B7
-.db $0F $EF $1F $9F $7F $7F $FF $FF
-.db $E7 $E5 $3F $1B $3F $3B $FF $B7
-.db $DF $CF $FF $9F $FF $7F $FF $FF
-.db $08 $77 $80 $BF $88 $B7 $C1 $DE
-.db $E0 $EF $F0 $F3 $FC $FC $FF $FF
-.db $FF $77 $CF $8F $C9 $81 $F9 $D8
-.db $FF $EF $FF $F3 $FF $FC $FF $FF
-.db $01 $FD $03 $FB $13 $EB $87 $77
-.db $0F $EF $1F $9F $7F $7F $FF $FF
-.db $E7 $E5 $E7 $E3 $FF $EB $9F $17
-.db $9F $8F $FF $9F $FF $7F $FF $FF
-.db $FF $F5 $FF $FB $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $EA $E4 $FF $FB $FB $FB $FE $FE
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $DF $FF $AF $FF $77
-.db $FF $AF $FF $DF $FF $FF $FF $FF
-.db $DF $DF $FF $DF $DF $AF $AB $73
-.db $DF $AF $FF $DF $DF $DF $FF $FF
-.db $00 $FF $00 $EA $00 $FF $00 $FF
-.db $00 $7F $FF $FF $FF $FF $FF $FF
-.db $FF $80 $FF $80 $FF $80 $FF $80
-.db $FF $7F $FF $FF $FF $FF $FF $FF
-.db $03 $FF $03 $8F $03 $8F $03 $FF
-.db $03 $FB $FF $FF $FF $FF $FF $FF
-.db $FF $07 $FF $07 $FF $07 $FF $07
-.db $FF $FB $FF $FF $FF $FF $FF $FF
-.db $7F $00 $7F $00 $7F $00 $7F $00
-.db $80 $80 $FF $FF $FF $FF $FF $FF
-.db $FF $80 $EA $80 $FF $80 $FF $80
-.db $FF $7F $FF $FF $FF $FF $FF $FF
-.db $FB $03 $FB $03 $FB $03 $FB $03
-.db $07 $07 $FF $FF $FF $FF $FF $FF
-.db $FF $07 $8F $07 $8F $07 $FF $07
-.db $FF $FB $FF $FF $FF $FF $FF $FF
-.db $86 $80 $80 $80 $C0 $C0 $D0 $C0
-.db $EC $E0 $F3 $F0 $F0 $FC $E0 $FF
-.db $FF $F9 $FF $FF $FF $FF $FF $EF
-.db $FF $F3 $FF $FC $FF $F3 $FF $EF
-.db $05 $01 $05 $01 $03 $03 $0B $03
-.db $37 $07 $CF $0F $0F $3F $07 $FF
-.db $FF $FB $FF $FB $FF $FF $FF $F7
-.db $FF $CF $FF $3F $FF $CF $FF $F7
-.db $80 $FF $80 $FF $C0 $FF $C0 $FF
-.db $E0 $FF $F0 $FF $F0 $F3 $EF $EF
-.db $FF $F9 $FF $FF $FF $FF $FF $EF
-.db $FF $F3 $FF $FC $FF $FF $FF $F0
-.db $01 $FF $01 $FF $03 $FF $03 $FF
-.db $07 $FF $0F $FF $0F $CF $F7 $F7
-.db $FF $FB $FF $FB $FF $FF $FF $F7
-.db $FF $CF $FF $3F $FF $FF $FF $0F
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
+L938000: ; some weapons/items? icon at 4BPP. unused?
+.INCBIN "items-icon.bin"
 
 L93C000:
 	php
@@ -5206,7 +3159,7 @@ L93D9D7:
 	ldx #$0000
 L93D9DB:
 	lda.l L93FFE5,X
-	cmp #$FF
+	cmp #TERMINATOR
 	beq L93D9F0
 	lda.l ActiveUnit.PortraitID
 	cmp.l L93FFE5,X
@@ -6724,7 +4677,7 @@ L93E5A1:
 L93E5A6:
 	pha
 	lda.l L93FE58,X
-	cmp #$FF
+	cmp #TERMINATOR
 	beq L93E5B9
 	pla
 	cmp.l L93FE58,X
@@ -7839,111 +5792,371 @@ L93EE1C:
 .SECTION "Bank19-2" FORCE
 
 L93FD00:
-.db $00 $00 $01 $01 $02 $02 $03 $03
-.db $04 $04 $05 $05 $06 $06 $07 $07
-.db $FF $FF $09 $09 $0A $0A $0B $0B
-.db $0C $0C $0D $0D $FF $FF $0F $0F
-.db $10 $10 $11 $11 $12 $12 $13 $13
-.db $14 $14 $15 $15 $16 $16 $17 $17
-.db $18 $18 $19 $19 $1A $1A $1B $1B
-.db $1C $1C $1D $1D $1E $1E $1F $1F
-.db $20 $20 $21 $21 $22 $22 $23 $23
-.db $24 $24 $25 $25 $26 $26 $FF $FF
-.db $28 $28 $29 $29 $2A $2A $2B $2B
-.db $2C $2C $2D $00 $FF $FF $2F $2F
-.db $30 $30 $31 $31 $32 $32 $FF $FF
-.db $FF $FF $20 $20 $12 $12 $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $2B $2B $2F $2F
-.db $1C $1C $FF $FF $FF $FF $FF $FF
-.db $FF $FF $34 $34 $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $38 $35
-.db $FF $FF $FF $FF $36 $50 $FF $FF
-.db $FF $FF $36 $50 $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $34 $34 $38 $08 $38 $08 $38 $08
-.db $38 $08 $38 $08 $38 $08 $38 $08
-.db $38 $08 $38 $08 $38 $08 $38 $08
-.db $38 $36 $36 $38 $36 $50 $FF $FF
-.db $61 $75 $62 $76 $63 $77 $64 $78
-.db $65 $79 $FF $FF $FF $FF $69 $7C
-.db $6A $7D $6B $7E $FF $FF $6E $80
-.db $FF $FF $70 $82 $FF $FF $72 $84
-.db $FF $FF $FF $FF $FF $FF $FF $FF
-.db $80 $89 $00 $8B $25 $25 $06 $06
-.db $05 $05 $1F $8D $2C $2C $0F $0F
-.db $1C $1C $0D $0D $0C $0C $07 $07
-.db $20 $20 $29 $29 $12 $12 $2B $2B
-.db $01 $8C $03 $03 $18 $18 $FF $FF
-.db $11 $8E $76 $87 $1E $1E $28 $28
-.db $30 $8F $04 $04 $24 $24 $26 $26
-.db $FF $FF $FF $FF $16 $16 $FF $FF
-.db $1B $1B $FF $FF $FF $FF $FF $FF
-.db $FF $FF $FF $FF $FF $FF $86 $61
-.db $1D $1D $32 $32 $10 $10 $2F $2F
+.db NAME_MARTH PORTRAIT_MARTH_ID
+.db NAME_CAEDA PORTRAIT_CAEDA_ID
+.db NAME_JAGEN PORTRAIT_JAGEN_ID
+.db NAME_CAIN PORTRAIT_CAIN_ID
+.db NAME_ABEL PORTRAIT_ABEL_ID
+.db NAME_DRAUG PORTRAIT_DRAUG_ID
+.db NAME_GORDIN PORTRAIT_GORDIN_ID
+.db NAME_RICKARD PORTRAIT_RICKARD_ID
+.db UNDEFINED UNDEFINED
+.db NAME_BORD PORTRAIT_BORD_ID
+.db NAME_CORD PORTRAIT_CORD_ID
+.db NAME_BARST PORTRAIT_BARST_ID
+.db NAME_CASTOR PORTRAIT_CASTOR_ID
+.db NAME_OGMA PORTRAIT_OGMA_ID
+.db UNDEFINED UNDEFINED
+.db NAME_JULIAN PORTRAIT_JULIAN_ID
+.db NAME_LENA PORTRAIT_LENA_ID
+.db NAME_MERRIC PORTRAIT_MERRIC_ID
+.db NAME_NAVARRE PORTRAIT_NAVARRE_ID
+.db NAME_HARDIN PORTRAIT_HARDIN_ID
+.db NAME_WOLF PORTRAIT_WOLF_ID
+.db NAME_SEDGAR PORTRAIT_SEDGAR_ID
+.db NAME_ROSHEA PORTRAIT_ROSHEA_ID
+.db NAME_VYLAND PORTRAIT_VYLAND_ID
+.db NAME_BANTU PORTRAIT_BANTU_ID
+.db NAME_CAESAR PORTRAIT_CAESAR_ID
+.db NAME_RADD PORTRAIT_RADD_ID
+.db NAME_MIDIA PORTRAIT_MIDIA_ID
+.db NAME_CATRIA PORTRAIT_CATRIA_ID
+.db NAME_MARIA PORTRAIT_MARIA_ID
+.db NAME_MINERVA PORTRAIT_MINERVA_ID
+.db NAME_LINDE PORTRAIT_LINDE_ID
+.db NAME_JEORGE PORTRAIT_JEORGE_ID
+.db NAME_DOLPH PORTRAIT_DOLPH_ID
+.db NAME_MACELLAN PORTRAIT_MACELLAN_ID
+.db NAME_TOMAS PORTRAIT_TOMAS_ID
+.db NAME_BOAH PORTRAIT_BOAH_ID
+.db NAME_ARRAN PORTRAIT_ARRAN_ID
+.db NAME_SAMSON PORTRAIT_SAMSON_ID
+.db UNDEFINED UNDEFINED
+.db NAME_XANE PORTRAIT_XANE_ID
+.db NAME_WENDELL PORTRAIT_WENDELL_ID
+.db NAME_EST PORTRAIT_EST_ID
+.db NAME_ASTRAM PORTRAIT_ASTRAM_ID
+.db NAME_MATTHIS PORTRAIT_MATTHIS_ID
+.db NAME_ROGER PORTRAIT_MARTH_ID
+.db UNDEFINED UNDEFINED
+.db NAME_PALLA PORTRAIT_PALLA_ID
+.db NAME_TIKI PORTRAIT_TIKI_ID
+.db NAME_LORENZ PORTRAIT_LORENZ_ID
+.db NAME_ELICE PORTRAIT_ELICE_ID
+.db UNDEFINED UNDEFINED
+.db UNDEFINED UNDEFINED
+.db NAME_JEORGE PORTRAIT_JEORGE_ID
+.db NAME_NAVARRE PORTRAIT_NAVARRE_ID
+.db UNDEFINED UNDEFINED
+.db UNDEFINED UNDEFINED
+.db UNDEFINED UNDEFINED
+.db UNDEFINED UNDEFINED
+.db UNDEFINED UNDEFINED
+.db UNDEFINED UNDEFINED
+.db UNDEFINED UNDEFINED
+.db NAME_ASTRAM PORTRAIT_ASTRAM_ID
+.db NAME_PALLA PORTRAIT_PALLA_ID
+.db NAME_CATRIA PORTRAIT_CATRIA_ID
+.db UNDEFINED UNDEFINED
+.db UNDEFINED UNDEFINED
+.db UNDEFINED UNDEFINED
+.db UNDEFINED UNDEFINED
+.db NAME_GAZZAK PORTRAIT_GAZZAK_ID
+.db UNDEFINED UNDEFINED
+.db UNDEFINED UNDEFINED
+.db UNDEFINED UNDEFINED
+.db UNDEFINED UNDEFINED
+.db UNDEFINED UNDEFINED
+.db NAME_GALDER PORTRAIT_THIEF_ID
+.db UNDEFINED UNDEFINED
+.db UNDEFINED UNDEFINED
+.db NAME_GRUST PORTRAIT_ARMOUR_ID
+.db UNDEFINED UNDEFINED
+.db UNDEFINED UNDEFINED
+.db NAME_GRUST PORTRAIT_ARMOUR_ID
+.db UNDEFINED UNDEFINED
+.db UNDEFINED UNDEFINED
+.db UNDEFINED UNDEFINED
+.db UNDEFINED UNDEFINED
+.db UNDEFINED UNDEFINED
+.db UNDEFINED UNDEFINED
+.db UNDEFINED UNDEFINED
+.db UNDEFINED UNDEFINED
+.db UNDEFINED UNDEFINED
+.db UNDEFINED UNDEFINED
+.db NAME_GAZZAK PORTRAIT_GAZZAK_ID
+.db NAME_GALDER PORTRAIT_PIRATE_ID
+.db NAME_GALDER PORTRAIT_PIRATE_ID
+.db NAME_GALDER PORTRAIT_PIRATE_ID
+.db NAME_GALDER PORTRAIT_PIRATE_ID
+.db NAME_GALDER PORTRAIT_PIRATE_ID
+.db NAME_GALDER PORTRAIT_PIRATE_ID
+.db NAME_GALDER PORTRAIT_PIRATE_ID
+.db NAME_GALDER PORTRAIT_PIRATE_ID
+.db NAME_GALDER PORTRAIT_PIRATE_ID
+.db NAME_GALDER PORTRAIT_PIRATE_ID
+.db NAME_GALDER PORTRAIT_PIRATE_ID
+.db NAME_GALDER PORTRAIT_ARCHER_ID
+.db NAME_GRUST PORTRAIT_GUARD_ARCHER_ID
+.db NAME_GRUST PORTRAIT_ARMOUR_ID
+.db UNDEFINED UNDEFINED
+.db NAME_CECIL PORTRAIT_CECIL_ID
+.db NAME_LUKE PORTRAIT_LUKE_ID
+.db NAME_RODERICK PORTRAIT_RODERICK_ID
+.db NAME_RYAN PORTRAIT_RYAN_ID
+.db NAME_WARREN PORTRAIT_WARREN_ID
+.db UNDEFINED UNDEFINED
+.db UNDEFINED UNDEFINED
+.db NAME_YULIYA PORTRAIT_YULIYA_ID
+.db NAME_JUBELO PORTRAIT_JUBELO_ID
+.db NAME_SIRIUS PORTRAIT_SIRIUS_ID
+.db UNDEFINED UNDEFINED
+.db NAME_MARISHA PORTRAIT_MARISHA_ID
+.db UNDEFINED UNDEFINED
+.db NAME_SAMUEL PORTRAIT_SAMUEL_ID
+.db UNDEFINED UNDEFINED
+.db NAME_PHINA PORTRAIT_PHINA_ID
+.db UNDEFINED UNDEFINED
+.db UNDEFINED UNDEFINED
+.db UNDEFINED UNDEFINED
+.db UNDEFINED UNDEFINED
+.db NAME_SHEENA PORTRAIT_SHEENA_ID
+.db NAME_MARTH PORTRAIT_MARTH_BOOK_2_ID
+.db NAME_ARRAN PORTRAIT_ARRAN_ID
+.db NAME_GORDIN PORTRAIT_GORDIN_ID
+.db NAME_DRAUG PORTRAIT_DRAUG_ID
+.db NAME_LINDE PORTRAIT_LINDE_BOOK_2_ID
+.db NAME_MATTHIS PORTRAIT_MATTHIS_ID
+.db NAME_JULIAN PORTRAIT_JULIAN_ID
+.db NAME_CATRIA PORTRAIT_CATRIA_ID
+.db NAME_OGMA PORTRAIT_OGMA_ID
+.db NAME_CASTOR PORTRAIT_CASTOR_ID
+.db NAME_RICKARD PORTRAIT_RICKARD_ID
+.db NAME_JEORGE PORTRAIT_JEORGE_ID
+.db NAME_WENDELL PORTRAIT_WENDELL_ID
+.db NAME_NAVARRE PORTRAIT_NAVARRE_ID
+.db NAME_ASTRAM PORTRAIT_ASTRAM_ID
+.db NAME_CAEDA PORTRAIT_CAEDA_BOOK_2_ID
+.db NAME_CAIN PORTRAIT_CAIN_ID
+.db NAME_BANTU PORTRAIT_BANTU_ID
+.db UNDEFINED UNDEFINED
+.db NAME_MERRIC PORTRAIT_MERRIC_BOOK_2_ID
+.db NAME_ARLEN PORTRAIT_ARLEN_ID
+.db NAME_MINERVA PORTRAIT_MINERVA_ID
+.db NAME_XANE PORTRAIT_XANE_ID
+.db NAME_TIKI PORTRAIT_TIKI_BOOK_2_ID
+.db NAME_ABEL PORTRAIT_ABEL_ID
+.db NAME_BOAH PORTRAIT_BOAH_ID
+.db NAME_SAMSON PORTRAIT_SAMSON_ID
+.db UNDEFINED UNDEFINED
+.db UNDEFINED UNDEFINED
+.db NAME_ROSHEA PORTRAIT_ROSHEA_ID
+.db UNDEFINED UNDEFINED
+.db NAME_MIDIA PORTRAIT_MIDIA_ID
+.db UNDEFINED UNDEFINED
+.db UNDEFINED UNDEFINED
+.db UNDEFINED UNDEFINED
+.db UNDEFINED UNDEFINED
+.db UNDEFINED UNDEFINED
+.db UNDEFINED UNDEFINED
+.db NAME_NYNA PORTRAIT_NYNA_ID
+.db NAME_MARIA PORTRAIT_MARIA_ID
+.db NAME_ELICE PORTRAIT_ELICE_ID
+.db NAME_LENA PORTRAIT_LENA_ID
+.db NAME_PALLA PORTRAIT_PALLA_ID
 
 L93FE58:
-.db $00 $01 $02 $03 $04 $05 $06 $07
-.db $09 $0A $0B $0C $0D $0F $10 $11
-.db $12 $13 $14 $15 $16 $17 $18 $19
-.db $1A $1B $1C $1D $1E $1F $20 $21
-.db $22 $23 $24 $25 $26 $28 $29 $2A
-.db $2B $2C $2F $30 $31 $32 $61 $62
-.db $63 $64 $65 $69 $6A $6B $6E $70
-.db $72 $80 $86 $76 $FF
+.db NAME_MARTH
+.db NAME_CAEDA
+.db NAME_JAGEN
+.db NAME_CAIN
+.db NAME_ABEL
+.db NAME_DRAUG
+.db NAME_GORDIN
+.db NAME_RICKARD
+.db NAME_BORD
+.db NAME_CORD
+.db NAME_BARST
+.db NAME_CASTOR
+.db NAME_OGMA
+.db NAME_JULIAN
+.db NAME_LENA
+.db NAME_MERRIC
+.db NAME_NAVARRE
+.db NAME_HARDIN
+.db NAME_WOLF
+.db NAME_SEDGAR
+.db NAME_ROSHEA
+.db NAME_VYLAND
+.db NAME_BANTU
+.db NAME_CAESAR
+.db NAME_RADD
+.db NAME_MIDIA
+.db NAME_CATRIA
+.db NAME_MARIA
+.db NAME_MINERVA
+.db NAME_LINDE
+.db NAME_JEORGE
+.db NAME_DOLPH
+.db NAME_MACELLAN
+.db NAME_TOMAS
+.db NAME_BOAH
+.db NAME_ARRAN
+.db NAME_SAMSON
+.db NAME_XANE
+.db NAME_WENDELL
+.db NAME_EST
+.db NAME_ASTRAM
+.db NAME_MATTHIS
+.db NAME_PALLA
+.db NAME_TIKI
+.db NAME_LORENZ
+.db NAME_ELICE
+.db NAME_CECIL
+.db NAME_LUKE
+.db NAME_RODERICK
+.db NAME_RYAN
+.db NAME_WARREN
+.db NAME_YULIYA
+.db NAME_JUBELO
+.db NAME_SIRIUS
+.db NAME_MARISHA
+.db NAME_SAMUEL
+.db NAME_PHINA
+.db NAME_SHEENA
+.db NAME_NYNA
+.db NAME_ARLEN
+.db TERMINATOR
 
 L93FE95:
-.db $45 $5C $5D $5E $5F $60 $61 $62
-.db $63 $64 $65 $66 $67 $68 $69 $6A
-.db $4B $4C $4D $4E $4F $50 $51 $52
-.db $53 $54 $55 $56 $57 $58 $59 $FF
+.db UNIT_ENEMY_45
+.db UNIT_ENEMY_5C
+.db UNIT_ENEMY_5D
+.db UNIT_ENEMY_5E
+.db UNIT_ENEMY_5F
+.db UNIT_ENEMY_60
+.db UNIT_ENEMY_61
+.db UNIT_ENEMY_62
+.db UNIT_ENEMY_63
+.db UNIT_ENEMY_64
+.db UNIT_ENEMY_65
+.db UNIT_ENEMY_66
+.db UNIT_ENEMY_67
+.db UNIT_ENEMY_68
+.db UNIT_ENEMY_69
+.db UNIT_ENEMY_6A
+.db UNIT_ENEMY_4B
+.db UNIT_ENEMY_4C
+.db UNIT_ENEMY_4D
+.db UNIT_ENEMY_4E
+.db UNIT_ENEMY_4F
+.db UNIT_ENEMY_50
+.db UNIT_ENEMY_51
+.db UNIT_ENEMY_52
+.db UNIT_ENEMY_53
+.db UNIT_ENEMY_54
+.db UNIT_ENEMY_55
+.db UNIT_ENEMY_56
+.db UNIT_ENEMY_57
+.db UNIT_ENEMY_58
+.db UNIT_ENEMY_59
+.db TERMINATOR
 
 L93FEB5:
-.db $34 $37 $3A $3B $3C $3D $3E $40
-.db $41 $44 $45 $46 $48 $49 $4B $4C
-.db $4D $4E $4F $31 $67 $68 $6C $6F
-.db $73 $75 $76 $7F $83 $80 $8A $13
-.db $71 $FF
+.db NAME_GAZZAK
+.db NAME_GOMER
+.db NAME_MERACH
+.db NAME_HARMEIN
+.db NAME_EMEREUS
+.db NAME_BENTHEON
+.db NAME_KANNIVAL
+.db NAME_ZHAROV
+.db NAME_KHOZEN
+.db NAME_JIOL
+.db NAME_VOLZHIN
+.db NAME_HOLLSTADT
+.db NAME_HYMAN
+.db NAME_XEMCEL
+.db NAME_CAMUS
+.db NAME_MICHALIS
+.db NAME_MORZAS
+.db NAME_GHARNEF
+.db NAME_MEDEUS
+.db NAME_LORENZ
+.db NAME_RUMEL
+.db NAME_RUCKE
+.db NAME_GAIL
+.db NAME_TORAS
+.db NAME_DAHL
+.db NAME_YODEL
+.db NAME_ARLEN
+.db NAME_EIBEL
+.db NAME_WILLOW
+.db NAME_SHEENA
+.db NAME_NEHRING
+.db NAME_HARDIN
+.db NAME_LANG
+.db TERMINATOR
 
-L93FED7:
-.db $1E
-.db $1E $1E $1E $1E $1E $1E $1E $1E
-.db $1E $1E $1E $28 $28 $28 $28 $00
-.db $50 $1E $14 $14 $1E $00 $50 $1E
-.db $14 $14 $1E $00 $50 $1E $1E $1E
-.db $1E $1E $1E $1E $1E $1E $1E $1E
-.db $1E $1E $1E $14 $14 $00 $5A $1E
-.db $1E $14 $14 $00 $5A $14 $0A $0A
-.db $1E $00 $5A $14 $0A $0A $1E $00
-.db $5A $0A $0A $0A $0A $00 $3C $14
-.db $1E $1E $14 $00 $50 $14 $1E $1E
-.db $14 $00 $50 $0A $0A $0A $0A $00
-.db $3C $0A $0A $0A $0A $0A $32 $0A
-.db $0A $0A $0A $0A $32 $1E $14 $14
-.db $1E $00 $50 $1E $14 $14 $1E $00
-.db $50 $1E $28 $32 $1E $00 $3C $1E
-.db $1E $1E $1E $1E $1E $1E $1E $1E
-.db $1E $1E $1E $14 $1E $0A $14 $28
-.db $28 $14 $1E $0A $14 $28 $28 $1E
-.db $1E $1E $1E $1E $1E $14 $1E $0A
-.db $14 $28 $28 $14 $1E $0A $14 $28
-.db $28 $1E $1E $1E $1E $1E $1E $00
-.db $00 $00 $00 $00 $00 $32 $0A $14
-.db $32 $00 $5A $32 $0A $14 $32 $00
-.db $5A $32 $0A $14 $32 $00 $5A $1E
-.db $14 $14 $1E $00 $50 $1E $14 $14
-.db $1E $00 $50 $14 $1E $0A $14 $28
-.db $28 $1E $0A $0A $1E $00 $50 $00
-.db $00 $00 $00 $00 $00 $1E $1E $14
-.db $14 $00 $5A $0A $0A $0A $0A $0A
-.db $32 $0A $0A $0A $0A $0A $32 $0A
-.db $0A $0A $0A $0A $32 $0A $0A $0A
-.db $0A $0A $32 $0A $0A $0A $0A $0A
-.db $32 $0A $0A $0A $0A $0A $32 $0A
-.db $0A $0A $0A $0A $32
+L93FED7: ; indexed by ClassID
+; class bonuses?
+; str skl spd def res hp
+.db $1E $1E $1E $1E $1E $1E
+.db $1E $1E $1E $1E $1E $1E
+.db $28 $28 $28 $28 $00 $50
+.db $1E $14 $14 $1E $00 $50
+.db $1E $14 $14 $1E $00 $50
+.db $1E $1E $1E $1E $1E $1E
+.db $1E $1E $1E $1E $1E $1E
+.db $1E $1E $14 $14 $00 $5A
+.db $1E $1E $14 $14 $00 $5A
+.db $14 $0A $0A $1E $00 $5A
+.db $14 $0A $0A $1E $00 $5A
+.db $0A $0A $0A $0A $00 $3C
+.db $14 $1E $1E $14 $00 $50
+.db $14 $1E $1E $14 $00 $50
+.db $0A $0A $0A $0A $00 $3C
+.db $0A $0A $0A $0A $0A $32
+.db $0A $0A $0A $0A $0A $32
+.db $1E $14 $14 $1E $00 $50
+.db $1E $14 $14 $1E $00 $50
+.db $1E $28 $32 $1E $00 $3C
+.db $1E $1E $1E $1E $1E $1E
+.db $1E $1E $1E $1E $1E $1E
+.db $14 $1E $0A $14 $28 $28
+.db $14 $1E $0A $14 $28 $28
+.db $1E $1E $1E $1E $1E $1E
+.db $14 $1E $0A $14 $28 $28
+.db $14 $1E $0A $14 $28 $28
+.db $1E $1E $1E $1E $1E $1E
+.db $00 $00 $00 $00 $00 $00
+.db $32 $0A $14 $32 $00 $5A
+.db $32 $0A $14 $32 $00 $5A
+.db $32 $0A $14 $32 $00 $5A
+.db $1E $14 $14 $1E $00 $50
+.db $1E $14 $14 $1E $00 $50
+.db $14 $1E $0A $14 $28 $28
+.db $1E $0A $0A $1E $00 $50
+.db $00 $00 $00 $00 $00 $00
+.db $1E $1E $14 $14 $00 $5A
+.db $0A $0A $0A $0A $0A $32
+.db $0A $0A $0A $0A $0A $32
+.db $0A $0A $0A $0A $0A $32
+.db $0A $0A $0A $0A $0A $32
+.db $0A $0A $0A $0A $0A $32
+.db $0A $0A $0A $0A $0A $32
+.db $0A $0A $0A $0A $0A $32
 
 L93FFE5:
-.db $8C $01 $1B $1C $1E $92 $2A $2F $75
+.db PORTRAIT_CAEDA_BOOK_2_ID
+.db PORTRAIT_CAEDA_ID
+.db PORTRAIT_MIDIA_ID
+.db PORTRAIT_CATRIA_ID
+.db PORTRAIT_MINERVA_ID
+.db PORTRAIT_MINERVA_HAND_ID
+.db PORTRAIT_EST_ID
+.db PORTRAIT_PALLA_ID
+.db PORTRAIT_CECIL_ID
+.db TERMINATOR
 
 .ENDS

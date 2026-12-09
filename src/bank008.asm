@@ -4203,7 +4203,7 @@ TABLE_KNIGHTS:
 
 .INCLUDE "knight_names.gen.asm"
 
-L88B383: ; Terrain entry cost table?
+L88B383: ; Terrain entry cost table. Offset is class ID
 .dl L88BCEC
 .dl L88BD8E
 .dl L88B698

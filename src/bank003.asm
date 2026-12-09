@@ -11106,7 +11106,7 @@ L83DE8F:
 	ldx #$0000
 L83DE9F:
 	lda.l L93FE95,X
-	cmp #$FF
+	cmp #TERMINATOR
 	bne L83DEAA
 	brl L83DF77
 L83DEAA:
@@ -11213,7 +11213,7 @@ L83DF77:
 	ldx #$0000
 L83DF7A:
 	lda.l L93FEB5,X
-	cmp #$FF
+	cmp #TERMINATOR
 	beq L83DF96
 	cmp.l ActiveUnit.NameID
 	beq L83DF8B
