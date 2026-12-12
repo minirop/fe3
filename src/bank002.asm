@@ -431,15 +431,15 @@ L82837F:
 L828386:
 	lda.l ActiveUnit.Weapons,X
 	and #$00FF
-	cmp #$0040
+	cmp #ITEM_HEAL
 	beq L828404
-	cmp #$0043
+	cmp #ITEM_MEND
 	beq L828404
-	cmp #$0041
+	cmp #ITEM_RECOVER
 	beq L828404
-	cmp #$0042
+	cmp #ITEM_PHYSIC
 	beq L8283A8
-	cmp #$0047
+	cmp #ITEM_FORTIFY
 	beq L8283A8
 	bra L82837F
 L8283A8:
@@ -1178,7 +1178,7 @@ L82896A:
 	bra L8289BC
 L8289B7:
 	lda.w #$8D01
-	sbc ($08,S),Y
+	sbc ($08,S),Y ; TO FIX?
 L8289BC:
 	lda $15
 	sta $08EE
@@ -1759,15 +1759,15 @@ L828E9E:
 L828EA7:
 	lda.l ActiveUnit.Weapons,X
 	and #$00FF
-	cmp #$0040
+	cmp #ITEM_HEAL
 	beq L828F28
-	cmp #$0043
+	cmp #ITEM_MEND
 	beq L828F28
-	cmp #$0041
+	cmp #ITEM_RECOVER
 	beq L828F28
-	cmp #$0042
+	cmp #ITEM_PHYSIC
 	beq L828EC9
-	cmp #$0047
+	cmp #ITEM_FORTIFY
 	beq L828EC9
 	bra L828E9E
 L828EC9:
@@ -1796,7 +1796,7 @@ L828EF2:
 	sta $0C83
 	pla
 	sta $0C80
-	lda.w #$0064
+	lda #$0064
 	sta $23
 	jsl L83F684
 	cmp $0C80
