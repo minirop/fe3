@@ -18,7 +18,7 @@
 \n王子を信じて\nついて行くことができるのです[WaitForA]
 \nさあ 王子\n元気をお出し下さい！！[WaitForA]
 \n我らはまだ アリティア城を\nとり戻さねば ならぬのです[WaitForA]
-\nたぶん かなりの敢が\n待ちうけていると思われますが\nここは我らが城\n戦い方は 心えております[WaitForA]
+\nたぶん かなりの敵が\n待ちうけていると思われますが\nここは我らが城\n戦い方は 心えております[WaitForA]
 \nさあ マルス様！\nまいりましょう！！[WaitForA]
 [CloseFrame(BottomLeft, 0x0)]
 [CloseFrame(BottomRight, 0x0)]

@@ -10,7 +10,7 @@
 [SwitchFrame(Bottom)]
 [ShowPortrait(Nyna, BottomLeft, 0x1)]
 マルス よく来てくれました\nうれしく・・・[WaitForA]
-\n[Unknown93]
+\n[FlashScreen]
 [PlaySong(96, 128)]
 [Unknown10(1, 128, 124)]
 ！！[WaitForA]

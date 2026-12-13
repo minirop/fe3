@@ -15,7 +15,7 @@
 聖騎士アベルか[WaitForA]
 \nもし 我らをうらぎるようなら\nかまわん！\n人質の娘を 殺せ！！[WaitForA]
 \n奴とて 一度は軍を退いた身\n今さら 王子に\n忠誠をちかうこともあるまいよ[WaitForA]
-\nふふ・・・\n奴ら アベルを敢にまわして\nどう戦うか・・・\nこれは 見ものだな・・・[WaitForA]
+\nふふ・・・\n奴ら アベルを敵にまわして\nどう戦うか・・・\nこれは 見ものだな・・・[WaitForA]
 [CloseFrame(BottomLeft, 0x0)]
 [CloseFrame(BottomRight, 0x0)]
 [End]

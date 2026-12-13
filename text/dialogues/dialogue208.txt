@@ -3,7 +3,7 @@
 [SwitchFrame(Bottom)]
 [ShowPortrait(Marth (book 2), BottomRight, 0x1)]
 シーマ王女ですね よかった\nご無事だったのですね[WaitForA]
-\nぼくは もうグラ王国に\n敢意はありません\nグラとわが国は もともと\n一つの国だった[WaitForA]
+\nぼくは もうグラ王国に\n敵意はありません\nグラとわが国は もともと\n一つの国だった[WaitForA]
 \nアンリ王が 亡くなるとき\n二つにわれてしまったけど\nずっと 同盟国として\n仲よくしてきたのです[WaitForA]
 \nそれが 前の戦いでは\nあんなことになって\nぼくも 辛かったのです[WaitForA]
 \nシーマ王女 もう一度\nやりなおしましょう\nグラとは戦いたくないのです[WaitForA]

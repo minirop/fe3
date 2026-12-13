@@ -57,7 +57,7 @@
 [ShowPortrait(Ogma, BottomRight, 0x1)]
 そうか・・・\nならば おれは\nおれのできることで力になろう[WaitForA]
 \nラングをさがしだして\n奴を殺る・・・\nおれのこの剣で\n奴をほうむってやろう[WaitForA]
-\nうまくいけば\nこのあたりにいる敢も\n引き上げるかも知れぬからな[WaitForA]
+\nうまくいけば\nこのあたりにいる敵も\n引き上げるかも知れぬからな[WaitForA]
 \nロレンス将軍\nそれまでは 何とか\n持ちこたえてくれ\n・・・・死ぬなよ！！[WaitForA]
 [CloseFrame(BottomRight, 0x0)]
 [End]

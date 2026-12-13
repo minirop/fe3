@@ -36,7 +36,7 @@
 [ClearFrame]
 [Unknown10(1, 241, 242)]
 \nそろそろ カシミア大橋を\nわたらねばなりません[WaitForA]
-\n急がねば 敢に制圧されて\n身動きがとれなくなりますぞ[WaitForA]
+\n急がねば 敵に制圧されて\n身動きがとれなくなりますぞ[WaitForA]
 [SwitchFrame(Top)]
 [ClearFrame]
 うん そうだね たしかに\nあの橋が いちばん危ないね[WaitForA]

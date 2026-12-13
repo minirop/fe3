@@ -20,7 +20,7 @@
 \nどうやらカダインは\n帝国と手をくんだようです[WaitForA]
 [SwitchFrame(Top)]
 [ClearFrame]
-えっ！？\nカダインまで 我々に\n敢対するというのか\nマリクは いったい・・[WaitForA]
+えっ！？\nカダインまで 我々に\n敵対するというのか\nマリクは いったい・・[WaitForA]
 [SwitchFrame(Bottom)]
 [ClearFrame]
 王子\nこうなればしかたありません\n多少のぎせいは かくごして\n神殿に 突入しましょう[WaitForA]

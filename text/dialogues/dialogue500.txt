@@ -3,7 +3,7 @@
 [SwitchFrame(Bottom)]
 [ShowPortrait(Lorenz, BottomRight, 0x1)]
 マルス殿！\nおぬしなのか・・[WaitForA]
-\n敢の援軍が来たとは\n知っていたが\n貴公だったとは・・・[WaitForA]
+\n敵の援軍が来たとは\n知っていたが\n貴公だったとは・・・[WaitForA]
 \n残念だ アリティア軍と・・・\n王子と戦わねばならぬとは・・[WaitForA]
 [SwitchFrame(Top)]
 [ShowPortrait(Marth (book 2), TopLeft, 0x1)]

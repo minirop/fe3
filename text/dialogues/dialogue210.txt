@@ -17,7 +17,7 @@
 \nでも ぼく達は あのけわしい\nアンリの道ですら\n制覇したんだ\nそれにくらべれば・・・[WaitForA]
 [SwitchFrame(Bottom)]
 [ClearFrame]
-・・・ たしかに\nそれに うまくいけば敢のうらを\nかけるかもしれませぬな[WaitForA]
+・・・ たしかに\nそれに うまくいけば敵のうらを\nかけるかもしれませぬな[WaitForA]
 \nわかりました やってみましょう[WaitForA]
 [CloseFrame(BottomLeft, 0x0)]
 [CloseFrame(BottomRight, 0x0)]

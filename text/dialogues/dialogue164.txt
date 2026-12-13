@@ -24,7 +24,7 @@
 [SwitchFrame(Top)]
 [ClearFrame]
 とにかく みんなに伝えてくれ[WaitForA]
-\n持ち場を動いては ならん\nだが もし敢の方から\n近よって来た時は かまわん\n攻撃せよ と[WaitForA]
+\n持ち場を動いては ならん\nだが もし敵の方から\n近よって来た時は かまわん\n攻撃せよ と[WaitForA]
 [CloseFrame(BottomLeft, 0x0)]
 [CloseFrame(BottomRight, 0x0)]
 [End]

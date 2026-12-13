@@ -5,7 +5,7 @@
 ジェイガン\n城内の様子は・・・\nミネルバは見つかった？[WaitForA]
 [SwitchFrame(Bottom)]
 [ShowPortrait(Jagen, BottomRight, 0x1)]
-はっ・・・・それが・・・\n敢は すべて逃げましたが\n王女は いらっしゃらないのです[WaitForA]
+はっ・・・・それが・・・\n敵は すべて逃げましたが\n王女は いらっしゃらないのです[WaitForA]
 [SwitchFrame(Top)]
 [ClearFrame]
 えっ なぜだ？\nミネルバは 城内に\nとらわれていたはずなのに・・[WaitForA]

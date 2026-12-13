@@ -8,7 +8,7 @@
 カイン！ きみこそ\nだいじょうぶなのか[WaitForA]
 [SwitchFrame(Top)]
 [ClearFrame]
-ええ なんとか敢をふりきって\n逃げて来ました\nしかし ヤツらは もう橋の\n北にまで迫っております[WaitForA]
+ええ なんとか敵をふりきって\n逃げて来ました\nしかし ヤツらは もう橋の\n北にまで迫っております[WaitForA]
 [SwitchFrame(Bottom)]
 [ClearFrame]
 もう だいじょうぶだよ\nぼく達が 撃破してみせる[WaitForA]

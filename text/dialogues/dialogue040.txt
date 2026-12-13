@@ -20,7 +20,7 @@
 [SwitchFrame(Bottom)]
 [ClearFrame]
 そうですか・・・・\nでは 先生\nわたし達に力をおかしください[WaitForA]
-\nドルーア帝国に加担する\nガーネフは我らにとっても\nにくい敢・・[WaitForA]
+\nドルーア帝国に加担する\nガーネフは我らにとっても\nにくい敵・・[WaitForA]
 \nいずれ カダインも\n取りかえさなければなりません[WaitForA]
 \n先生のような偉大な司祭様に\nお呋方していただければ\n王子もよろこばれるでしょう[WaitForA]
 [SwitchFrame(Top)]

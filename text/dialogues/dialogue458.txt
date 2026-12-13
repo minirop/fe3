@@ -2,7 +2,7 @@
 [PlaySong(33, 128)]
 [SwitchFrame(Top)]
 [ShowPortrait(Villager (male), TopLeft, 0x1)]
-このあたりには\n敢のスパイがいるんだ[WaitForA]
+このあたりには\n敵のスパイがいるんだ[WaitForA]
 \n気をつけな！\n砦からヤツらが出てくるぞ[WaitForA]
 [CloseFrame(BottomLeft, 0x0)]
 [End]

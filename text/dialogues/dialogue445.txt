@@ -2,7 +2,7 @@
 [PlaySong(17, 128)]
 [SwitchFrame(Top)]
 [ShowPortrait(Xane, TopLeft, 0x1)]
-おい！ 待てよ\nおれは 敢じゃないぞ\nはやまるな！[TimedWaitForA(288)]
+おい！ 待てよ\nおれは 敵じゃないぞ\nはやまるな！[TimedWaitForA(288)]
 [CloseFrame(BottomLeft, 0x0)]
 [PlaySong(255, 255)]
 [End]

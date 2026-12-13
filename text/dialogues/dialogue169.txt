@@ -8,7 +8,7 @@
 \nえんりょはいらぬ\nたたき切れ！！[WaitForA]
 [SwitchFrame(Bottom)]
 [ShowPortrait(Navarre, BottomRight, 0x1)]
-うむ・・・よかろう\nアリティアの騎士など\n俺の敢ではない[WaitForA]
+うむ・・・よかろう\nアリティアの騎士など\n俺の敵ではない[WaitForA]
 [SwitchFrame(Top)]
 [ClearFrame]
 おお！ さすがナバール\n貴公ならタリスのオグマにも\n勝てるというのだな[WaitForA]

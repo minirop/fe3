@@ -4,7 +4,7 @@
 [ShowPortrait(Minerva (book 2), TopLeft, 0x1)]
 はじめまして マルス王子\nマケドニアの ミネルバです[WaitForA]
 \nマリアを 助けていただき\nありがとうございます[WaitForA]
-\nいろんな 事情が\nあったとはいえ\n今まで あなたがたに\n敢対してもうしわけありません[WaitForA]
+\nいろんな 事情が\nあったとはいえ\n今まで あなたがたに\n敵対してもうしわけありません[WaitForA]
 \nまだ 兄のミシェイルはじめ[WaitForA]
 \nマケドニアの多くは\nドルーア帝国に加担しています[WaitForA]
 \nしかし 彼らは\nわたしにとっても父のかたき・・[WaitForA]

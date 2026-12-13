@@ -10,7 +10,7 @@
 \nでも お城にはまだ多くの\n騎士達が とらわれている\nはずです\nはやく助けてあげたい[WaitForA]
 [SwitchFrame(Bottom)]
 [ClearFrame]
-わかりました\n敢の援軍が来ないうちに\n城に突入しましょう[WaitForA]
+わかりました\n敵の援軍が来ないうちに\n城に突入しましょう[WaitForA]
 [CloseFrame(BottomLeft, 0x0)]
 [CloseFrame(BottomRight, 0x0)]
 [End]

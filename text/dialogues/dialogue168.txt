@@ -3,7 +3,7 @@
 [SwitchFrame(Bottom)]
 [ShowPortrait(Jagen, BottomLeft, 0x1)]
 王子 やっとグルニアを\n制圧できましたな[WaitForA]
-\nですが 城内にはまだ\nかなりの敢が\nひそんでおるようです\nゆだんしては なりません[WaitForA]
+\nですが 城内にはまだ\nかなりの敵が\nひそんでおるようです\nゆだんしては なりません[WaitForA]
 [SwitchFrame(Top)]
 [ShowPortrait(Ceada (book 2), TopRight, 0x1)]
 うん わかっている\nだが 奴を・・・\nラングを なんとかしなければ\nこの国の人々は救われない[WaitForA]
