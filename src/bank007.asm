@@ -4131,7 +4131,7 @@ L87A30C:
 	sta.l ActiveUnit.Level
 	lda #NAME_OPPONENT
 	sta.l ActiveUnit.NameID
-	lda #UNIT_ENEMY_45
+	lda #UNIT_ENEMY
 	sta.l ActiveUnit.UnitID
 	lda #PORTRAIT_GUARD_ID
 	sta.l ActiveUnit.PortraitID
