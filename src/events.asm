@@ -75,6 +75,11 @@
 .db $0D $00 \1 \2
 .ENDM
 
+; ???
+.MACRO EV_COMMAND_0D_2
+.db $0D \1 \2
+.ENDM
+
 .MACRO EV_COMMAND_0F
 .db $0F \1 \2
 .ENDM

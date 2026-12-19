@@ -2678,41 +2678,41 @@ TABLE_8CA119:
 .dw L8CA259
 
 L8CA179:
-.db $FF $FF
+.dw TERMINATOR_16
 
 L8CA17B:
 .db $01 $00 $00
 .dl L8CA3EB
-.db $FF $FF
+.dw TERMINATOR_16
 
 L8CA183:
 .db $01 $00 $00
 .dl L8CA60A
-.db $FF $FF
+.dw TERMINATOR_16
 
 L8CA18B:
 .db $01 $00 $00
 .dl L8CA72B
-.db $FF $FF
+.dw TERMINATOR_16
 
 L8CA193:
 .db $01 $00 $00
 .dl L8CA833
 .db $0E $00 $01
 .dl L8CB1BE
-.db $FF $FF
+.dw TERMINATOR_16
 
 L8CA1A1:
 .db $01 $00 $00
 .dl L8CA8E8
-.db $FF $FF
+.dw TERMINATOR_16
 
 L8CA1A9:
 .db $01 $00 $00
 .dl L8CA908
 .db $02 $00 $01
 .dl L8CAF80
-.db $FF $FF
+.dw TERMINATOR_16
 
 L8CA1B7:
 .db $00 $00 $00
@@ -2721,24 +2721,24 @@ L8CA1B7:
 .dl L8CBA2C
 .db $0E $00 $01
 .dl L8CBB4B
-.db $FF $FF
+.dw TERMINATOR_16
 
 L8CA1CB:
 .db $01 $00 $00
 .dl L8CAB7C
 .db $0F $00 $01
 .dl L8CAFF7
-.db $FF $FF
+.dw TERMINATOR_16
 
 L8CA1D9:
 .db $01 $00 $00
 .dl L8CAC8D
-.db $FF $FF
+.dw TERMINATOR_16
 
 L8CA1E1:
 .db $01 $00 $00
 .dl L8CACB6
-.db $FF $FF
+.dw TERMINATOR_16
 
 L8CA1E9:
 .db $00 $00 $00
@@ -2747,7 +2747,7 @@ L8CA1E9:
 .dl L8CAD41
 .db $05 $00 $01
 .dl L8CB030
-.db $FF $FF
+.dw TERMINATOR_16
 
 L8CA1FD:
 .db $01 $00 $00
@@ -2756,52 +2756,52 @@ L8CA1FD:
 .dl L8CB03F
 .db $04 $00 $01
 .dl L8CB110
-.db $FF $FF
+.dw TERMINATOR_16
 
 L8CA211:
 .db $01 $00 $00
 .dl L8CADF7
 .db $0B $00 $01
 .dl L8CB047
-.db $FF $FF
+.dw TERMINATOR_16
 
 L8CA21F:
 .db $01 $00 $00
 .dl L8CAE0E
-.db $FF $FF
+.dw TERMINATOR_16
 
 L8CA227:
 .db $01 $00 $00
 .dl L8CAE36
-.db $FF $FF
+.dw TERMINATOR_16
 
 L8CA22F:
 .db $01 $00 $00
 .dl L8CAE5C
 .db $07 $00 $01
 .dl L8CB073
-.db $FF $FF
+.dw TERMINATOR_16
 
 L8CA23D:
 .db $01 $00 $00
 .dl L8CAE85
 .db $0A $00 $01
 .dl L8CBB6F
-.db $FF $FF
+.dw TERMINATOR_16
 
 L8CA24B:
 .db $01 $00 $00
 .dl L8CAF2D
 .db $07 $00 $01
 .dl L8CB0AD
-.db $FF $FF
+.dw TERMINATOR_16
 
 L8CA259:
 .db $01 $00 $00
 .dl L8CAF47
 .db $0A $00 $01
 .dl L8CB0CA
-.db $FF $FF
+.dw TERMINATOR_16
 
 L8CA267:
 .db $01 $00 $00
@@ -2814,19 +2814,19 @@ L8CA267:
 .dl L8CB15C
 .db $07 $00 $01
 .dl L8CB138
-.db $FF $FF
+.dw TERMINATOR_16
 
 L8CA287:
 .db $01 $00 $00
 .dl L8CB1CD
 .db $01 $00 $01
 .dl L8CB88B
-.db $FF $FF
+.dw TERMINATOR_16
 
 L8CA295:
 .db $01 $00 $00
 .dl L8CB3A6
-.db $FF $FF
+.dw TERMINATOR_16
 
 L8CA29D:
 .db $01 $00 $00
@@ -2835,14 +2835,14 @@ L8CA29D:
 .dl L8CB89B
 .db $04 $00 $01
 .dl L8CB92A
-.db $FF $FF
+.dw TERMINATOR_16
 
 L8CA2B1:
 .db $01 $00 $00
 .dl L8CB484
 .db $04 $00 $01
 .dl L8CB939
-.db $FF $FF
+.dw TERMINATOR_16
 
 L8CA2BF:
 .db $01 $00 $00
@@ -2851,7 +2851,7 @@ L8CA2BF:
 .dl L8CB9CD
 .db $0D $00 $01
 .dl L8CBA4C
-.db $FF $FF
+.dw TERMINATOR_16
 
 L8CA2D3:
 .db $00 $00 $00
@@ -2860,14 +2860,14 @@ L8CA2D3:
 .dl L8CB4CD
 .db $03 $00 $01
 .dl L8CB956
-.db $FF $FF
+.dw TERMINATOR_16
 
 L8CA2E7:
 .db $01 $00 $00
 .dl L8CB4E1
 .db $03 $00 $01
 .dl L8CBBF1
-.db $FF $FF
+.dw TERMINATOR_16
 
 L8CA2F5:
 .db $00 $00 $00
@@ -2878,85 +2878,85 @@ L8CA2F5:
 .dl L8CBC0E
 .db $06 $00 $01
 .dl L8CB9DD
-.db $FF $FF
+.dw TERMINATOR_16
 
 L8CA30F:
 .db $01 $00 $00
 .dl L8CB56F
 .db $07 $00 $01
 .dl L8CBA7A
-.db $FF $FF
+.dw TERMINATOR_16
 
 L8CA31D:
 .db $01 $00 $00
 .dl L8CB60C
 .db $0A $00 $01
 .dl L8CBC2B
-.db $FF $FF
+.dw TERMINATOR_16
 
 L8CA32B:
 .db $01 $00 $00
 .dl L8CB62C
 .db $14 $00 $01
 .dl L8CBA16
-.db $FF $FF
+.dw TERMINATOR_16
 
 L8CA339:
 .db $01 $00 $00
 .dl L8CB649
-.db $FF $FF
+.dw TERMINATOR_16
 
 L8CA341:
 .db $01 $00 $00
 .dl L8CB681
 .db $03 $00 $01
 .dl L8CB973
-.db $FF $FF
+.dw TERMINATOR_16
 
 L8CA34F:
 .db $01 $00 $00
 .dl L8CB698
-.db $FF $FF
+.dw TERMINATOR_16
 
 L8CA357:
 .db $01 $00 $00
 .dl L8CB6B5
-.db $FF $FF
+.dw TERMINATOR_16
 
 L8CA35F:
 .db $00 $00 $00
 .dl L8CBA71
 .db $01 $00 $00
 .dl L8CB6DB
-.db $FF $FF
+.dw TERMINATOR_16
 
 L8CA36D:
 .db $01 $00 $00
 .dl L8CB6FE
 .db $05 $00 $01
 .dl L8CBAB8
-.db $FF $FF
+.dw TERMINATOR_16
 
 L8CA37B:
 .db $01 $00 $00
 .dl L8CB76D
 .db $01 $00 $01
 .dl L8CB97C
-.db $FF $FF
+.dw TERMINATOR_16
 
 L8CA389:
 .db $00 $00 $00
 .dl L8CBBBC
 .db $01 $00 $00
 .dl L8CB790
-.db $FF $FF
+.dw TERMINATOR_16
 
 L8CA397:
 .db $00 $00 $00
 .dl L8CBBDD
 .db $01 $00 $00
 .dl L8CB7B3
-.db $FF $FF
+.dw TERMINATOR_16
 
 L8CA3A5:
 .db $01 $00 $00
@@ -2965,7 +2965,7 @@ L8CA3A5:
 .dl L8CB984
 .db $0C $00 $01
 .dl L8CB98C
-.db $FF $FF
+.dw TERMINATOR_16
 
 L8CA3B9:
 .db $00 $00 $00
@@ -2974,24 +2974,24 @@ L8CA3B9:
 .dl L8CBBC9
 .db $0C $00 $01
 .dl L8CBAF5
-.db $FF $FF
+.dw TERMINATOR_16
 
 L8CA3CD:
 .db $01 $00 $00
 .dl L8CB85A
 .db $0C $00 $01
 .dl L8CBB12
-.db $FF $FF
+.dw TERMINATOR_16
 
 L8CA3DB:
 .db $01 $00 $00
 .dl L8CB871
 .db $02 $00 $01
 .dl L8CB9A9
-.db $FF $FF
+.dw TERMINATOR_16
 
 L8CA3E9:
-.db $FF $FF
+.dw TERMINATOR_16
 
 L8CA3EB:
 EV_COMMAND_25 $07

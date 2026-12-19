@@ -9321,7 +9321,7 @@ L82CD67:
 	tax
 	lda.l L80BCD7,X
 	sta $00
-	lda.l (L80BCD7+1),X
+	lda.l (L80BCD7 + 1),X
 	sta $01
 	jsl L82D1FE
 	lda #$0002

@@ -8178,7 +8178,7 @@ L80BCD1:
 	plp
 	rtl
 
-L80BCD4:
+L80BCD4: ; unused?
 .dl LD0FC00
 
 L80BCD7:
@@ -8384,7 +8384,7 @@ L80BE84:
 .dw $0051
 .dw $0051
 
-L80BEE4:
+L80BEE4: ; some images
 .dl LD08000
 .dl LD08615
 .dl LD088E4
@@ -8401,7 +8401,7 @@ L80BEE4:
 .dl LD0B8D1
 .dl LD0BE5D
 
-L80BF11:
+L80BF11: ; effects.png?
 .dl LD0C144
 .dl LD0C144
 .dl LD0C144
@@ -8419,7 +8419,7 @@ L80BF11:
 .dl LD0DABC
 .dl LD0DD5E
 
-L80BF41:
+L80BF41: ; unknown
 .dl LD08181
 .dl LD0877C
 .dl LD08A26
@@ -8436,7 +8436,7 @@ L80BF41:
 .dl LD0BC01
 .dl LD0C016
 
-L80BF6E:
+L80BF6E: ; unknown
 .dl LD0C3C8
 .dl LD0C3C8
 .dl LD0C3C8

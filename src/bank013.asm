@@ -3,7 +3,7 @@
 
 .SECTION "Bank13" FORCE
 
-L8D8000:
+L8D8000: ; image???
 .db $E8 $59 $AE $00 $08 $20 $01 $EA
 .db $00 $0B $01 $07 $01 $02 $C2 $04
 .db $01 $00 $01 $E8 $31 $AE $00 $08
@@ -124,7 +124,7 @@ L8D8000:
 .db $B2 $00 $B3 $00 $B4 $00 $B5 $E9
 .db $58 $00 $AE $FF
 
-L8D83B4:
+L8D83B4: ; image???
 .db $07 $00 $00 $E7
 .db $1C $FE $7B $00 $00 $57 $FE $7B
 .db $01 $12 $42 $5D $FE $7B $01 $4C
@@ -140,7 +140,7 @@ L8D83B4:
 .db $67 $5D $FE $7B $01 $39 $67 $5D
 .db $FE $7B $FF
 
-L8D841B:
+L8D841B: ; partial kanjis?
 .db $27 $FF $07 $FE $BF
 .db $BE $FF $BF $FF $BC $FB $27 $FF
 .db $02 $BF $FF $BF $28 $FF $02 $FE

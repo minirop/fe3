@@ -3,8 +3,11 @@
 
 .SECTION "Bank10" FORCE
 
+; chapter_id is also the index to CHAPTERS_UNITS, MAP_DATA, CHAPTERS_REINFORCEMENT_ENEMY_UNITS, TABLE_8CA119
 ; the first byte is an index into META_TILES, CHAPTERS_TILESETS_POINTER_DATA, UNKNOWN_CHAPTERS_POINTER_DATA
-; the second byte is an index into TABLE_89CA4E, TABLE_89C9EB, MAP_DATA, CHAPTERS_REINFORCEMENT_ENEMY_UNITS, TABLE_8CA119, CHAPTERS_UNITS
+; the second byte is an index into TABLE_89CA4E, TABLE_89C9EB
+; third byte width - 1
+; fourth byte height - 1
 
 CHAPTERS_INFORMATION:
 .db $05 $00 $1F $1F $1D $1F $20 $00
