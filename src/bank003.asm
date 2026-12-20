@@ -3102,14 +3102,14 @@ L839D65:
 	beq L839D89
 	brl L839E49
 L839D89:
-	lda #$8c00
+	lda #bank100(L8C9FDB)
 	sta $04
-	lda #$9fdb
+	lda #L8C9FDB
 	sta $03
 L839D93:
 	sep #$20
 	lda [$03]
-	cmp #$ff
+	cmp #TERMINATOR
 	bne L839D9E
 	brl L839E49
 L839D9E:
@@ -3146,7 +3146,7 @@ L839DD1:
 	beq L839E05
 	ldy #$0003
 	lda [$03],Y
-	cmp #$ff
+	cmp #NO_RESTRICTIONS
 	beq L839DE4
 	jsl L87AA9B
 	bcs L839E05
@@ -7305,13 +7305,13 @@ L83BF06:
 L83BF17:
 	phy
 	lda [$03],Y
-	cmp #$FF
+	cmp #TERMINATOR
 	beq L83BF43
 	cmp $0763,X
 	bne L83BF34
 	iny
 	lda [$03],Y
-	cmp #$FF
+	cmp #NO_RESTRICTIONS
 	beq L83BF3B
 	phy
 	phx
@@ -11867,7 +11867,7 @@ L83E461:
 L83E480:
 	ldy #$0003
 	lda [$03],Y
-	cmp #$FF
+	cmp #NO_RESTRICTIONS
 	beq L83E48F
 	jsl L87AA9B
 	bcs L83E494
@@ -11963,7 +11963,7 @@ L83E525:
 	bne L83E57C
 	iny
 	lda [$03],Y
-	cmp #$FF
+	cmp #NO_RESTRICTIONS
 	beq L83E546
 	jsl L87AA9B
 	bcs L83E5BA
@@ -12115,7 +12115,7 @@ L83E67A:
 	bcs L83E6D9
 	ldy #$0004
 	lda [$03],Y
-	cmp #$ff
+	cmp #NO_RESTRICTIONS
 	beq L83E68E
 	jsl L87AA9B
 	bcs L83E6D9
@@ -12285,7 +12285,7 @@ L83E7CA:
 	bcs L83E82E
 	ldy #$0004
 	lda [$03],Y
-	cmp #$ff
+	cmp #NO_RESTRICTIONS
 	beq L83E7DE
 	jsl L87AA9B
 	bcs L83E82E
@@ -15376,10 +15376,11 @@ L83FF95:
 	bcs L83FFEC
 	ldy #$0004
 	lda [$03],Y
-	cmp #$ff
-	beq 06
+	cmp #NO_RESTRICTIONS
+	beq L83FFA9
 	jsl L87AA9B
 	bcs L83FFEC
+L83FFA9:
 	ldy #$0005
 	lda [$03],Y
 	cmp #$05

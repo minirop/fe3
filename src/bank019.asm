@@ -1596,7 +1596,7 @@ L93CCAE:
 L93CCBB:
 	sep #$20
 	lda [$03]
-	cmp #$FF
+	cmp #TERMINATOR
 	beq L93CD24
 	cmp $07CE
 	bne L93CD17
@@ -1607,7 +1607,7 @@ L93CCBB:
 	bne L93CD17
 	ldy #$0004
 	lda [$03],Y
-	cmp #$FF
+	cmp #NO_RESTRICTIONS
 	beq L93CCE2
 	jsl L87AA9B
 	bcs L93CD17

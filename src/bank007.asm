@@ -4986,7 +4986,7 @@ L87AA28:
 	rep #$20
 	tay
 	lda #$0008
-	jsl L81D718
+	jsl L81D718 ; divide byte by 8
 	pha
 	phy
 	sep #$20
@@ -5068,23 +5068,23 @@ L87AAB6:
 	rep #$20
 	lda [$00]
 	and #$00FF
-	beq L87AB3A
+	beq L87AB3A ; id = 0
 	cmp #$00FF
-	beq L87AADC
+	beq L87AADC ; id = $ff
 	dea
-	beq L87AADF
+	beq L87AADF ; id = 1
 	dea
-	beq L87AAF2
+	beq L87AAF2 ; id = 2
 	dea
-	beq L87AB0A
+	beq L87AB0A ; id = 3
 	dea
 	bne L87AAD3
-	brl L87AB6E
+	brl L87AB6E ; id = 4
 L87AAD3:
 	dea
 L87AAD4:
-	bne L87AAD4
-	brl L87AB9B
+	bne L87AAD4 ; infinite loop if id > 5?
+	brl L87AB9B ; id = 5
 L87AAD9:
 	plp
 	sec
