@@ -1,7 +1,7 @@
 [StartDialogue(Default)]
 [PlaySong(67, 128)]
 [SwitchFrame(Top)]
-[ShowPortrait(Ceada (book 2), TopLeft, 0x1)]
+[ShowPortrait(Marth determined (book 2), TopLeft, 0x1)]
 なんてことだ・・ 盗賊達まで\n入りこんでるなんて[WaitForA]
 \nまさか 大地のオーブが\n奪われたのでは！？[WaitForA]
 [SwitchFrame(Bottom)]

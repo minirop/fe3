@@ -4,7 +4,7 @@
 もおー チキったら\nいつまで マルス様に\nくっついてるのよ！[WaitForA]
 \nでも マルス様もマルス様ね\nあんなにうれしそうにして\nね シーダ様\n許せないよね[WaitForA]
 [SwitchFrame(Top)]
-[ShowPortrait(Marth determined (book 2), TopRight, 0x1)]
+[ShowPortrait(Ceada (book 2), TopRight, 0x1)]
 もう マリーシアったら\nバカ言って\nでもマルス様\nほんとにうれしそう・・・[WaitForA]
 [SwitchFrame(Bottom)]
 [ClearFrame]

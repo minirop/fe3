@@ -1,7 +1,7 @@
 [StartDialogue(Default)]
 [PlaySong(76, 128)]
 [SwitchFrame(Bottom)]
-[ShowPortrait(Ceada (book 2), BottomRight, 0x1)]
+[ShowPortrait(Marth determined (book 2), BottomRight, 0x1)]
 アベル！？\nどうしてきみが・・・・[WaitForA]
 \nきみが 国をうらぎるなんて\nぼくには 信じられない！！[WaitForA]
 [SwitchFrame(Top)]

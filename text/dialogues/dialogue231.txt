@@ -1,7 +1,7 @@
 [StartDialogue(Default)]
 [PlaySong(96, 128)]
 [SwitchFrame(Top)]
-[ShowPortrait(Ceada (book 2), TopLeft, 0x1)]
+[ShowPortrait(Marth determined (book 2), TopLeft, 0x1)]
 なんだ この異様な空気は\n何か 邪悪な魂が\nひしめいているようだ[WaitForA]
 [SwitchFrame(Bottom)]
 [ShowPortrait(Jagen, BottomRight, 0x1)]

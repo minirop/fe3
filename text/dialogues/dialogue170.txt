@@ -1,7 +1,7 @@
 [StartDialogue(Default)]
 [PlaySong(71, 128)]
 [SwitchFrame(Bottom)]
-[ShowPortrait(Marth determined (book 2), BottomRight, 0x1)]
+[ShowPortrait(Ceada (book 2), BottomRight, 0x1)]
 剣士ナバール\nおねがいです！！\nもう一度 力をかして！[WaitForA]
 \n[SwitchFrame(Top)]
 [ShowPortrait(Navarre, TopLeft, 0x1)]

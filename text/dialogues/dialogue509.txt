@@ -4,7 +4,7 @@
 [ShowPortrait(Hardin (book 2), TopLeft, 0x1)]
 ふふふ・・・\nマルス王子よ 久しぶりだな[WaitForA]
 [SwitchFrame(Bottom)]
-[ShowPortrait(Ceada (book 2), BottomRight, 0x1)]
+[ShowPortrait(Marth determined (book 2), BottomRight, 0x1)]
 ハーディン・・・\nどうして わが国を攻める？\nなぜ こんなことをするんだ[WaitForA]
 \nぼくは今でも信じられない\nあなたは本当に\nかわってしまったのか[WaitForA]
 [SwitchFrame(Top)]

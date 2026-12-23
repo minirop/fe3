@@ -4,7 +4,7 @@
 [ShowPortrait(Gharnef, TopRight, 0x1)]
 来たか こぞう\nまたしてもわしのジャマをするか\n今度ばかりは許さぬぞ！！[WaitForA]
 [SwitchFrame(Bottom)]
-[ShowPortrait(Ceada (book 2), BottomLeft, 0x1)]
+[ShowPortrait(Marth determined (book 2), BottomLeft, 0x1)]
 ガーネフ 姉上達をかえせ！！\nみんなを どこにやったのだ！[WaitForA]
 [SwitchFrame(Top)]
 [ClearFrame]

@@ -1,7 +1,7 @@
 [StartDialogue(Default)]
 [PlaySong(96, 128)]
 [SwitchFrame(Top)]
-[ShowPortrait(Ceada (book 2), TopLeft, 0x1)]
+[ShowPortrait(Marth determined (book 2), TopLeft, 0x1)]
 [Unknown17]
 ！・・・・[Unknown16]
 あそこにいるのは\n姉上達じゃないか！？\nそして 姉上達が\n守っているのは・・・[WaitForA]

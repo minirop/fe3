@@ -5,7 +5,7 @@
 マルスか・・・\n臣下のぶんざいでありながら\nパレスを侵すとは\n見下げはてた奴[WaitForA]
 \nアリティアの光の王子も\n地におちたものだな[WaitForA]
 [SwitchFrame(Bottom)]
-[ShowPortrait(Ceada (book 2), BottomRight, 0x1)]
+[ShowPortrait(Marth determined (book 2), BottomRight, 0x1)]
 ハーディン！\nあなたは 闇のオーブに\n支配され 正しい心を\n失っているのだ！！[WaitForA]
 \nどうか 正気を\nとり戻して下さい！[WaitForA]
 [SwitchFrame(Top)]

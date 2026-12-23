@@ -1,6 +1,6 @@
 [StartDialogue(Default)]
 [SwitchFrame(Bottom)]
-[ShowPortrait(Marth determined (book 2), BottomRight, 0x1)]
+[ShowPortrait(Ceada (book 2), BottomRight, 0x1)]
 マルス様・・・[WaitForA]
 [SwitchFrame(Top)]
 [ShowPortrait(Marth (book 2), TopLeft, 0x1)]
