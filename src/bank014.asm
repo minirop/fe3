@@ -969,7 +969,7 @@ L8E8AE7:
 .STRINGMAP script_jp, "しんえいたい"
 .db $00 $83
 
-L8E8AEF:
+L8E8AEF: ; classes' names
 .dw L8E8B49
 .dw L8E8B4E
 .dw L8E8B52
@@ -1176,7 +1176,7 @@ L8E8C46:
 .STRINGMAP script_jp, "魔竜"
 .db $00 $83
 
-L8E8C4A:
+L8E8C4A: ; weapons' names
 .dw L8E8D48
 .dw L8E8D50
 .dw L8E8D59
@@ -1813,7 +1813,7 @@ L8E9134:
 .STRINGMAP script_jp, "ほしのオーブ"
 .db $00 $83
 
-L8E913C:
+L8E913C: ; unknown/unused
 .dw L8E914A
 .dw L8E914A
 .dw L8E914A

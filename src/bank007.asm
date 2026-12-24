@@ -8875,7 +8875,7 @@ L87D082:
 
 START_DIALOGUE_CMD:
 	sep #$20
-	lda.w $1002
+	lda $1002
 	and #$02
 	beq L87D0A2
 	rep #$20

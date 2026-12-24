@@ -171,6 +171,11 @@
 .db $00 \1
 .ENDM
 
+.MACRO IS_FLAG_SET
+.db $01
+.dw \1
+.ENDM
+
 .MACRO IS_IN_TEAM
 .db $03 \1
 .ENDM
